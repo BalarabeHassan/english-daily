@@ -85,7 +85,11 @@ function flattenItems(days) {
   return items;
 }
 function findItem(days, id) {
-  return flattenItems(days).find((i) => i.id === id) || null;
+  const it = flattenItems(days).find((i) => i.id === id) || null;
+  if (it && !it.audio && it.kind === 'vocab' && it.day) {
+    it.audio = { normal: './audio/' + it.day.id + '/' + it.day.id + '-vocab.mp3' };
+  }
+  return it;
 }
 
 /* ------------------------------------------------------------------ audio */
