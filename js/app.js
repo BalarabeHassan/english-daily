@@ -513,7 +513,7 @@ function buildQuestions(days, seedStr) {
   // 2 × listening
   pick(exprs, 2).forEach((x) => qs.push({
     type: 'listen', prompt: 'Listen and choose what you hear.', audio: x.audio?.normal || null,
-    audioText: x.en + '. ' + x.example,
+    audioSlow: x.audio?.slow || null, audioText: x.en + '. ' + x.example,
     options: mkOptions(x.en, enPool, 'en'), answer: x.en, ref: x.en,
   }));
 
@@ -571,7 +571,7 @@ async function viewAssessment(year, month, wid) {
     if (q.type === 'listen') {
       const playBtn = $('#q-play');
       playBtn.onclick = () => playSrc(q.audio, playBtn, q.audioText, 0.95);
-      $('#q-play-slow').onclick = () => playSrc(null, $('#q-play-slow'), q.audioText, 0.6);
+      $('#q-play-slow').onclick = () => playSrc(q.audioSlow, $('#q-play-slow'), q.audioText, 0.6);
     }
     let picked = null;
     $$('#opts .opt').forEach((b) => b.addEventListener('click', () => {
@@ -796,9 +796,9 @@ async function viewVocab() {
         : mode.value === 'month'
           ? `${monthOf(...$('#sel-month').value.split('-')).label} ${$('#sel-month').value.split('-')[0]}`
           : 'Range';
-      const name = await buildPdf(blocks, items, label);
-      $('#pdf-status').textContent = 'Saved.';
-      toast('PDF ready: ' + name);
+      const out = await buildPdf(blocks, items, label);
+      $('#pdf-status').textContent = 'Saved · ' + out.pages + ' pages.';
+      toast('PDF ready: ' + out.filename);
     } catch (e) {
       console.error(e);
       $('#pdf-status').textContent = '';
@@ -885,7 +885,7 @@ async function buildPdf(blocks, items, label) {
   const filename = `english-daily-vocab-${safe || 'export'}.pdf`;
   doc.save(filename);
   stage.innerHTML = '';
-  return filename;
+  return { filename, pages: pages.length };
 }
 
 /* ------------------------------------------------------------------ router */
