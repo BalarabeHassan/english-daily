@@ -5,6 +5,12 @@
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+/* Arabic sentence with a short quoted English fragment: keep the fragment unbroken and LTR */
+function mixText(s) {
+  return String(s || '').split(/("[^"]{1,48}")/g).map((p) =>
+    p.length > 1 && p.startsWith('"') && p.endsWith('"') ? '<span class="ltr" dir="ltr">' + esc(p) + '</span>' : esc(p)
+  ).join('');
+}
 const norm = (s) => String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 function toast(msg, ms = 2600) {
@@ -292,7 +298,7 @@ async function viewDay(year, month, wid, did) {
         </div>
       </div>
       <div class="expr-ex">${esc(x.example)}</div>
-      <div class="expr-note">${esc(x.note)}</div>
+      <div class="expr-note">${mixText(x.note)}</div>
       <div class="expr-actions">
         <button class="btn sm play" data-src="${esc(x.audio?.normal || '')}" data-text="${esc(x.en + '. ' + x.example)}" data-rate="0.95">▶ Normal</button>
         <button class="btn sm play" data-src="${esc(x.audio?.slow || '')}" data-text="${esc(x.en)}" data-rate="0.62">▶ Slow</button>

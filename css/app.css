@@ -182,6 +182,7 @@ button{font:inherit;color:inherit}
   font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;direction:rtl;text-align:right;
   color:var(--muted);font-size:14px;line-height:1.9;
 }
+.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .expr-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
 .audio-actions{display:flex;gap:8px;flex-wrap:wrap}
 
