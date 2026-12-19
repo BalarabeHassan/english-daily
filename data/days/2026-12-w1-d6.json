@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-w1-d6",
+  "week": 1,
+  "day": 6,
+  "title": "Long day",
+  "focus": "Explaining fast and staying calm",
+  "lineOfTheDay": "النهارده تشرح مشكلة في سطرين، وتسيب الناس تاخد وقتها.",
+  "expressions": [
+    {
+      "id": "d6x1",
+      "en": "Fair enough",
+      "ar": "تمام، معاك حق",
+      "example": "I'd rather wait for daylight. — Fair enough.",
+      "note": "موافقة على رأي حد حتى لو مش رأيك. بتقفل النقاش باحترام.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d6/d6x1-n.mp3",
+        "slow": "audio/2026-12-w1-d6/d6x1-s.mp3"
+      }
+    },
+    {
+      "id": "d6x2",
+      "en": "Long story short",
+      "ar": "من الآخر / باختصار",
+      "example": "Long story short, the rig is down for two hours.",
+      "note": "بتقولها قبل ما تختصر حكاية طويلة.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d6/d6x2-n.mp3",
+        "slow": "audio/2026-12-w1-d6/d6x2-s.mp3"
+      }
+    },
+    {
+      "id": "d6x3",
+      "en": "Take your time",
+      "ar": "خد وقتك",
+      "example": "Take your time, we're not in a hurry.",
+      "note": "عكس \"hurry up\" بالظبط. بتطمّن اللي قدامك.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d6/d6x3-n.mp3",
+        "slow": "audio/2026-12-w1-d6/d6x3-s.mp3"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d6v1",
+      "word": "safety",
+      "pos": "noun",
+      "ar": "سلامة",
+      "example": "Safety first, always wear your gloves."
+    },
+    {
+      "id": "d6v2",
+      "word": "warning",
+      "pos": "noun",
+      "ar": "تحذير",
+      "example": "There's a warning sign on the door."
+    },
+    {
+      "id": "d6v3",
+      "word": "permission",
+      "pos": "noun",
+      "ar": "إذن",
+      "example": "You need permission to enter the area."
+    }
+  ],
+  "review": [
+    "d4x3",
+    "d5x1",
+    "d5v3"
+  ]
+}

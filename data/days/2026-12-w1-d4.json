@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-w1-d4",
+  "week": 1,
+  "day": 4,
+  "title": "Timing",
+  "focus": "Fixing a time and keeping people posted",
+  "lineOfTheDay": "النهارده تظبيط المواعيد: توافق على ميعاد، وتخلي الناس عارفة أول بأول.",
+  "expressions": [
+    {
+      "id": "d4x1",
+      "en": "That works for me",
+      "ar": "ده ماشي معايا",
+      "example": "Can we meet at four? — That works for me.",
+      "note": "أدب في الموافقة على ميعاد. أحسن من \"ok\" في الإيميل.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d4/d4x1-n.mp3",
+        "slow": "audio/2026-12-w1-d4/d4x1-s.mp3"
+      }
+    },
+    {
+      "id": "d4x2",
+      "en": "Keep me posted",
+      "ar": "خليني على علم / قوللي أول بأول",
+      "example": "Keep me posted on the cement job.",
+      "note": "posted = متابع. بتتقال للمتابعة بدون ما تحاصر حد بالأسئلة.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d4/d4x2-n.mp3",
+        "slow": "audio/2026-12-w1-d4/d4x2-s.mp3"
+      }
+    },
+    {
+      "id": "d4x3",
+      "en": "It's up to you",
+      "ar": "ده يرجعلك / انت اللي تقرر",
+      "example": "We can go now or after lunch, it's up to you.",
+      "note": "بتسيب القرار للي قدامك. متتقالش للريس في شغل رسمي.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d4/d4x3-n.mp3",
+        "slow": "audio/2026-12-w1-d4/d4x3-s.mp3"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d4v1",
+      "word": "crew",
+      "pos": "noun",
+      "ar": "طقم / فريق الوردية",
+      "example": "The night crew is short today."
+    },
+    {
+      "id": "d4v2",
+      "word": "tool",
+      "pos": "noun",
+      "ar": "عدة",
+      "example": "Put the tools back in the box."
+    },
+    {
+      "id": "d4v3",
+      "word": "tighten",
+      "pos": "verb",
+      "ar": "يحكم / يشد",
+      "example": "Tighten the connection before you open the valve."
+    }
+  ],
+  "review": [
+    "d2x2",
+    "d3x1",
+    "d3v3"
+  ]
+}

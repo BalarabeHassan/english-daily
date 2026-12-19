@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-w1-d2",
+  "week": 1,
+  "day": 2,
+  "title": "Keep it easy",
+  "focus": "Reassuring someone at work",
+  "lineOfTheDay": "النهارده كلمات الطمأنة: لما حد يتأخر أو يحصل لبس، انت اللي تهدّي الدنيا.",
+  "expressions": [
+    {
+      "id": "d2x1",
+      "en": "No worries",
+      "ar": "مفيش مشكلة خالص",
+      "example": "Sorry I'm late. — No worries at all.",
+      "note": "الرد الأسهل على أي اعتذار. أدفأ من \"it's fine\".",
+      "audio": {
+        "normal": "audio/2026-12-w1-d2/d2x1-n.mp3",
+        "slow": "audio/2026-12-w1-d2/d2x1-s.mp3"
+      }
+    },
+    {
+      "id": "d2x2",
+      "en": "Bear with me",
+      "ar": "استحملني شوية",
+      "example": "Bear with me, I'm checking the numbers now.",
+      "note": "بتقولها وانت بتطلب صبر حد عليك وانت بتخلص حاجة. رسمية شوية ومهنية.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d2/d2x2-n.mp3",
+        "slow": "audio/2026-12-w1-d2/d2x2-s.mp3"
+      }
+    },
+    {
+      "id": "d2x3",
+      "en": "I'll sort it out",
+      "ar": "هظبطها أنا",
+      "example": "Leave it with me, I'll sort it out today.",
+      "note": "sort out = يظبط / يحل. بتدي ثقة إن المشكلة في إيدك.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d2/d2x3-n.mp3",
+        "slow": "audio/2026-12-w1-d2/d2x3-s.mp3"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d2v1",
+      "word": "deadline",
+      "pos": "noun",
+      "ar": "آخر موعد",
+      "example": "The deadline is Friday morning."
+    },
+    {
+      "id": "d2v2",
+      "word": "spare",
+      "pos": "adjective",
+      "ar": "احتياطي",
+      "example": "Do we have a spare valve on site?"
+    },
+    {
+      "id": "d2v3",
+      "word": "stock",
+      "pos": "noun",
+      "ar": "مخزون",
+      "example": "Check the stock before you order."
+    }
+  ],
+  "review": [
+    "d1x1",
+    "d1x2",
+    "d1v2"
+  ]
+}

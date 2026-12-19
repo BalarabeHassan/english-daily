@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>English Daily</title>
+<meta name="description" content="Hassan's daily English: expressions, shadowing, review and weekly assessments." />
+<meta name="theme-color" content="#070b12" />
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+<link rel="apple-touch-icon" href="./assets/icon-192.png" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="mono" aria-hidden="true">
+        <svg viewBox="0 0 512 512" width="34" height="34">
+          <rect width="512" height="512" rx="112" fill="#0f1726" stroke="#2a3a56"/>
+          <path d="M150 150 h150 v44 h-102 v52 h92 v44 h-92 v52 h102 v44 H150 Z" fill="#eaf2ff"/>
+          <path d="M330 150 h34 a86 86 0 0 1 0 172 h-34 Z" fill="none" stroke="#4da3ff" stroke-width="44"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>English Daily</strong>
+        <small>Hassan · field English</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Curriculum">
+      <label class="pick">
+        <span>Year</span>
+        <select id="nav-year"></select>
+      </label>
+      <label class="pick">
+        <span>Month</span>
+        <select id="nav-month"></select>
+      </label>
+    </nav>
+    <div class="top-actions">
+      <a class="btn ghost" href="#/vocab">Vocabulary PDF</a>
+    </div>
+  </header>
+
+  <main id="view" class="view">
+    <div class="loading">Loading…</div>
+  </main>
+
+  <footer class="foot">
+    <span>English Daily · built for Hassan</span>
+    <span id="net-state" class="net"></span>
+  </footer>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="./vendor/html2canvas.min.js" defer></script>
+<script src="./vendor/jspdf.umd.min.js" defer></script>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>

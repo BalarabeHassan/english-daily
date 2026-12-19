@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-w1-d1",
+  "week": 1,
+  "day": 1,
+  "title": "First shift",
+  "focus": "Buying yourself a moment",
+  "lineOfTheDay": "النهارده هتتعلم توقف الناس لحظة من غير ما تقول كلمة زيادة.",
+  "expressions": [
+    {
+      "id": "d1x1",
+      "en": "I'm tied up",
+      "ar": "مشغول ومش فاضي خالص",
+      "example": "Sorry, I'm tied up with the pump report right now.",
+      "note": "بتقولها لما حد يطلب منك حاجة وانت فعلاً مشغول. أخف من \"I'm busy\" وأقرب للناس.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d1/d1x1-n.mp3",
+        "slow": "audio/2026-12-w1-d1/d1x1-s.mp3"
+      }
+    },
+    {
+      "id": "d1x2",
+      "en": "Give me a sec",
+      "ar": "استنيني لحظة",
+      "example": "Give me a sec, I'm just finishing this form.",
+      "note": "sec = second. أقصر وأطبيعي من \"wait a minute\".",
+      "audio": {
+        "normal": "audio/2026-12-w1-d1/d1x2-n.mp3",
+        "slow": "audio/2026-12-w1-d1/d1x2-s.mp3"
+      }
+    },
+    {
+      "id": "d1x3",
+      "en": "Let's play it by ear",
+      "ar": "خلينا نشوفها وقتها",
+      "example": "We don't know the weather yet, so let's play it by ear.",
+      "note": "يعني من غير خطة ثابتة، نشوف الظروف ونقرر. بتتقال كتير في الشغل والسفر.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d1/d1x3-n.mp3",
+        "slow": "audio/2026-12-w1-d1/d1x3-s.mp3"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d1v1",
+      "word": "shift",
+      "pos": "noun",
+      "ar": "وردية",
+      "example": "I'm on the night shift this week."
+    },
+    {
+      "id": "d1v2",
+      "word": "gauge",
+      "pos": "noun",
+      "ar": "عدّاد / مقياس",
+      "example": "Check the gauge before you start the pump."
+    },
+    {
+      "id": "d1v3",
+      "word": "handover",
+      "pos": "noun",
+      "ar": "تسليم الوردية",
+      "example": "The handover is at six, don't be late."
+    }
+  ],
+  "review": []
+}

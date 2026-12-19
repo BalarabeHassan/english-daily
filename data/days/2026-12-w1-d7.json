@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-w1-d7",
+  "week": 1,
+  "day": 7,
+  "title": "Week wrap",
+  "focus": "Checking and closing the week",
+  "lineOfTheDay": "آخر يوم في الأسبوع: تسأل، تتأكد، وتقول \"مش متأكد\" من غير رعب.",
+  "expressions": [
+    {
+      "id": "d7x1",
+      "en": "Let me know",
+      "ar": "قوللي / بلّغني",
+      "example": "Let me know if you need a hand.",
+      "note": "a hand = مساعدة. جملة بتخليك متعاون من غير إلحاح.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d7/d7x1-n.mp3",
+        "slow": "audio/2026-12-w1-d7/d7x1-s.mp3"
+      }
+    },
+    {
+      "id": "d7x2",
+      "en": "It's not a big deal",
+      "ar": "مش حاجة كبيرة",
+      "example": "Don't worry about the delay, it's not a big deal.",
+      "note": "بتصغّر المشكلة وتهدي اللي قدامك. متتقالش لو المشكلة فعلاً كبيرة.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d7/d7x2-n.mp3",
+        "slow": "audio/2026-12-w1-d7/d7x2-s.mp3"
+      }
+    },
+    {
+      "id": "d7x3",
+      "en": "I'm not sure about that",
+      "ar": "مش متأكد من ده",
+      "example": "I'm not sure about that figure, let me check.",
+      "note": "أدب في الاعتراض. أحسن من \"you are wrong\".",
+      "audio": {
+        "normal": "audio/2026-12-w1-d7/d7x3-n.mp3",
+        "slow": "audio/2026-12-w1-d7/d7x3-s.mp3"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d7v1",
+      "word": "report",
+      "pos": "noun",
+      "ar": "تقرير",
+      "example": "Send the daily report before noon."
+    },
+    {
+      "id": "d7v2",
+      "word": "figure",
+      "pos": "noun",
+      "ar": "رقم",
+      "example": "These figures don't match."
+    },
+    {
+      "id": "d7v3",
+      "word": "double-check",
+      "pos": "verb",
+      "ar": "يراجع تاني",
+      "example": "Double-check the pressure before you log it."
+    }
+  ],
+  "review": [
+    "d5x2",
+    "d6x1",
+    "d6x3"
+  ]
+}

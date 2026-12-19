@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-w1-d3",
+  "week": 1,
+  "day": 3,
+  "title": "On it",
+  "focus": "Agreeing and getting moving",
+  "lineOfTheDay": "النهارده ردود قصيرة بتخلي الشغل ماشي: موافقة، وبدء، و\"استنى\".",
+  "expressions": [
+    {
+      "id": "d3x1",
+      "en": "Sounds good",
+      "ar": "تمام كده",
+      "example": "We start at six tomorrow. — Sounds good.",
+      "note": "أسهل موافقة في الشغل. أقصر وأخف من \"that is acceptable\".",
+      "audio": {
+        "normal": "audio/2026-12-w1-d3/d3x1-n.mp3",
+        "slow": "audio/2026-12-w1-d3/d3x1-s.mp3"
+      }
+    },
+    {
+      "id": "d3x2",
+      "en": "I'm on it",
+      "ar": "أنا عليها / بدأت فيها",
+      "example": "Can you check the mud weight? — I'm on it.",
+      "note": "بتقولها لما حد يسندلك مهمة، معناها: سبت كل حاجة وبدأت.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d3/d3x2-n.mp3",
+        "slow": "audio/2026-12-w1-d3/d3x2-s.mp3"
+      }
+    },
+    {
+      "id": "d3x3",
+      "en": "Hang on",
+      "ar": "استنى شوية",
+      "example": "Hang on, the phone is ringing.",
+      "note": "عامية جداً وطبيعية. زي \"hold on\" بالظبط.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d3/d3x3-n.mp3",
+        "slow": "audio/2026-12-w1-d3/d3x3-s.mp3"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d3v1",
+      "word": "fault",
+      "pos": "noun",
+      "ar": "عطل",
+      "example": "There's a fault in the sensor."
+    },
+    {
+      "id": "d3v2",
+      "word": "leak",
+      "pos": "noun",
+      "ar": "تسريب",
+      "example": "We found a small leak on the line."
+    },
+    {
+      "id": "d3v3",
+      "word": "inspect",
+      "pos": "verb",
+      "ar": "يفحص",
+      "example": "Inspect the valve before the test."
+    }
+  ],
+  "review": [
+    "d1x3",
+    "d2x1",
+    "d2v1"
+  ]
+}

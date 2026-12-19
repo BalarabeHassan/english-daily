@@ -1,0 +1,82 @@
+{
+  "site": {
+    "name": "English Daily",
+    "owner": "Hassan Abdelghany",
+    "tagline": "Field English, one day at a time."
+  },
+  "years": [
+    {
+      "year": 2026,
+      "label": "2026",
+      "months": [
+        {
+          "month": 12,
+          "label": "December",
+          "weeks": [
+            {
+              "id": "2026-12-w1",
+              "number": 1,
+              "title": "Getting through the day",
+              "theme": "The English you actually hear on site and in the office.",
+              "days": [
+                {
+                  "id": "2026-12-w1-d1",
+                  "n": 1,
+                  "label": "Day 1",
+                  "title": "First shift",
+                  "file": "data/days/2026-12-w1-d1.json"
+                },
+                {
+                  "id": "2026-12-w1-d2",
+                  "n": 2,
+                  "label": "Day 2",
+                  "title": "Keep it easy",
+                  "file": "data/days/2026-12-w1-d2.json"
+                },
+                {
+                  "id": "2026-12-w1-d3",
+                  "n": 3,
+                  "label": "Day 3",
+                  "title": "On it",
+                  "file": "data/days/2026-12-w1-d3.json"
+                },
+                {
+                  "id": "2026-12-w1-d4",
+                  "n": 4,
+                  "label": "Day 4",
+                  "title": "Timing",
+                  "file": "data/days/2026-12-w1-d4.json"
+                },
+                {
+                  "id": "2026-12-w1-d5",
+                  "n": 5,
+                  "label": "Day 5",
+                  "title": "No pressure",
+                  "file": "data/days/2026-12-w1-d5.json"
+                },
+                {
+                  "id": "2026-12-w1-d6",
+                  "n": 6,
+                  "label": "Day 6",
+                  "title": "Long day",
+                  "file": "data/days/2026-12-w1-d6.json"
+                },
+                {
+                  "id": "2026-12-w1-d7",
+                  "n": 7,
+                  "label": "Day 7",
+                  "title": "Week wrap",
+                  "file": "data/days/2026-12-w1-d7.json"
+                }
+              ],
+              "assessment": {
+                "questions": 10,
+                "passMark": 70
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

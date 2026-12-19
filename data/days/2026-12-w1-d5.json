@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-w1-d5",
+  "week": 1,
+  "day": 5,
+  "title": "No pressure",
+  "focus": "Polite asks and quick apologies",
+  "lineOfTheDay": "النهارده تعتذر وتطلب من غير ما تبان زعلان ولا مستعجل.",
+  "expressions": [
+    {
+      "id": "d5x1",
+      "en": "No rush",
+      "ar": "مفيش استعجال",
+      "example": "Send it when you can, no rush.",
+      "note": "rush = استعجال. بتهدي الضغط على حد وانت محتاج الحاجة.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d5/d5x1-n.mp3",
+        "slow": "audio/2026-12-w1-d5/d5x1-s.mp3"
+      }
+    },
+    {
+      "id": "d5x2",
+      "en": "My bad",
+      "ar": "غلطي، آسف",
+      "example": "My bad, I read the wrong gauge.",
+      "note": "اعتذار سريع وودي بين الزمايل. مش مناسب في إيميل رسمي.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d5/d5x2-n.mp3",
+        "slow": "audio/2026-12-w1-d5/d5x2-s.mp3"
+      }
+    },
+    {
+      "id": "d5x3",
+      "en": "I'll get back to you",
+      "ar": "هرد عليك",
+      "example": "I'll get back to you after the call.",
+      "note": "وعد إنك ترجع بالرد. بتقفل الكلام من غير ما تسيب حد معلق.",
+      "audio": {
+        "normal": "audio/2026-12-w1-d5/d5x3-n.mp3",
+        "slow": "audio/2026-12-w1-d5/d5x3-s.mp3"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d5v1",
+      "word": "schedule",
+      "pos": "noun",
+      "ar": "جدول / مواعيد",
+      "example": "The schedule changed this morning."
+    },
+    {
+      "id": "d5v2",
+      "word": "delay",
+      "pos": "noun",
+      "ar": "تأخير",
+      "example": "We had a two-hour delay."
+    },
+    {
+      "id": "d5v3",
+      "word": "overtime",
+      "pos": "noun",
+      "ar": "وقت إضافي",
+      "example": "I'm on overtime tonight."
+    }
+  ],
+  "review": [
+    "d3x2",
+    "d4x1",
+    "d4v2"
+  ]
+}
