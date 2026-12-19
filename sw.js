@@ -1,5 +1,5 @@
 /* English Daily service worker — offline-first for the rig */
-const VERSION = '31639b0f3e';
+const VERSION = 'bbcc96a33a';
 const CACHE = 'english-daily-' + VERSION;
 const CORE = [
   './',
