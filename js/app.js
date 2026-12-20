@@ -454,90 +454,383 @@ async function viewDay(year, month, wid, did, opts = {}) {
 }
 
 /* ------------------------------------------------------------------ shadowing */
+function isStandalone() {
+  try {
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  } catch (e) { return false; }
+}
+const SITE_URL = 'https://balarabehassan.github.io/english-daily/';
+
+let audioCtx = null;
+function actx() {
+  const C = window.AudioContext || window.webkitAudioContext;
+  if (!C) return null;
+  if (!audioCtx) audioCtx = new C();
+  if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+  return audioCtx;
+}
+
+function peaksFromBuffer(buffer, buckets) {
+  const ch = buffer.getChannelData(0);
+  const step = Math.max(1, Math.floor(ch.length / buckets));
+  const out = [];
+  for (let i = 0; i < buckets; i++) {
+    let max = 0;
+    for (let j = 0; j < step; j += 3) {
+      const v = Math.abs(ch[i * step + j] || 0);
+      if (v > max) max = v;
+    }
+    out.push(max);
+  }
+  const top = Math.max.apply(null, out.concat([0.0001]));
+  return out.map((v) => v / top);
+}
+
+const waveCache = new Map();
+async function peaksFor(src, buckets) {
+  if (!src) return null;
+  const key = src + '|' + buckets;
+  if (waveCache.has(key)) return waveCache.get(key);
+  try {
+    const ctx = actx();
+    if (!ctx) return null;
+    const buf = await (await fetch(src)).arrayBuffer();
+    const audio = await ctx.decodeAudioData(buf.slice(0));
+    const peaks = peaksFromBuffer(audio, buckets);
+    waveCache.set(key, peaks);
+    return peaks;
+  } catch (e) { return null; }
+}
+
+function drawWave(canvas, peaks, color) {
+  if (!canvas) return;
+  const w = canvas.clientWidth || 150;
+  const h = canvas.clientHeight || 46;
+  if (!w) return;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.round(w * dpr);
+  canvas.height = Math.round(h * dpr);
+  const g = canvas.getContext('2d');
+  g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  g.clearRect(0, 0, w, h);
+  const n = peaks ? peaks.length : 48;
+  const bw = w / n;
+  for (let i = 0; i < n; i++) {
+    const v = peaks ? peaks[i] : 0;
+    const bh = Math.max(2, v * (h - 8));
+    g.fillStyle = peaks ? color : 'rgba(143,162,189,.22)';
+    g.fillRect(i * bw + bw * 0.22, (h - bh) / 2, Math.max(1.5, bw * 0.56), bh);
+  }
+}
+
+function slugName(s) {
+  return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 44) || 'sentence';
+}
+
 function openShadow(btn, day, W) {
   const id = btn.dataset.target;
   const x = day.expressions.find((e) => e.id === id);
   const panel = document.getElementById('sh-' + id);
   if (!panel) return;
   if (!panel.hidden) { panel.hidden = true; stopShadow(panel); return; }
+  $$('.shadow').forEach((p) => { if (p !== panel && !p.hidden) { p.hidden = true; stopShadow(p); } });
   panel.hidden = false;
+
+  const standalone = isStandalone();
+  const canRecognise = !!SR && !standalone;
   panel.innerHTML = `
     <h4>Shadow it</h4>
     <div class="shadow-target">${esc(x.en)}</div>
+    <div class="shadow-cols">
+      <div class="wave-box" data-role="orig"><div class="wave-label">Original</div><canvas class="wave"></canvas></div>
+      <div class="wave-box" data-role="mine"><div class="wave-label">Your take</div><canvas class="wave"></canvas></div>
+    </div>
     <div class="rec-row">
-      <button class="btn sm" data-act="record"><span class="rec-dot" id="dot-${esc(id)}"></span> Record</button>
-      <button class="btn sm ghost" data-act="mine" disabled>▶ My recording</button>
-      <button class="btn sm ghost" data-act="normal">▶ Original</button>
+      <button class="btn sm" data-act="record"><span class="rec-dot"></span> Record</button>
+      <button class="btn sm ghost" data-act="mine" disabled>▶ My take</button>
+      <button class="btn sm ghost" data-act="compare" disabled>▶ Compare</button>
+      <button class="btn sm ghost" data-act="orig">▶ Original</button>
       <button class="btn sm ghost" data-act="slow">▶ Slow</button>
     </div>
-    <div class="heard" id="heard-${esc(id)}">${SR ? 'Press record and say it. I will write down what I hear.' : 'Recording works, but reading your words back needs Chrome with internet.'}</div>
-    <div class="hint">${SR ? 'The browser listens and compares your words with the target. Corrections come from me in chat.' : 'Record, listen back next to the original, and I will correct you in chat.'}</div>
+    <div class="heard" data-role="heard">${canRecognise
+      ? 'Press record and say it — I will write down what I hear.'
+      : (standalone
+        ? 'The installed app cannot listen to speech here. Record yourself and use the buttons below.'
+        : 'Recording works; reading your words back needs Chrome with a connection.')}</div>
+    ${standalone ? `<div class="notice">التطبيق المثبّت مش بيسمع الكلام عشان يكتبه. سجّل صوتك وابعتلي الملف، أو <a href="${SITE_URL}" target="_blank" rel="noopener">افتح الموقع في كروم</a> لو عايز التعرّف على الكلام يشتغل.</div>` : ''}
+    <div class="shadow-actions">
+      <button class="btn sm" data-act="save" disabled>⤓ Save my recording</button>
+      <button class="btn sm ghost" data-act="copy">⧉ Copy the sentence</button>
+    </div>
+    <div class="shadow-hint">ابعتلي التسجيل على تيليجرام وأنا أصححه كلمة بكلمة.</div>
   `;
-  const heardEl = panel.querySelector('#heard-' + id);
-  const dot = panel.querySelector('#dot-' + id);
-  const mineBtn = panel.querySelector('[data-act="mine"]');
 
-  panel.querySelector('[data-act="normal"]').onclick = () => playSrc(x.audio?.normal, panel.querySelector('[data-act="normal"]'), x.en + '. ' + x.example, 0.95);
-  panel.querySelector('[data-act="slow"]').onclick = () => playSrc(x.audio?.slow, panel.querySelector('[data-act="slow"]'), x.en, 0.62);
+  const q = (sel) => panel.querySelector(sel);
+  const heardEl = q('[data-role="heard"]');
+  const origCanvas = q('[data-role="orig"] canvas');
+  const mineCanvas = q('[data-role="mine"] canvas');
+  const origBox = q('[data-role="orig"]');
+  const mineBox = q('[data-role="mine"]');
+  const recBtn = q('[data-act="record"]');
+  const mineBtn = q('[data-act="mine"]');
+  const compareBtn = q('[data-act="compare"]');
+  const saveBtn = q('[data-act="save"]');
 
-  const recBtn = panel.querySelector('[data-act="record"]');
-  recBtn.onclick = async () => {
-    if (rec && rec.state === 'recording') { try { rec.stop(); } catch (e) {} if (SR && window.__sr) { try { window.__sr.stop(); } catch (e) {} } return; }
-    if (!navigator.mediaDevices || !window.MediaRecorder) { toast('Recording is not available in this browser.'); return; }
-    try {
-      recStream = await navigator.mediaDevices.getUserMedia({ audio: true });
-    } catch (e) { toast('Microphone permission is needed to record.'); return; }
-    chunks = [];
-    rec = new MediaRecorder(recStream);
-    rec.ondataavailable = (ev) => { if (ev.data && ev.data.size) chunks.push(ev.data); };
-    rec.onstop = () => {
-      const blob = new Blob(chunks, { type: 'audio/webm' });
-      if (recUrl) URL.revokeObjectURL(recUrl);
-      recUrl = URL.createObjectURL(blob);
-      mineBtn.disabled = false;
-      mineBtn.onclick = () => { const a = new Audio(recUrl); a.play().catch(() => {}); };
-      if (recStream) recStream.getTracks().forEach((t) => t.stop());
-      dot.classList.remove('live');
-      recBtn.innerHTML = '<span class="rec-dot"></span> Record again';
-    };
-    rec.start();
-    dot.classList.add('live');
-    recBtn.innerHTML = '<span class="rec-dot live"></span> Stop';
-    if (SR) startSR(heardEl, x.en, id);
+  const S = { blob: null, url: null, peaks: null, recogActive: false, recogFatal: false, recogError: null, finalText: '', interim: '', analyser: null, raf: 0, hist: [], level: 0 };
+
+  const setHeard = (html) => { heardEl.innerHTML = html; };
+  const markActive = (which) => {
+    origBox.classList.toggle('active', which === 'orig');
+    mineBox.classList.toggle('active', which === 'mine');
   };
+
+  /* original waveform */
+  peaksFor(x.audio && x.audio.normal, 56).then((p) => drawWave(origCanvas, p, 'rgba(0,229,255,.75)'));
+  drawWave(mineCanvas, null, '#4da3ff');
+
+  function playOriginal() {
+    stopAudio();
+    markActive('orig');
+    if (!x.audio || !x.audio.normal) {
+      speakFallback(x.en + '. ' + x.example, 0.95);
+      return Promise.resolve();
+    }
+    player.src = x.audio.normal;
+    return player.play().catch(() => { speakFallback(x.en + '. ' + x.example, 0.95); });
+  }
+
+  q('[data-act="orig"]').onclick = () => { playOriginal(); setTimeout(() => markActive(null), 6000); };
+  q('[data-act="slow"]').onclick = () => {
+    stopAudio();
+    markActive('orig');
+    if (x.audio && x.audio.slow) { player.src = x.audio.slow; player.play().catch(() => speakFallback(x.en, 0.62)); }
+    else speakFallback(x.en, 0.62);
+  };
+
+  function startRecognition() {
+    if (!SR) return;
+    let r;
+    try {
+      r = new SR();
+      window.__sr = r;
+      r.lang = 'en-US';
+      r.continuous = true;
+      r.interimResults = true;
+      r.maxAlternatives = 1;
+      r.onresult = (ev) => {
+        let interim = '';
+        for (let i = ev.resultIndex; i < ev.results.length; i++) {
+          const res = ev.results[i];
+          if (res.isFinal) S.finalText += res[0].transcript + ' ';
+          else interim += res[0].transcript;
+        }
+        S.interim = interim.trim();
+        renderHeardLive();
+      };
+      r.onerror = (e) => {
+        S.recogError = e.error;
+        if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') S.recogFatal = true;
+      };
+      r.onend = () => {
+        if (S.recogActive && !S.recogFatal) { try { r.start(); } catch (e) { S.recogFatal = true; } }
+      };
+      S.recogActive = true;
+      r.start();
+    } catch (e) { S.recogFatal = true; S.recogError = 'start-failed'; }
+  }
+
+  function renderHeardLive() {
+    const said = (S.finalText + ' ' + S.interim).trim();
+    setHeard(said ? '… ' + esc(said) : '<span class="muted">Listening…</span>');
+  }
+
+  function renderDiff(said) {
+    const d = diffWords(x.en, said);
+    const cls = d.score >= 85 ? 'good' : d.score >= 60 ? 'mid' : 'bad';
+    const marked = d.tw.map((w, i) => `<span class="${d.marks[i] === 'ok' ? 'ok' : 'miss'}">${esc(w)}</span>`).join(' ');
+    const extra = d.extra.length ? `<div class="extra" style="margin-top:6px">+ ${esc(d.extra.join(' '))}</div>` : '';
+    setHeard(`<div style="margin-bottom:8px">${marked}</div>${extra}
+      <div class="score-chip ${cls}">${d.score}% match · ${d.matched}/${d.tw.length} words</div>
+      <div class="hint" style="direction:ltr;text-align:left">I heard: “${esc(said || '—')}”</div>`);
+    state.shadow[x.id] = Math.max(state.shadow[x.id] || 0, d.score);
+    saveState();
+  }
+
+  function explainNoWords() {
+    const err = S.recogError;
+    if (err === 'not-allowed' || err === 'service-not-allowed') {
+      setHeard('The browser will not run speech recognition here — this is common in the installed app. Your recording is below; listen to it against the original, then send it to me.');
+    } else if (err === 'audio-capture') {
+      setHeard('The microphone could not be read. Check the mic permission and try again.');
+    } else if (err === 'network') {
+      setHeard('Speech recognition needs a connection and it is not there right now. Your recording still works.');
+    } else if (err) {
+      setHeard('Speech recognition stopped (' + esc(err) + '). Your recording is below.');
+    } else {
+      setHeard('I did not catch any words. Try again closer to the mic, or just keep the recording and send it to me.');
+    }
+  }
+
+  function finishRecording() {
+    S.recogActive = false;
+    try { if (window.__sr) window.__sr.stop(); } catch (e) {}
+    try { if (rec && rec.state === 'recording') rec.stop(); } catch (e) {}
+  }
+
+  recBtn.onclick = async () => {
+    if (rec && rec.state === 'recording') { finishRecording(); return; }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+      setHeard('This browser cannot record audio. Use “Copy the sentence” and send me a voice note on Telegram.');
+      return;
+    }
+    try {
+      recStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+    } catch (err) {
+      const name = (err && err.name) || 'unknown';
+      setHeard(name === 'NotAllowedError'
+        ? 'The microphone is blocked. Allow it for this site (browser menu → Site settings → Microphone), then press record again.'
+        : name === 'NotFoundError'
+          ? 'No microphone was found on this device.'
+          : 'The microphone could not be opened (' + esc(name) + ').');
+      return;
+    }
+
+    S.finalText = '';
+    S.interim = '';
+    S.recogError = null;
+    S.recogFatal = false;
+    S.hist = [];
+    chunks = [];
+    try {
+      rec = new MediaRecorder(recStream);
+    } catch (e) {
+      setHeard('This browser cannot start a recording (' + esc(e.message) + ').');
+      return;
+    }
+    rec.ondataavailable = (ev) => { if (ev.data && ev.data.size) chunks.push(ev.data); };
+    rec.onstop = async () => {
+      const blob = new Blob(chunks, { type: (chunks[0] && chunks[0].type) || 'audio/webm' });
+      S.blob = blob;
+      if (S.url) URL.revokeObjectURL(S.url);
+      S.url = URL.createObjectURL(blob);
+      mineBtn.disabled = false;
+      compareBtn.disabled = false;
+      saveBtn.disabled = false;
+      if (recStream) recStream.getTracks().forEach((t) => t.stop());
+      recStream = null;
+      recBtn.innerHTML = '<span class="rec-dot"></span> Record again';
+      markActive(null);
+      try {
+        const ctx = actx();
+        const buf = await blob.arrayBuffer();
+        const audio = await ctx.decodeAudioData(buf.slice(0));
+        S.peaks = peaksFromBuffer(audio, 56);
+        drawWave(mineCanvas, S.peaks, '#4da3ff');
+      } catch (e) { drawWave(mineCanvas, null, '#4da3ff'); }
+      const said = S.finalText.trim();
+      if (said) renderDiff(said);
+      else if (SR && !IS_STANDALONE) explainNoWords();
+      else if (standalone) setHeard('Saved in this panel. Listen to it next to the original, then send it to me on Telegram and I will correct it word by word.');
+      else setHeard('Recording ready. Listen to it next to the original, or send it to me on Telegram.');
+    };
+
+    rec.start();
+    recBtn.innerHTML = '<span class="rec-dot live"></span> Stop';
+    setHeard('<span class="muted">Recording…</span>');
+
+    /* live level meter */
+    try {
+      const ctx = actx();
+      const srcNode = ctx.createMediaStreamSource(recStream);
+      S.analyser = ctx.createAnalyser();
+      S.analyser.fftSize = 1024;
+      srcNode.connect(S.analyser);
+      const data = new Uint8Array(S.analyser.fftSize);
+      const tick = () => {
+        if (!S.analyser) return;
+        S.analyser.getByteTimeDomainData(data);
+        let sum = 0;
+        for (let i = 0; i < data.length; i++) { const v = (data[i] - 128) / 128; sum += v * v; }
+        S.level = Math.min(1, Math.sqrt(sum / data.length) * 4.5);
+        S.hist = S.hist.concat([S.level]).slice(-48);
+        drawWave(mineCanvas, S.hist, '#4da3ff');
+        S.raf = requestAnimationFrame(tick);
+      };
+      tick();
+    } catch (e) { /* meter is a nicety */ }
+
+    if (canRecognise) startRecognition();
+  };
+
+  mineBtn.onclick = () => {
+    if (!S.url) return;
+    stopAudio();
+    markActive('mine');
+    const a = new Audio(S.url);
+    a.onended = () => markActive(null);
+    a.play().catch(() => markActive(null));
+  };
+
+  compareBtn.onclick = async () => {
+    if (!S.url) return;
+    await playOriginal();
+    await new Promise((res) => {
+      const done = () => { player.removeEventListener('ended', done); player.removeEventListener('error', done); res(); };
+      player.addEventListener('ended', done);
+      player.addEventListener('error', done);
+      setTimeout(res, 16000);
+    });
+    markActive('mine');
+    const a = new Audio(S.url);
+    a.onended = () => markActive(null);
+    a.play().catch(() => markActive(null));
+  };
+
+  saveBtn.onclick = () => {
+    if (!S.blob) return;
+    const ext = (S.blob.type || '').indexOf('mp4') >= 0 ? 'm4a' : 'webm';
+    const name = 'english-daily-day' + day.day + '-' + slugName(x.en) + '.' + ext;
+    const a = document.createElement('a');
+    a.href = S.url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => a.remove(), 1500);
+    toast('Saved ' + name + ' — send it to me on Telegram.');
+  };
+
+  q('[data-act="copy"]').onclick = async () => {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(x.en);
+      else {
+        const ta = document.createElement('textarea');
+        ta.value = x.en;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      toast('Copied: ' + x.en);
+    } catch (e) {
+      toast('Could not copy. The sentence is: ' + x.en);
+    }
+  };
+
+  panel._shadow = S;
 }
 
 function stopShadow(panel) {
+  const S = panel && panel._shadow;
+  if (S) {
+    S.recogActive = false;
+    S.analyser = null;
+    if (S.raf) cancelAnimationFrame(S.raf);
+  }
+  try { if (window.__sr) window.__sr.abort(); } catch (e) {}
   try { if (rec && rec.state === 'recording') rec.stop(); } catch (e) {}
-  if (window.__sr) { try { window.__sr.abort(); } catch (e) {} }
-}
-
-function startSR(heardEl, target, id) {
-  try {
-    const r = new SR();
-    window.__sr = r;
-    r.lang = 'en-US';
-    r.interimResults = false;
-    r.maxAlternatives = 1;
-    r.onresult = (ev) => {
-      const said = ev.results[0][0].transcript || '';
-      const d = diffWords(target, said);
-      const cls = d.score >= 85 ? 'good' : d.score >= 60 ? 'mid' : 'bad';
-      const marked = d.tw.map((w, i) => `<span class="${d.marks[i] === 'ok' ? 'ok' : 'miss'}">${esc(w)}</span>`).join(' ');
-      const extra = d.extra.length ? `<div class="extra" style="margin-top:6px">+ ${esc(d.extra.join(' '))}</div>` : '';
-      heardEl.innerHTML = `<div style="margin-bottom:8px">${marked}</div>${extra}
-        <div class="score-chip ${cls}">${d.score}% match · ${d.matched}/${d.tw.length} words</div>
-        <div class="hint" style="direction:ltr;text-align:left">I heard: “${esc(said || '—')}”</div>`;
-      state.shadow[id] = Math.max(state.shadow[id] || 0, d.score);
-      saveState();
-    };
-    r.onerror = (e) => {
-      if (e.error === 'no-speech') heardEl.textContent = 'I did not catch anything. Try again, a bit closer to the mic.';
-      else if (e.error === 'not-allowed') heardEl.textContent = 'Microphone is blocked for speech recognition.';
-      else heardEl.textContent = 'Speech recognition is not available right now (it needs a connection). Your recording still works.';
-    };
-    r.start();
-  } catch (e) { /* ignore */ }
 }
 
 /* ------------------------------------------------------------------ assessment */
