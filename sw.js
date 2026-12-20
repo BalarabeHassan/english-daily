@@ -1,5 +1,5 @@
 /* English Daily service worker — offline-first for the rig */
-const VERSION = '8551edb2cd';
+const VERSION = 'ea77cfe9a5';
 const CACHE = 'english-daily-' + VERSION;
 const CORE = [
   './',
@@ -53,6 +53,19 @@ self.addEventListener('fetch', (e) => {
       } catch (err) {
         return (await cache.match('./index.html')) || (await cache.match('./')) ||
           new Response('<h1>Offline</h1><p>Open English Daily once online first.</p>', { headers: { 'Content-Type': 'text/html' }, status: 200 });
+      }
+    }
+
+    /* data files change with every content update: network first, cache as the offline fallback */
+    if (url.pathname.indexOf('/data/') >= 0) {
+      try {
+        const res = await fetch(req);
+        if (res && res.ok) cache.put(req, res.clone());
+        return res;
+      } catch (err) {
+        const cached = await cache.match(req);
+        if (cached) return cached;
+        return new Response('{}', { headers: { 'Content-Type': 'application/json' }, status: 504 });
       }
     }
 
