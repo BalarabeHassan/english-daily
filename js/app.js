@@ -531,10 +531,16 @@ function drawWave(canvas, peaks, color) {
   g.clearRect(0, 0, w, h);
   const n = peaks ? peaks.length : 48;
   const bw = w / n;
+  if (!peaks) {
+    /* nothing recorded yet: a quiet dotted baseline, not a fake flat waveform */
+    g.fillStyle = 'rgba(143,162,189,.28)';
+    for (let i = 0; i < n; i += 2) g.fillRect(i * bw + bw * 0.3, h / 2 - 1, Math.max(1.5, bw * 0.4), 2);
+    return;
+  }
   for (let i = 0; i < n; i++) {
-    const v = peaks ? peaks[i] : 0;
+    const v = peaks[i];
     const bh = Math.max(2, v * (h - 8));
-    g.fillStyle = peaks ? color : 'rgba(143,162,189,.22)';
+    g.fillStyle = color;
     g.fillRect(i * bw + bw * 0.22, (h - bh) / 2, Math.max(1.5, bw * 0.56), bh);
   }
 }
