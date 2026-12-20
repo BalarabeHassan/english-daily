@@ -683,6 +683,7 @@ function openShadow(btn, day, W) {
       setHeard('This browser cannot record audio. Use “Copy the sentence” and send me a voice note on Telegram.');
       return;
     }
+    setHeard('<span class="muted">Waiting for the microphone…</span>');
     try {
       recStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
     } catch (err) {
@@ -729,7 +730,7 @@ function openShadow(btn, day, W) {
       } catch (e) { drawWave(mineCanvas, null, '#4da3ff'); }
       const said = S.finalText.trim();
       if (said) renderDiff(said);
-      else if (SR && !IS_STANDALONE) explainNoWords();
+      else if (SR && !standalone) explainNoWords();
       else if (standalone) setHeard('Saved in this panel. Listen to it next to the original, then send it to me on Telegram and I will correct it word by word.');
       else setHeard('Recording ready. Listen to it next to the original, or send it to me on Telegram.');
     };
