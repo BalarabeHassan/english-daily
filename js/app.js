@@ -486,6 +486,22 @@ function peaksFromBuffer(buffer, buckets) {
   return out.map((v) => v / top);
 }
 
+function bucketLevels(arr, n) {
+  if (!arr || !arr.length) return null;
+  const step = Math.max(1, arr.length / n);
+  const out = [];
+  for (let i = 0; i < n; i++) {
+    let m = 0;
+    for (let j = 0; j < step; j++) {
+      const v = arr[Math.floor(i * step) + j] || 0;
+      if (v > m) m = v;
+    }
+    out.push(m);
+  }
+  const top = Math.max.apply(null, out.concat([0.0001]));
+  return out.map((v) => v / top);
+}
+
 const waveCache = new Map();
 async function peaksFor(src, buckets) {
   if (!src) return null;
@@ -576,7 +592,7 @@ function openShadow(btn, day, W) {
   const compareBtn = q('[data-act="compare"]');
   const saveBtn = q('[data-act="save"]');
 
-  const S = { blob: null, url: null, peaks: null, recogActive: false, recogFatal: false, recogError: null, finalText: '', interim: '', analyser: null, raf: 0, hist: [], level: 0 };
+  const S = { blob: null, url: null, peaks: null, recogActive: false, recogFatal: false, recogError: null, finalText: '', interim: '', analyser: null, raf: 0, hist: [], env: [], level: 0 };
 
   const setHeard = (html) => { heardEl.innerHTML = html; };
   const markActive = (which) => {
@@ -701,6 +717,7 @@ function openShadow(btn, day, W) {
     S.recogError = null;
     S.recogFatal = false;
     S.hist = [];
+    S.env = [];
     chunks = [];
     try {
       rec = new MediaRecorder(recStream);
@@ -710,6 +727,10 @@ function openShadow(btn, day, W) {
     }
     rec.ondataavailable = (ev) => { if (ev.data && ev.data.size) chunks.push(ev.data); };
     rec.onstop = async () => {
+      /* stop the live meter first, otherwise it keeps painting over the take */
+      S.analyser = null;
+      if (S.raf) cancelAnimationFrame(S.raf);
+      S.raf = 0;
       const blob = new Blob(chunks, { type: (chunks[0] && chunks[0].type) || 'audio/webm' });
       S.blob = blob;
       if (S.url) URL.revokeObjectURL(S.url);
@@ -721,13 +742,20 @@ function openShadow(btn, day, W) {
       recStream = null;
       recBtn.innerHTML = '<span class="rec-dot"></span> Record again';
       markActive(null);
+      let drawn = false;
       try {
         const ctx = actx();
         const buf = await blob.arrayBuffer();
         const audio = await ctx.decodeAudioData(buf.slice(0));
         S.peaks = peaksFromBuffer(audio, 56);
-        drawWave(mineCanvas, S.peaks, '#4da3ff');
-      } catch (e) { drawWave(mineCanvas, null, '#4da3ff'); }
+        drawn = S.peaks.some((v) => v > 0.02);
+        if (drawn) drawWave(mineCanvas, S.peaks, '#4da3ff');
+      } catch (e) { /* some builds cannot decode their own recording */ }
+      if (!drawn) {
+        /* fall back to the level envelope captured while he was speaking */
+        const fromEnv = bucketLevels(S.env, 56);
+        if (fromEnv) drawWave(mineCanvas, fromEnv, '#4da3ff');
+      }
       const said = S.finalText.trim();
       if (said) renderDiff(said);
       else if (SR && !standalone) explainNoWords();
@@ -754,6 +782,7 @@ function openShadow(btn, day, W) {
         for (let i = 0; i < data.length; i++) { const v = (data[i] - 128) / 128; sum += v * v; }
         S.level = Math.min(1, Math.sqrt(sum / data.length) * 4.5);
         S.hist = S.hist.concat([S.level]).slice(-48);
+        if (S.env.length < 900) S.env.push(S.level);
         drawWave(mineCanvas, S.hist, '#4da3ff');
         S.raf = requestAnimationFrame(tick);
       };
