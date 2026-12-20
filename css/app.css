@@ -91,6 +91,13 @@ button{font:inherit;color:inherit}
 .crumbs a{color:var(--muted)}
 .crumbs .sep{opacity:.5}
 
+
+/* today marker + dated day header */
+.today-chip{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:99px;background:rgba(0,229,255,.14);border:1px solid rgba(0,229,255,.45);color:var(--cyan);font-size:10px;letter-spacing:.1em;vertical-align:middle;font-weight:700}
+.day-date{color:var(--dim);font-size:13px;margin-top:5px;letter-spacing:.02em}
+.wrange{color:var(--dim);font-size:12px;margin-top:3px}
+.note-bar{margin:12px 0 0;padding:11px 14px;border-radius:12px;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.35);color:#fde68a;font-size:13px;font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;direction:rtl;text-align:right;line-height:1.8}
+
 /* ---------- hero ---------- */
 .hero{
   position:relative;overflow:hidden;

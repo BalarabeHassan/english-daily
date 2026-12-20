@@ -34,7 +34,7 @@ function shuffled(arr, rnd) { const a = arr.slice(); for (let i = a.length - 1; 
 
 /* ------------------------------------------------------------------ store */
 const SKEY = 'ed.state.v1';
-const DEFAULT_STATE = { name: 'Hassan Abdelghany', days: {}, weeks: {}, shadow: {}, lastRoute: null };
+const DEFAULT_STATE = { name: 'Hassan Abdelghany', days: {}, weeks: {}, shadow: {}, opened: {}, lastOpened: null, lastRoute: null };
 let state = loadState();
 
 function loadState() {
@@ -187,6 +187,47 @@ function nextDayTarget() {
 
 function weekScore(w) { return state.weeks[w.id] || null; }
 
+/* ------------------------------------------------------------------ dates + today */
+function todayISO() {
+  const d = new Date();
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+function fmtDate(iso) {
+  if (!iso) return '';
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+}
+function allDayRefs() {
+  const out = [];
+  allWeeks().forEach(({ y, m, w }) => w.days.forEach((d) => out.push({ y, m, w, d })));
+  return out;
+}
+function pickTodayDay() {
+  const iso = todayISO();
+  const all = allDayRefs();
+  if (!all.length) return null;
+  const exact = all.find((x) => x.d.date === iso);
+  if (exact) return { ...exact, isToday: true };
+  const past = all.filter((x) => x.d.date && x.d.date < iso).sort((a, b) => (a.d.date < b.d.date ? 1 : -1));
+  if (past.length) return { ...past[0], isToday: false };
+  return { ...all[0], isToday: false };
+}
+function unopenedAvailable() {
+  const iso = todayISO();
+  return allDayRefs().filter((x) => x.d.date && x.d.date <= iso && !state.opened[x.d.id]);
+}
+/* home-screen badge: a day he has not opened yet is waiting */
+function updateBadge() {
+  try {
+    const n = unopenedAvailable().length;
+    if (n > 0) {
+      if (navigator.setAppBadge) Promise.resolve(navigator.setAppBadge(n)).catch(() => {});
+    } else if (navigator.clearAppBadge) {
+      Promise.resolve(navigator.clearAppBadge()).catch(() => {});
+    }
+  } catch (e) { /* badge unsupported: stay quiet */ }
+}
+
 /* ------------------------------------------------------------------ home */
 async function viewHome() {
   const idx = await getIndex();
@@ -200,6 +241,7 @@ async function viewHome() {
   const scores = Object.values(state.weeks).map((s) => s.best || 0);
   const best = scores.length ? Math.max(...scores) : null;
   const next = nextDayTarget();
+  const today = pickTodayDay();
 
   const weekCards = weeks.map(({ y: yy, m: mm, w }) => {
     const done = w.days.filter((d) => state.days[d.id]).length;
@@ -215,11 +257,12 @@ async function viewHome() {
   const view = $('#view');
   view.innerHTML = `
     <section class="hero">
-      <div class="eyebrow">${esc(m.label)} ${esc(String(y.year))} · Week 1</div>
-      <h1>${next ? esc(next.d.title) : 'All caught up'}</h1>
-      <p class="lead">${next ? esc(next.w.theme) : 'كل الأيام خلصت. راجع أو اعمل assessment تاني.'}</p>
+      <div class="eyebrow">${today ? (today.isToday ? 'Today · ' + esc(today.d.dateLabel) : 'Most recent day · ' + esc(today.d.dateLabel)) : 'No days yet'}</div>
+      <h1>${today ? esc(today.d.title) : 'Nothing here yet'}</h1>
+      <p class="lead">${today ? esc(today.w.theme) : ''}</p>
+      ${today && !today.isToday ? `<div class="note-bar">مفيش يوم لتاريخ النهارده (${esc(fmtDate(todayISO()))}) — ده أقرب يوم متاح.</div>` : ''}
       <div class="hero-row">
-        ${next ? `<a class="btn primary" href="#/${next.y.year}/${next.m.month}/${next.w.id}/${next.d.id}">Open ${esc(next.d.label)} →</a>` : ''}
+        ${today ? `<a class="btn primary" href="#/${today.y.year}/${today.m.month}/${today.w.id}/${today.d.id}">Open ${esc(today.d.label)} · ${esc(today.d.dateLabel)} →</a>` : ''}
         <a class="btn" href="#/${y.year}/${m.month}">Month view</a>
         <a class="btn ghost" href="#/vocab">Export vocabulary</a>
       </div>
@@ -248,10 +291,11 @@ async function viewMonth(year, month) {
     const sc = weekScore(w);
     const cards = w.days.map((d) => {
       const isDone = !!state.days[d.id];
-      return `<a class="day-card ${isDone ? 'done' : ''}" href="#/${year}/${month}/${w.id}/${d.id}">
-        <span class="dnum">${esc(d.label)}</span>
+      const dToday = !!d.date && d.date === todayISO();
+      return `<a class="day-card ${isDone ? 'done' : ''} ${dToday ? 'today' : ''}" href="#/${year}/${month}/${w.id}/${d.id}">
+        <span class="dnum">${esc(d.dateLabel || d.label)}</span>
         <span class="dtitle">${esc(d.title)}</span>
-        <span class="dmeta"><i class="dot ${isDone ? 'ok' : ''}"></i>${isDone ? 'Done' : '6 items'}</span>
+        <span class="dmeta"><i class="dot ${isDone ? 'ok' : dToday ? 'now' : ''}"></i>${dToday ? 'Today' : isDone ? 'Done' : '6 items'}</span>
       </a>`;
     }).join('');
     return `<section class="week" id="${esc(w.id)}">
@@ -260,6 +304,7 @@ async function viewMonth(year, month) {
         <div>
           <h3>${esc(w.title)}</h3>
           <div class="theme">${esc(w.theme)}</div>
+          ${w.rangeLabel ? `<div class="wrange">${esc(w.rangeLabel)}</div>` : ''}
         </div>
         <div class="week-tools">
           <a class="btn sm ${done === w.days.length ? 'primary' : ''}" href="#/${year}/${month}/${w.id}/assessment">Assessment${sc ? ' · ' + sc.best + '%' : ''}</a>
@@ -279,7 +324,7 @@ async function viewMonth(year, month) {
 }
 
 /* ------------------------------------------------------------------ day */
-async function viewDay(year, month, wid, did) {
+async function viewDay(year, month, wid, did, opts = {}) {
   await getIndex();
   setNav(year, month);
   const W = await getWeek(year, month, wid);
@@ -330,6 +375,16 @@ async function viewDay(year, month, wid, did) {
       </div>
     </div>`).join('');
 
+  const isToday = !!day.date && day.date === todayISO();
+  if (!state.opened[day.id]) {
+    /* counts as opened once he has actually spent a moment on it */
+    setTimeout(() => {
+      state.opened[day.id] = new Date().toISOString();
+      state.lastOpened = day.id;
+      saveState();
+      updateBadge();
+    }, 4000);
+  }
   const isDone = !!state.days[day.id];
   $('#view').innerHTML = `
     <div class="crumbs">
@@ -339,10 +394,12 @@ async function viewDay(year, month, wid, did) {
       <span>${esc(day.label || 'Day ' + day.day)}</span>
     </div>
     <header class="day-head">
-      <div class="eyebrow" style="color:var(--accent-2);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Week ${W.week.number} · ${esc(day.label || 'Day ' + day.day)}</div>
+      <div class="eyebrow" style="color:var(--accent-2);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Week ${W.week.number} · ${esc(day.label || 'Day ' + day.day)}${isToday ? ' <span class="today-chip">Today</span>' : ''}</div>
       <h1>${esc(day.title)}</h1>
       <div class="focus">${esc(day.focus)}</div>
+      <div class="day-date">${esc(day.dateLabel || '')}${day.date && day.dateLabel ? '' : ''}</div>
     </header>
+    ${opts.note ? `<div class="note-bar">${esc(opts.note)}</div>` : ''}
     ${day.lineOfTheDay ? `<div class="line-day">${esc(day.lineOfTheDay)}</div>` : ''}
 
     <div class="sec-head"><h2>Today's expressions</h2><span class="sub">3 new · play, then shadow</span></div>
@@ -662,7 +719,7 @@ async function viewCertificate(year, month, wid) {
       <div class="cert" id="cert">
         <div class="c-top">
           <div class="c-brand"><span class="mono">${monoSvg(40)}</span><b>English Daily</b></div>
-          <div class="c-week">Week ${w.number} · ${esc(W.month.label)} ${esc(String(year))}</div>
+          <div class="c-week">Week ${w.number}${w.rangeLabel ? ' · ' + esc(w.rangeLabel) : ' · ' + esc(W.month.label) + ' ' + esc(String(year))}</div>
         </div>
         <div class="c-mid">
           <div class="c-kicker">Certificate of completion</div>
@@ -865,7 +922,7 @@ async function buildPdf(blocks, items, label) {
     const rows = [];
     day.expressions.forEach((x) => rows.push({ en: x.en, ar: x.ar, ex: x.example, tag: 'Expression' }));
     day.vocab.forEach((v) => rows.push({ en: v.word, ar: v.ar, ex: v.example, tag: 'Word' }));
-    return `<div class="pdf-day"><h3>Day ${day.day} · ${esc(day.title)}</h3>
+    return `<div class="pdf-day"><h3>Day ${day.day} · ${esc(day.dateLabel || day.title)}${day.dateLabel ? ' · ' + esc(day.title) : ''}</h3>
       ${rows.map((r) => `<div class="pdf-row"><div class="l"><div class="en">${esc(r.en)}</div><div class="ex">${esc(r.ex)}</div></div><div class="ar">${esc(r.ar)}</div></div>`).join('')}
     </div>`;
   };
@@ -900,11 +957,22 @@ async function buildPdf(blocks, items, label) {
 
 /* ------------------------------------------------------------------ router */
 async function render() {
+  try { await getIndex(); } catch (e) { /* handled below */ }
   const hash = location.hash.replace(/^#\/?/, '');
   const parts = hash.split('/').filter(Boolean);
   stopAudio();
   try {
-    if (!parts.length) { await viewHome(); return; }
+    if (!parts.length) {
+      const pick = pickTodayDay();
+      if (pick) {
+        const note = pick.isToday ? null : `مفيش محتوى لتاريخ النهارده (${fmtDate(todayISO())}) — ده أقرب يوم متاح: ${pick.d.dateLabel || ''}.`;
+        await viewDay(pick.y.year, pick.m.month, pick.w.id, pick.d.id, { note });
+        return;
+      }
+      await viewHome();
+      return;
+    }
+    if (parts[0] === 'home') { await viewHome(); return; }
     if (parts[0] === 'vocab') { await viewVocab(); return; }
     const [year, month, rest, rest2] = parts;
     if (!rest) { await viewMonth(year, month); return; }
@@ -940,7 +1008,10 @@ window.addEventListener('offline', netState);
 /* boot */
 (async function boot() {
   try { await getIndex(); } catch (e) { console.error(e); }
+  updateBadge();
   await render();
+  updateBadge();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) updateBadge(); });
   netState();
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
