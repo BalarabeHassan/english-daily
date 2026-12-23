@@ -15,6 +15,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d7/d7x1-n.mp3",
         "slow": "audio/2026-12-w1-d7/d7x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/let mi noʊ/",
+        "ar": "لِت مي نو",
+        "syl": "Let·me·know",
+        "stress": 3,
+        "tip": "الـ t في let بتدخل في الـ m: «لِمي نو»."
       }
     },
     {
@@ -26,6 +33,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d7/d7x2-n.mp3",
         "slow": "audio/2026-12-w1-d7/d7x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɪts nɑːt ə bɪɡ diːl/",
+        "ar": "إتس نوت أ بج ديل",
+        "syl": "It's·not·a·big·deal",
+        "stress": 5,
+        "tip": "الـ a بتتقال همزة خفيفة، والضغط كله على deal."
       }
     },
     {
@@ -37,6 +51,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d7/d7x3-n.mp3",
         "slow": "audio/2026-12-w1-d7/d7x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪm nɑːt ʃʊr əˈbaʊt ðæt/",
+        "ar": "آيم نوت شور أباونت ذات",
+        "syl": "I'm·not·sure·a·bout·that",
+        "stress": 5,
+        "tip": "sure = «شور»، وabout الضغط على bout، وthat بـ /ð/ (ذ)."
       }
     }
   ],
@@ -46,21 +67,42 @@
       "word": "report",
       "pos": "noun",
       "ar": "تقرير",
-      "example": "Send the daily report before noon."
+      "example": "Send the daily report before noon.",
+      "pron": {
+        "ipa": "/rɪˈpɔːrt/",
+        "ar": "رِبورت",
+        "syl": "re·port",
+        "stress": 2,
+        "tip": "الاسم الضغط على port: «رِبورت»."
+      }
     },
     {
       "id": "d7v2",
       "word": "figure",
       "pos": "noun",
       "ar": "رقم",
-      "example": "These figures don't match."
+      "example": "These figures don't match.",
+      "pron": {
+        "ipa": "/ˈfɪɡjər/",
+        "ar": "فِيجَر",
+        "syl": "fig·ure",
+        "stress": 1,
+        "tip": "الـ g هنا /ɡ/، والآخر «جَر»: «فِيجَر»."
+      }
     },
     {
       "id": "d7v3",
       "word": "double-check",
       "pos": "verb",
       "ar": "يراجع تاني",
-      "example": "Double-check the pressure before you log it."
+      "example": "Double-check the pressure before you log it.",
+      "pron": {
+        "ipa": "/ˈdʌbl tʃek/",
+        "ar": "دَبَل تشيك",
+        "syl": "doub·le·check",
+        "stress": 1,
+        "tip": "الـ b في double صامتة: «دَبَل تشيك»."
+      }
     }
   ],
   "review": [

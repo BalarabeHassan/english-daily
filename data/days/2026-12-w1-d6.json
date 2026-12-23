@@ -15,6 +15,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d6/d6x1-n.mp3",
         "slow": "audio/2026-12-w1-d6/d6x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/fer ɪˈnʌf/",
+        "ar": "فير إنَاف",
+        "syl": "fair·e·nough",
+        "stress": 2,
+        "tip": "الضغط على nough، والـ gh صامتة: «إنَاف»."
       }
     },
     {
@@ -26,6 +33,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d6/d6x2-n.mp3",
         "slow": "audio/2026-12-w1-d6/d6x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt/",
+        "ar": "لونج ستوري شورت",
+        "syl": "Long·sto·ry·short",
+        "stress": 2,
+        "tip": "الـ ng /ŋ/ من غير جيم واضحة، والضغط على sto."
       }
     },
     {
@@ -37,6 +51,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d6/d6x3-n.mp3",
         "slow": "audio/2026-12-w1-d6/d6x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/teɪk jər taɪm/",
+        "ar": "تيك يور تايم",
+        "syl": "Take·your·time",
+        "stress": 3,
+        "tip": "your هنا خفيفة: «يور» من غير تشديد الراء."
       }
     }
   ],
@@ -46,21 +67,42 @@
       "word": "safety",
       "pos": "noun",
       "ar": "سلامة",
-      "example": "Safety first, always wear your gloves."
+      "example": "Safety first, always wear your gloves.",
+      "pron": {
+        "ipa": "/ˈseɪfti/",
+        "ar": "سيفتي",
+        "syl": "safe·ty",
+        "stress": 1,
+        "tip": "الـ ea /eɪ/: «سيفتي» مش «سافتي»."
+      }
     },
     {
       "id": "d6v2",
       "word": "warning",
       "pos": "noun",
       "ar": "تحذير",
-      "example": "There's a warning sign on the door."
+      "example": "There's a warning sign on the door.",
+      "pron": {
+        "ipa": "/ˈwɔːrnɪŋ/",
+        "ar": "وورنِنج",
+        "syl": "warn·ing",
+        "stress": 1,
+        "tip": "الـ ng في الآخر /ŋ/ من غير جيم واضحة."
+      }
     },
     {
       "id": "d6v3",
       "word": "permission",
       "pos": "noun",
       "ar": "إذن",
-      "example": "You need permission to enter the area."
+      "example": "You need permission to enter the area.",
+      "pron": {
+        "ipa": "/pərˈmɪʃn/",
+        "ar": "بِرمِشن",
+        "syl": "per·mis·sion",
+        "stress": 2,
+        "tip": "الضغط على mis، والـ sion تنطق /ʃn/: «بِرمِشن»."
+      }
     }
   ],
   "review": [

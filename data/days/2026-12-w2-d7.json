@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-w2-d7",
+  "week": 2,
+  "day": 7,
+  "title": "Same to you",
+  "focus": "Good wishes and easy small talk",
+  "lineOfTheDay": "آخر يوم في الأسبوع وأول يوم في السنة: تتمنى لحد، وترد التحية، وتقول نتكلم بعدين.",
+  "expressions": [
+    {
+      "id": "d7x1",
+      "en": "Same to you",
+      "ar": "وانت كمان / كل سنة وانت طيب",
+      "example": "Happy New Year! — Same to you, have a good one.",
+      "note": "الرد المختصر على أي تمني: عيد سعيد، أجازة سعيدة، يوم حلو. بتتقال في الشغل برضه.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d7/d7x1-n.mp3",
+        "slow": "audio/2026-12-w2-d7/d7x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/seɪm tu juː/",
+        "ar": "سيم تو يو",
+        "syl": "Same·to·you",
+        "stress": 1,
+        "tip": "to هنا خفيفة «تو» والضغط على Same."
+      }
+    },
+    {
+      "id": "d7x2",
+      "en": "Have a good one",
+      "ar": "يوم سعيد / خليك طيب",
+      "example": "I'm off now. — Alright, have a good one.",
+      "note": "وداع ودي جداً بدون \"goodbye\". بتتقال في نهاية الوردية أو قبل أجازة.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d7/d7x2-n.mp3",
+        "slow": "audio/2026-12-w2-d7/d7x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/hæv ə ɡʊd wʌn/",
+        "ar": "هاڤ أ جود وَن",
+        "syl": "Have·a·good·one",
+        "stress": 3,
+        "tip": "have هنا /hæv/ بـ v مسموعة (ڤ)، والضغط على good."
+      }
+    },
+    {
+      "id": "d7x3",
+      "en": "Let's catch up after the holiday",
+      "ar": "نتكلم بعد الأجازة",
+      "example": "No rush on the report, let's catch up after the holiday.",
+      "note": "catch up = نتكلم ونعرف آخر الأخبار. بتقفل الكلام بود من غير ما تحدد ميعاد.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d7/d7x3-n.mp3",
+        "slow": "audio/2026-12-w2-d7/d7x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/lets kætʃ ʌp ˈæftər ðə ˈhɑːlədeɪ/",
+        "ar": "لِتس كاتش أب أفتَر ذَ هولِديه",
+        "syl": "Let's·catch·up·af·ter·the·hol·i·day",
+        "stress": 7,
+        "tip": "catch فيها /tʃ/ (تش)، والضغط على hol."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d7v1",
+      "word": "holiday",
+      "pos": "noun",
+      "ar": "أجازة / عيد",
+      "example": "The holiday starts tomorrow, the office is closed.",
+      "pron": {
+        "ipa": "/ˈhɑːlədeɪ/",
+        "ar": "هولِديه",
+        "syl": "hol·i·day",
+        "stress": 1,
+        "tip": "الـ o /ɑː/ «هو»، والآخر -day «ديه» مش «داي»."
+      }
+    },
+    {
+      "id": "d7v2",
+      "word": "cheers",
+      "pos": "exclamation",
+      "ar": "في صحتك / شكراً",
+      "example": "Cheers, I owe you one.",
+      "pron": {
+        "ipa": "/tʃɪrz/",
+        "ar": "تشيرز",
+        "syl": "cheers",
+        "stress": 1,
+        "tip": "فيها /tʃ/ (تش) والآخر /z/: «تشيرز» مش «تشيرس»."
+      }
+    },
+    {
+      "id": "d7v3",
+      "word": "celebrate",
+      "pos": "verb",
+      "ar": "يحتفل",
+      "example": "We'll celebrate at the camp after the shift.",
+      "pron": {
+        "ipa": "/ˈselɪbreɪt/",
+        "ar": "سِلِبرِيت",
+        "syl": "cel·e·brate",
+        "stress": 1,
+        "tip": "الضغط على cel، والآخر -brate «بريت» مش «بريت» بمدّ."
+      }
+    }
+  ],
+  "review": [
+    "d5x2",
+    "d6x1",
+    "d6v3"
+  ],
+  "date": "2027-01-01",
+  "dateLabel": "Friday 1 January",
+  "weekday": "Fri"
+}

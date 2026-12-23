@@ -15,6 +15,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d4/d4x1-n.mp3",
         "slow": "audio/2026-12-w1-d4/d4x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ðæt wɜːrks fər mi/",
+        "ar": "ذات ووركس فور مي",
+        "syl": "That·works·for·me",
+        "stress": 2,
+        "tip": "that بـ /ð/ (ذ)، والـ works آخرها s مش z."
       }
     },
     {
@@ -26,6 +33,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d4/d4x2-n.mp3",
         "slow": "audio/2026-12-w1-d4/d4x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/kiːp mi ˈpoʊstɪd/",
+        "ar": "كيب مي بوستِد",
+        "syl": "Keep·me·post·ed",
+        "stress": 3,
+        "tip": "الـ -ed هنا /ɪd/: «بوستِد» بمقطع زيادة."
       }
     },
     {
@@ -37,6 +51,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d4/d4x3-n.mp3",
         "slow": "audio/2026-12-w1-d4/d4x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɪts ʌp tə juː/",
+        "ar": "إتس أب تو يو",
+        "syl": "It's·up·to·you",
+        "stress": 4,
+        "tip": "to هنا خفيفة: «تو» مش «توو»."
       }
     }
   ],
@@ -46,21 +67,41 @@
       "word": "crew",
       "pos": "noun",
       "ar": "طقم / فريق الوردية",
-      "example": "The night crew is short today."
+      "example": "The night crew is short today.",
+      "pron": {
+        "ipa": "/kruː/",
+        "ar": "كرو",
+        "syl": "crew",
+        "stress": 1
+      }
     },
     {
       "id": "d4v2",
       "word": "tool",
       "pos": "noun",
       "ar": "عدة",
-      "example": "Put the tools back in the box."
+      "example": "Put the tools back in the box.",
+      "pron": {
+        "ipa": "/tuːl/",
+        "ar": "توول",
+        "syl": "tool",
+        "stress": 1,
+        "tip": "الـ l في الآخر لام واضحة، من غير ما تبقى «تو»."
+      }
     },
     {
       "id": "d4v3",
       "word": "tighten",
       "pos": "verb",
       "ar": "يحكم / يشد",
-      "example": "Tighten the connection before you open the valve."
+      "example": "Tighten the connection before you open the valve.",
+      "pron": {
+        "ipa": "/ˈtaɪtn/",
+        "ar": "تايتِن",
+        "syl": "tigh·ten",
+        "stress": 1,
+        "tip": "الـ g صامتة: «تايتِن» مش «تايجتن»."
+      }
     }
   ],
   "review": [

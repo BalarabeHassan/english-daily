@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-w2-d6",
+  "week": 2,
+  "day": 6,
+  "title": "Tomorrow and after",
+  "focus": "Plans, depends and promises",
+  "lineOfTheDay": "النهارده تتكلم عن بكرة: هتعمل إيه، وإيه اللي على حسب الظروف.",
+  "expressions": [
+    {
+      "id": "d6x1",
+      "en": "I'll see what I can do",
+      "ar": "هشوف أعمل إيه",
+      "example": "I can't promise a crane today, but I'll see what I can do.",
+      "note": "وعد حذر: بتقول إنك هتحاول من غير ما تضمن. أحسن من \"yes\" وبعدين تعتذر.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d6/d6x1-n.mp3",
+        "slow": "audio/2026-12-w2-d6/d6x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪl siː wʌt aɪ kən duː/",
+        "ar": "آيل سي وَت آي كن دو",
+        "syl": "I'll·see·what·I·can·do",
+        "stress": 2,
+        "tip": "what وcan خفاف في النص، والضغط على see وdo."
+      }
+    },
+    {
+      "id": "d6x2",
+      "en": "It depends",
+      "ar": "على حسب",
+      "example": "It depends on the weather. If it clears, we go up.",
+      "note": "depends on = على حسب. بتفتح بيها الاحتمالات بدل ما تدّي جواب واحد.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d6/d6x2-n.mp3",
+        "slow": "audio/2026-12-w2-d6/d6x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɪt dɪˈpendz/",
+        "ar": "إت دِپِندز",
+        "syl": "It·de·pends",
+        "stress": 2,
+        "tip": "فيها /p/ مهموسة، والآخر -ds «دز» مع بعض."
+      }
+    },
+    {
+      "id": "d6x3",
+      "en": "We'll cross that bridge when we come to it",
+      "ar": "نحلها لما نوصلها",
+      "example": "Nobody knows the client's answer yet, we'll cross that bridge when we come to it.",
+      "note": "بتأجل مشكلة لوقتها بدل ما تقلق عليها بدري. بتتقال كتير في الشغل.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d6/d6x3-n.mp3",
+        "slow": "audio/2026-12-w2-d6/d6x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/wɪl krɔːs ðæt brɪdʒ wen wi kʌm tu ɪt/",
+        "ar": "ويل كروس ذات برِج وين وي كَم تو إت",
+        "syl": "We'll·cross·that·bridge·when·we·come·to·it",
+        "stress": 3,
+        "tip": "bridge فيها /dʒ/ (ج مصرية)، والضغط على cross."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d6v1",
+      "word": "leave",
+      "pos": "noun",
+      "ar": "أجازة",
+      "example": "I've got three days of leave in January.",
+      "pron": {
+        "ipa": "/liːv/",
+        "ar": "لييڤ",
+        "syl": "leave",
+        "stress": 1,
+        "tip": "فيها /v/ (ڤ) مش f، والـ ea طويلة: «لييڤ»."
+      }
+    },
+    {
+      "id": "d6v2",
+      "word": "arrangement",
+      "pos": "noun",
+      "ar": "ترتيب / اتفاق",
+      "example": "The arrangement is we cover for each other.",
+      "pron": {
+        "ipa": "/əˈreɪndʒmənt/",
+        "ar": "أرينجمِنت",
+        "syl": "ar·range·ment",
+        "stress": 2,
+        "tip": "الضغط على range، والـ g ج مصرية: «أرينج»."
+      }
+    },
+    {
+      "id": "d6v3",
+      "word": "confirm",
+      "pos": "verb",
+      "ar": "يأكد",
+      "example": "Can you confirm the time by tonight?",
+      "pron": {
+        "ipa": "/kənˈfɜːrm/",
+        "ar": "كنفِرم",
+        "syl": "con·firm",
+        "stress": 2,
+        "tip": "الضغط على firm، والـ r مسموعة: «فِرم»."
+      }
+    }
+  ],
+  "review": [
+    "d4x2",
+    "d5x1",
+    "d5v1"
+  ],
+  "date": "2026-12-31",
+  "dateLabel": "Thursday 31 December",
+  "weekday": "Thu"
+}

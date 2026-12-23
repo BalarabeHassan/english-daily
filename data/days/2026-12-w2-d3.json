@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-w2-d3",
+  "week": 2,
+  "day": 3,
+  "title": "I'd push back",
+  "focus": "Disagreeing without a fight",
+  "lineOfTheDay": "النهارده تعترض على رأي من غير ما تخسر اللي قدامك.",
+  "expressions": [
+    {
+      "id": "d3x1",
+      "en": "I see your point, but",
+      "ar": "فاهم وجهة نظرك، بس",
+      "example": "I see your point, but we'd lose half a day doing it that way.",
+      "note": "أدب في الاعتراض: بتوافق على كلامه الأول وبعدين تحط رأيك. أحسن من \"no\" على طول.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d3/d3x1-n.mp3",
+        "slow": "audio/2026-12-w2-d3/d3x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪ siː jər pɔɪnt bʌt/",
+        "ar": "آي سي يور بوينت بَـت",
+        "syl": "I·see·your·point·but",
+        "stress": 4,
+        "tip": "your هنا خفيفة «يور»، والضغط على point."
+      }
+    },
+    {
+      "id": "d3x2",
+      "en": "That's not going to work for us",
+      "ar": "ده مش هيمشي معانا",
+      "example": "That's not going to work for us, we're two men short.",
+      "note": "رفض واضح من غير تجريح. بتقول المشكلة بعدها على طول عشان تبقى مقنعة.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d3/d3x2-n.mp3",
+        "slow": "audio/2026-12-w2-d3/d3x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ðæts nɑːt ɡoʊɪŋ tə wɜːrk fər ʌs/",
+        "ar": "ذاتس نوت جوينج تو وورك فور أس",
+        "syl": "That's·not·go·ing·to·work·for·us",
+        "stress": 6,
+        "tip": "That's بـ /ð/ (ذ)، والضغط على work."
+      }
+    },
+    {
+      "id": "d3x3",
+      "en": "Can we park that for now?",
+      "ar": "نأجلها دلوقتي؟",
+      "example": "Can we park that for now and finish the report first?",
+      "note": "park = تأجل فكرة من غير ما ترفضها. بتستخدمها في الاجتماعات لما الوقت مش مناسب.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d3/d3x3-n.mp3",
+        "slow": "audio/2026-12-w2-d3/d3x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/kən wi pɑːrk ðæt fər naʊ/",
+        "ar": "كن وي بارك ذات فور ناو",
+        "syl": "Can·we·park·that·for·now",
+        "stress": 3,
+        "tip": "الـ r في park أمريكية مسموعة: «بارك» مش «باك»."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d3v1",
+      "word": "concern",
+      "pos": "noun",
+      "ar": "قلق / ملاحظة",
+      "example": "I have one concern about the casing plan.",
+      "pron": {
+        "ipa": "/kənˈsɜːrn/",
+        "ar": "كنسِرن",
+        "syl": "con·cern",
+        "stress": 2,
+        "tip": "الضغط على المقطع التاني: «كنسِرن»."
+      }
+    },
+    {
+      "id": "d3v2",
+      "word": "priority",
+      "pos": "noun",
+      "ar": "أولوية",
+      "example": "Safety is the first priority today.",
+      "pron": {
+        "ipa": "/praɪˈɔːrəti/",
+        "ar": "براي أورِتي",
+        "syl": "pri·or·i·ty",
+        "stress": 2,
+        "tip": "الضغط على or: «براي-أو-رِتي»، والـ t في الآخر خفيفة زي d."
+      }
+    },
+    {
+      "id": "d3v3",
+      "word": "compromise",
+      "pos": "noun",
+      "ar": "حل وسط",
+      "example": "We reached a compromise on the start time.",
+      "pron": {
+        "ipa": "/ˈkɑːmprəmaɪz/",
+        "ar": "كومبرُمايز",
+        "syl": "com·pro·mise",
+        "stress": 1,
+        "tip": "الـ o الأولى /ɑː/ «كوم»، والآخر -mise تنطق «مايز» بـ z."
+      }
+    }
+  ],
+  "review": [
+    "d1x2",
+    "d2x1",
+    "d2v1"
+  ],
+  "date": "2026-12-28",
+  "dateLabel": "Monday 28 December",
+  "weekday": "Mon"
+}

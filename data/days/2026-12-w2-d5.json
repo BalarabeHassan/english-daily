@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-w2-d5",
+  "week": 2,
+  "day": 5,
+  "title": "Rough numbers",
+  "focus": "Numbers, estimates and readings",
+  "lineOfTheDay": "النهارده تتكلم بالأرقام: تقريب، ومتوسط، وقراءة على العدّاد.",
+  "expressions": [
+    {
+      "id": "d5x1",
+      "en": "Give or take",
+      "ar": "تقريباً / زيادة أو ناقص",
+      "example": "We're two hours out, give or take.",
+      "note": "بتقولها مع أي رقم تقريبي. أحسن من \"about\" لما الرقم مش مظبوط.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d5/d5x1-n.mp3",
+        "slow": "audio/2026-12-w2-d5/d5x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɡɪv ɔːr teɪk/",
+        "ar": "جِڤ أور تيك",
+        "syl": "Give·or·take",
+        "stress": 1,
+        "tip": "or هنا خفيفة «أور» من غير تشديد الراء."
+      }
+    },
+    {
+      "id": "d5x2",
+      "en": "It's within range",
+      "ar": "في الحدود المسموحة",
+      "example": "The gas reading is within range, we can carry on.",
+      "note": "range = الحدود. بتطمّن إن القراءة مقبولة قبل ما تكمل شغل.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d5/d5x2-n.mp3",
+        "slow": "audio/2026-12-w2-d5/d5x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɪts wɪˈðɪn reɪndʒ/",
+        "ar": "إتس وِذِن رينج",
+        "syl": "It's·with·in·range",
+        "stress": 3,
+        "tip": "within فيها /ð/ (ذ)، والضغط على in."
+      }
+    },
+    {
+      "id": "d5x3",
+      "en": "Off the top of my head",
+      "ar": "من غير ما أراجع / على ما أتذكر",
+      "example": "Off the top of my head, we've got about forty joints left.",
+      "note": "بتدي رقم تقريبي وانت مش متأكد، وبتقولها قبل الرقم عشان تبرّي نفسك.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d5/d5x3-n.mp3",
+        "slow": "audio/2026-12-w2-d5/d5x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɔːf ðə tɑːp əv maɪ hed/",
+        "ar": "أوف ذَ توب أڤ ماي هيد",
+        "syl": "Off·the·top·of·my·head",
+        "stress": 3,
+        "tip": "of هنا /əv/ (أڤ)، وtop الضغط عليها."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d5v1",
+      "word": "estimate",
+      "pos": "noun",
+      "ar": "تقدير",
+      "example": "My estimate is ten cubic metres.",
+      "pron": {
+        "ipa": "/ˈestɪmət/",
+        "ar": "إستِمِت",
+        "syl": "es·ti·mate",
+        "stress": 1,
+        "tip": "الاسم آخره خفيف «مِت»؛ الفعل estimate آخره «ميت»."
+      }
+    },
+    {
+      "id": "d5v2",
+      "word": "average",
+      "pos": "noun",
+      "ar": "متوسط",
+      "example": "The average rate was twelve metres an hour.",
+      "pron": {
+        "ipa": "/ˈævərɪdʒ/",
+        "ar": "أڤرِج",
+        "syl": "av·er·age",
+        "stress": 1,
+        "tip": "فيها /v/ (ڤ)، والآخر -age «إج» مش «إيج»."
+      }
+    },
+    {
+      "id": "d5v3",
+      "word": "reading",
+      "pos": "noun",
+      "ar": "قراءة",
+      "example": "Write the reading down before you reset it.",
+      "pron": {
+        "ipa": "/ˈriːdɪŋ/",
+        "ar": "ريدِنج",
+        "syl": "read·ing",
+        "stress": 1,
+        "tip": "الـ ea هنا /iː/ طويلة: «رييدِنج»، والـ ng /ŋ/ من غير جيم واضحة."
+      }
+    }
+  ],
+  "review": [
+    "d3x3",
+    "d4x1",
+    "d4v3"
+  ],
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday 30 December",
+  "weekday": "Wed"
+}

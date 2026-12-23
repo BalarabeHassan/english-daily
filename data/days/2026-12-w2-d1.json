@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-w2-d1",
+  "week": 2,
+  "day": 1,
+  "title": "Say that again",
+  "focus": "Asking someone to repeat or explain",
+  "lineOfTheDay": "النهارده تطلب من حد يعيد الكلام من غير ما تحس إنك مش فاهم حاجة.",
+  "expressions": [
+    {
+      "id": "d1x1",
+      "en": "Can you run that by me again?",
+      "ar": "ممكن تعيدها عليّ تاني؟",
+      "example": "Sorry, the line was bad. Can you run that by me again?",
+      "note": "run something by someone = تعرض عليه حاجة، وهنا معناها عيد الكلام عليّ. مؤدبة جداً وطبيعية في الشغل.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d1/d1x1-n.mp3",
+        "slow": "audio/2026-12-w2-d1/d1x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/kən juː rʌn ðæt baɪ mi əˈɡen/",
+        "ar": "كن يو رَن ذات باي مي أجين",
+        "syl": "Can·you·run·that·by·me·a·gain",
+        "stress": 3,
+        "tip": "الـ that بـ /ð/ (ذ) مش /θ/ (ث)."
+      }
+    },
+    {
+      "id": "d1x2",
+      "en": "Just to be clear",
+      "ar": "عشان الكلام يبقى واضح",
+      "example": "Just to be clear, we're shutting down at six.",
+      "note": "بتفتح بيها توضيح قبل ما تكمل، مش اعتراض. بتتقال كتير في الاجتماعات والإيميلات.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d1/d1x2-n.mp3",
+        "slow": "audio/2026-12-w2-d1/d1x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/dʒʌst tə bi klɪr/",
+        "ar": "جَست تو بي كلير",
+        "syl": "Just·to·be·clear",
+        "stress": 4,
+        "tip": "to هنا خفيفة: «تو» مش «توو»."
+      }
+    },
+    {
+      "id": "d1x3",
+      "en": "Does that make sense?",
+      "ar": "الكلام ده مفهوم؟",
+      "example": "I'll send the plan tonight. Does that make sense?",
+      "note": "بتتأكد إن اللي قدامك فهم. بين الزمايل عادي، لكن مع الريس أحسن \"any questions?\".",
+      "audio": {
+        "normal": "audio/2026-12-w2-d1/d1x3-n.mp3",
+        "slow": "audio/2026-12-w2-d1/d1x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/dʌz ðæt meɪk sens/",
+        "ar": "دَز ذات ميك سِنس",
+        "syl": "Does·that·make·sense",
+        "stress": 4,
+        "tip": "الـ s في Does تنطق /z/: «دَز» مش «دَس»."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d1v1",
+      "word": "briefing",
+      "pos": "noun",
+      "ar": "إحاطة / اجتماع قصير قبل الشغل",
+      "example": "The briefing is at six, before we go up.",
+      "pron": {
+        "ipa": "/ˈbriːfɪŋ/",
+        "ar": "بريـفِنج",
+        "syl": "brief·ing",
+        "stress": 1,
+        "tip": "الـ ie هنا /iː/ طويلة: «برييف» مش «بريف» قصيرة."
+      }
+    },
+    {
+      "id": "d1v2",
+      "word": "valve",
+      "pos": "noun",
+      "ar": "صمام / بلف",
+      "example": "Close the valve before you change the gauge.",
+      "pron": {
+        "ipa": "/vælv/",
+        "ar": "ڤالڤ",
+        "syl": "valve",
+        "stress": 1,
+        "tip": "فيها /v/ في الأول والآخر (ڤ)، مش باء."
+      }
+    },
+    {
+      "id": "d1v3",
+      "word": "pressure",
+      "pos": "noun",
+      "ar": "ضغط",
+      "example": "The pressure is holding steady.",
+      "pron": {
+        "ipa": "/ˈpreʃər/",
+        "ar": "بريشَر",
+        "syl": "pres·sure",
+        "stress": 1,
+        "tip": "فيها /p/ مهموسة، والآخر -sure تنطق /ʃər/: «بريشَر»."
+      }
+    }
+  ],
+  "review": [],
+  "date": "2026-12-26",
+  "dateLabel": "Saturday 26 December",
+  "weekday": "Sat"
+}

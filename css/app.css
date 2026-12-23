@@ -399,3 +399,14 @@ button{font:inherit;color:inherit}
   .top-actions{margin-left:auto}
   .btn.ghost{padding:8px 10px;font-size:12px}
 }
+
+/* How to say it */
+.pron{margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel-2)}
+.pron-lbl{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);font-weight:700;margin-bottom:6px}
+.pron-line{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
+.pron-ipa{color:var(--accent-2);font-size:15px;letter-spacing:.2px;font-weight:600}
+.pron-ar{color:var(--text-2);font-size:14px}
+.pron-syl{margin-top:5px;color:var(--muted);font-size:13px;letter-spacing:.4px}
+.pron-syl b{color:var(--text);font-weight:700}
+.pron-syl .psep{color:var(--dim);margin:0 5px}
+.pron-tip{margin-top:7px;font-size:12.5px;line-height:1.75;color:var(--muted)}

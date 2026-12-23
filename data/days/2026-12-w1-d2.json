@@ -15,6 +15,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d2/d2x1-n.mp3",
         "slow": "audio/2026-12-w1-d2/d2x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/noʊ ˈwɜːriz/",
+        "ar": "نو وَريز",
+        "syl": "No·wor·ries",
+        "stress": 2,
+        "tip": "الـ or هنا مش «وو» طويلة: «وَريز» بضمّة قصيرة."
       }
     },
     {
@@ -26,6 +33,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d2/d2x2-n.mp3",
         "slow": "audio/2026-12-w1-d2/d2x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ber wɪð mi/",
+        "ar": "بير وِذ مي",
+        "syl": "Bear·with·me",
+        "stress": 1,
+        "tip": "with هنا بـ /ð/ (ذ) مش /θ/ (ث)."
       }
     },
     {
@@ -37,6 +51,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d2/d2x3-n.mp3",
         "slow": "audio/2026-12-w1-d2/d2x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪl sɔːrt ɪt aʊt/",
+        "ar": "آيل سورت إت آوت",
+        "syl": "I'll·sort·it·out",
+        "stress": 2,
+        "tip": "الـ t في sort it بتتحوّل لحاجة قريبة من الدال: «سورِدِت»."
       }
     }
   ],
@@ -46,21 +67,41 @@
       "word": "deadline",
       "pos": "noun",
       "ar": "آخر موعد",
-      "example": "The deadline is Friday morning."
+      "example": "The deadline is Friday morning.",
+      "pron": {
+        "ipa": "/ˈdedlaɪn/",
+        "ar": "ديدلاين",
+        "syl": "dead·line",
+        "stress": 1,
+        "tip": "dead تنطق «ديد» مش «دييد»."
+      }
     },
     {
       "id": "d2v2",
       "word": "spare",
       "pos": "adjective",
       "ar": "احتياطي",
-      "example": "Do we have a spare valve on site?"
+      "example": "Do we have a spare valve on site?",
+      "pron": {
+        "ipa": "/sper/",
+        "ar": "سبير",
+        "syl": "spare",
+        "stress": 1,
+        "tip": "فيها /p/ مهموسة؛ لو قلبتها باء عربية تبقى كلمة تانية."
+      }
     },
     {
       "id": "d2v3",
       "word": "stock",
       "pos": "noun",
       "ar": "مخزون",
-      "example": "Check the stock before you order."
+      "example": "Check the stock before you order.",
+      "pron": {
+        "ipa": "/stɑːk/",
+        "ar": "ستوك",
+        "syl": "stock",
+        "stress": 1
+      }
     }
   ],
   "review": [

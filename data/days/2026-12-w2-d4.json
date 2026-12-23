@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-w2-d4",
+  "week": 2,
+  "day": 4,
+  "title": "Over to you",
+  "focus": "Handing work over and asking for a hand",
+  "lineOfTheDay": "النهارده تسلّم شغل لحد، وتطلب مساعدة من غير ما تحس إنك بتتعب حد.",
+  "expressions": [
+    {
+      "id": "d4x1",
+      "en": "Can you take this one?",
+      "ar": "ممكن تاخد الحاجة دي؟",
+      "example": "I'm on the cement job. Can you take this one?",
+      "note": "take = تاخد المهمة. أسهل وأخف من \"I want you to do this\".",
+      "audio": {
+        "normal": "audio/2026-12-w2-d4/d4x1-n.mp3",
+        "slow": "audio/2026-12-w2-d4/d4x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/kən ju teɪk ðɪs wʌn/",
+        "ar": "كن يو تيك ذِس وَن",
+        "syl": "Can·you·take·this·one",
+        "stress": 3,
+        "tip": "this بـ /ð/ (ذ) والـ s في الآخر /s/."
+      }
+    },
+    {
+      "id": "d4x2",
+      "en": "I'll leave it with you",
+      "ar": "هسيبها معاك",
+      "example": "The papers are on your desk, I'll leave it with you.",
+      "note": "بتسلم الحاجة لمسؤوليتها بالكامل. مقبولة مع الزميل، رسمية مع الريس.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d4/d4x2-n.mp3",
+        "slow": "audio/2026-12-w2-d4/d4x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪl liːv ɪt wɪð ju/",
+        "ar": "آيل لييڤ إت وِذ يو",
+        "syl": "I'll·leave·it·with·you",
+        "stress": 2,
+        "tip": "with هنا /ð/ (ذ) مش /θ/ (ث)."
+      }
+    },
+    {
+      "id": "d4x3",
+      "en": "Give me a shout if anything changes",
+      "ar": "كلمني لو حصل أي تغيير",
+      "example": "Give me a shout if anything changes on the pressure.",
+      "note": "shout هنا معناها كلمني/ندهلي، مش زعيق. عامية شغل طبيعية جداً.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d4/d4x3-n.mp3",
+        "slow": "audio/2026-12-w2-d4/d4x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɡɪv mi ə ʃaʊt ɪf ˈeniθɪŋ tʃeɪndʒɪz/",
+        "ar": "جِڤ مي أ شاوت إف إنيثِنج تشينجِز",
+        "syl": "Give·me·a·shout·if·an·y·thing·chang·es",
+        "stress": 3,
+        "tip": "فيها /θ/ (ث) في anything، والآخر changes /ɪz/."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d4v1",
+      "word": "cover",
+      "pos": "verb",
+      "ar": "يغطي / ينوب عن",
+      "example": "Can you cover the night shift for me?",
+      "pron": {
+        "ipa": "/ˈkʌvər/",
+        "ar": "كَڤَر",
+        "syl": "cov·er",
+        "stress": 1,
+        "tip": "فيها /v/ (ڤ) مش باء: «كَڤَر»."
+      }
+    },
+    {
+      "id": "d4v2",
+      "word": "follow up",
+      "pos": "verb",
+      "ar": "يتابع",
+      "example": "I'll follow up with the supplier tomorrow.",
+      "pron": {
+        "ipa": "/ˈfɑːloʊ ʌp/",
+        "ar": "فالو أب",
+        "syl": "fol·low·up",
+        "stress": 1,
+        "tip": "الضغط على fol، والـ ow في الآخر «أو»."
+      }
+    },
+    {
+      "id": "d4v3",
+      "word": "update",
+      "pos": "noun",
+      "ar": "تحديث / مستجدات",
+      "example": "Send me an update after the call.",
+      "pron": {
+        "ipa": "/ˈʌpdeɪt/",
+        "ar": "أبديت",
+        "syl": "up·date",
+        "stress": 1,
+        "tip": "الاسم الضغط على up: «أبديت»؛ الفعل بيتشدد على date."
+      }
+    }
+  ],
+  "review": [
+    "d2x3",
+    "d3x1",
+    "d3v2"
+  ],
+  "date": "2026-12-29",
+  "dateLabel": "Tuesday 29 December",
+  "weekday": "Tue"
+}

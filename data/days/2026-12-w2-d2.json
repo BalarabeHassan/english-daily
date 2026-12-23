@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-w2-d2",
+  "week": 2,
+  "day": 2,
+  "title": "Something's wrong",
+  "focus": "Reporting a problem on the spot",
+  "lineOfTheDay": "النهارده تقول إن فيه حاجة بايظة، وتقولها قصير وواضح من غير لف ودوران.",
+  "expressions": [
+    {
+      "id": "d2x1",
+      "en": "It's acting up",
+      "ar": "بيعمل حركات غريبة / مش مظبوط",
+      "example": "The pump's acting up again, it keeps cutting out.",
+      "note": "acting up = بيعمل مشاكل وبيلخبط. بتتقال للأجهزة والموبايل والولاد كمان.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d2/d2x1-n.mp3",
+        "slow": "audio/2026-12-w2-d2/d2x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɪts ˈæktɪŋ ʌp/",
+        "ar": "إتس أكتِنج أب",
+        "syl": "It's·act·ing·up",
+        "stress": 2,
+        "tip": "الـ ng في الآخر /ŋ/ من غير جيم واضحة."
+      }
+    },
+    {
+      "id": "d2x2",
+      "en": "We're going to have to stop",
+      "ar": "هنضطر نوقف",
+      "example": "We're going to have to stop until we get a new seal.",
+      "note": "have to = مضطر. بتجهّز اللي قدامك للخبر الوحش بهدوء، مش بتقول \"we stop\" على طول.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d2/d2x2-n.mp3",
+        "slow": "audio/2026-12-w2-d2/d2x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/wɪr ɡoʊɪŋ tə ˈhæftə stɑːp/",
+        "ar": "وير جوينج تو هافتو ستوب",
+        "syl": "We're·go·ing·to·have·to·stop",
+        "stress": 6,
+        "tip": "have to بتتقال «هافتو» بـ f مش v، والضغط كله على stop."
+      }
+    },
+    {
+      "id": "d2x3",
+      "en": "I've flagged it",
+      "ar": "رفعتها ونبّهت عليها",
+      "example": "I've flagged it with the toolpusher already.",
+      "note": "flag = تنبّه على حاجة وتسجلها عند المسؤول. بتوريه إنك شايف المشكلة ومش سايبها.",
+      "audio": {
+        "normal": "audio/2026-12-w2-d2/d2x3-n.mp3",
+        "slow": "audio/2026-12-w2-d2/d2x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪv flæɡd ɪt/",
+        "ar": "آيڤ فلاجد إت",
+        "syl": "I've·flagged·it",
+        "stress": 2,
+        "tip": "آخر flagged فيه d مسموعة: «فلاجد» مش «فلاج»."
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "d2v1",
+      "word": "breakdown",
+      "pos": "noun",
+      "ar": "عطل / توقف",
+      "example": "We lost four hours because of a breakdown.",
+      "pron": {
+        "ipa": "/ˈbreɪkdaʊn/",
+        "ar": "بريك داون",
+        "syl": "break·down",
+        "stress": 1,
+        "tip": "الضغط على break، وdown أخف بعدها."
+      }
+    },
+    {
+      "id": "d2v2",
+      "word": "maintenance",
+      "pos": "noun",
+      "ar": "صيانة",
+      "example": "The pump is down for maintenance.",
+      "pron": {
+        "ipa": "/ˈmeɪntənəns/",
+        "ar": "مينتِنَنس",
+        "syl": "main·te·nance",
+        "stress": 1,
+        "tip": "الـ ai /eɪ/ («مين») والمقطع اللي في النص خفيف: «مينتِنَنس»."
+      }
+    },
+    {
+      "id": "d2v3",
+      "word": "backup",
+      "pos": "noun",
+      "ar": "بديل / احتياطي",
+      "example": "Do we have a backup gauge on site?",
+      "pron": {
+        "ipa": "/ˈbækʌp/",
+        "ar": "باك أب",
+        "syl": "back·up",
+        "stress": 1,
+        "tip": "الـ a /æ/ مفتوحة: «باك» مش «بيك»."
+      }
+    }
+  ],
+  "review": [
+    "d1x1",
+    "d1x3",
+    "d1v2"
+  ],
+  "date": "2026-12-27",
+  "dateLabel": "Sunday 27 December",
+  "weekday": "Sun"
+}

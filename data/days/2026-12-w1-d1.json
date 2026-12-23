@@ -15,6 +15,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d1/d1x1-n.mp3",
         "slow": "audio/2026-12-w1-d1/d1x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪm taɪd ʌp/",
+        "ar": "آيم تايد أب",
+        "syl": "I'm·tied·up",
+        "stress": 2,
+        "tip": "الـ d في tied بتوصل بالـ up، فبتطلع «تايدَب» مش «تايد أب»."
       }
     },
     {
@@ -26,6 +33,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d1/d1x2-n.mp3",
         "slow": "audio/2026-12-w1-d1/d1x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/ɡɪv mi ə sek/",
+        "ar": "جِڤ مي سِك",
+        "syl": "Give·me·a·sec",
+        "stress": 4,
+        "tip": "الـ a هنا بتتقال خفيفة جداً: «جِڤمي سِك»."
       }
     },
     {
@@ -37,6 +51,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d1/d1x3-n.mp3",
         "slow": "audio/2026-12-w1-d1/d1x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/lets pleɪ ɪt baɪ ɪr/",
+        "ar": "لِتس بليه إت باي إير",
+        "syl": "Let's·play·it·by·ear",
+        "stress": 5,
+        "tip": "الـ ts في Let's تنطق t و s مع بعض، من غير «تس» بمدّ."
       }
     }
   ],
@@ -46,21 +67,42 @@
       "word": "shift",
       "pos": "noun",
       "ar": "وردية",
-      "example": "I'm on the night shift this week."
+      "example": "I'm on the night shift this week.",
+      "pron": {
+        "ipa": "/ʃɪft/",
+        "ar": "شِفت",
+        "syl": "shift",
+        "stress": 1,
+        "tip": "الـ ft في الآخر ورا بعض: f خفيفة بعدها t، من غير حركة بينهم."
+      }
     },
     {
       "id": "d1v2",
       "word": "gauge",
       "pos": "noun",
       "ar": "عدّاد / مقياس",
-      "example": "Check the gauge before you start the pump."
+      "example": "Check the gauge before you start the pump.",
+      "pron": {
+        "ipa": "/ɡeɪdʒ/",
+        "ar": "جيهج",
+        "syl": "gauge",
+        "stress": 1,
+        "tip": "مش «جوج»: الـ au هنا تنطق «إيه»، والجيم في الآخر جيم مصرية."
+      }
     },
     {
       "id": "d1v3",
       "word": "handover",
       "pos": "noun",
       "ar": "تسليم الوردية",
-      "example": "The handover is at six, don't be late."
+      "example": "The handover is at six, don't be late.",
+      "pron": {
+        "ipa": "/ˈhændˌoʊvər/",
+        "ar": "هاند أوڤر",
+        "syl": "hand·o·ver",
+        "stress": 1,
+        "tip": "الـ d بتوصل بالـ o اللي بعدها: «هاندوڤر»."
+      }
     }
   ],
   "review": [],

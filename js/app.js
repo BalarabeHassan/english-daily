@@ -11,6 +11,20 @@ function mixText(s) {
     p.length > 1 && p.startsWith('"') && p.endsWith('"') ? '<span class="ltr" dir="ltr">' + esc(p) + '</span>' : esc(p)
   ).join('');
 }
+/* How to say it: IPA, Egyptian respelling, syllable split with the stressed one marked, optional tip */
+function pronBlock(p) {
+  if (!p || (!p.ipa && !p.syl)) return '';
+  const parts = String(p.syl || '').split('\u00b7');
+  const st = parseInt(p.stress, 10) || 0;
+  const syl = parts.map((x, i) => (i + 1 === st ? '<b>' + esc(x) + '</b>' : esc(x))).join('<span class="psep">\u00b7</span>');
+  return `<div class="pron">
+      <div class="pron-lbl">How to say it</div>
+      <div class="pron-line"><span class="pron-ipa" dir="ltr">${esc(p.ipa || '')}</span>${p.ar ? `<span class="pron-ar">${esc(p.ar)}</span>` : ''}</div>
+      ${p.syl ? `<div class="pron-syl" dir="ltr">${syl}</div>` : ''}
+      ${p.tip ? `<div class="pron-tip">${mixText(p.tip)}</div>` : ''}
+    </div>`;
+}
+
 const norm = (s) => String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 function toast(msg, ms = 2600) {
@@ -344,6 +358,7 @@ async function viewDay(year, month, wid, did, opts = {}) {
       </div>
       <div class="expr-ex">${esc(x.example)}</div>
       <div class="expr-note">${mixText(x.note)}</div>
+      ${pronBlock(x.pron)}
       <div class="expr-actions">
         <button class="btn sm play" data-src="${esc(x.audio?.normal || '')}" data-text="${esc(x.en + '. ' + x.example)}" data-rate="0.95">▶ Normal</button>
         <button class="btn sm play" data-src="${esc(x.audio?.slow || '')}" data-text="${esc(x.en)}" data-rate="0.62">▶ Slow</button>
@@ -361,6 +376,7 @@ async function viewDay(year, month, wid, did, opts = {}) {
       <div class="pos">${esc(v.pos || '')}</div>
       <div class="ar">${esc(v.ar)}</div>
       <div class="ex">${esc(v.example)}</div>
+      ${pronBlock(v.pron)}
     </div>`).join('');
 
   const reviewHtml = reviewItems.map((it) => `

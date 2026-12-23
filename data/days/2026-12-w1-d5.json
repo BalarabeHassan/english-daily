@@ -15,6 +15,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d5/d5x1-n.mp3",
         "slow": "audio/2026-12-w1-d5/d5x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/noʊ rʌʃ/",
+        "ar": "نو راش",
+        "syl": "No·rush",
+        "stress": 2,
+        "tip": "rush بـ /ʌ/ قصيرة: «راش» مش «روش»."
       }
     },
     {
@@ -26,6 +33,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d5/d5x2-n.mp3",
         "slow": "audio/2026-12-w1-d5/d5x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/maɪ bæd/",
+        "ar": "ماي باد",
+        "syl": "My·bad",
+        "stress": 2,
+        "tip": "الـ a هنا /æ/ مفتوحة: «باد» مش «باد» بمدّ."
       }
     },
     {
@@ -37,6 +51,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d5/d5x3-n.mp3",
         "slow": "audio/2026-12-w1-d5/d5x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪl ɡet bæk tə juː/",
+        "ar": "آيل جِت باك تو يو",
+        "syl": "I'll·get·back·to·you",
+        "stress": 3,
+        "tip": "الـ t في get بتدخل في الـ b: «جِكباك»."
       }
     }
   ],
@@ -46,21 +67,42 @@
       "word": "schedule",
       "pos": "noun",
       "ar": "جدول / مواعيد",
-      "example": "The schedule changed this morning."
+      "example": "The schedule changed this morning.",
+      "pron": {
+        "ipa": "/ˈskedʒuːl/",
+        "ar": "سكِچول",
+        "syl": "sched·ule",
+        "stress": 1,
+        "tip": "الأمريكي «سكِچول» والبريطاني «شِديول»، والاتنين مفهومين."
+      }
     },
     {
       "id": "d5v2",
       "word": "delay",
       "pos": "noun",
       "ar": "تأخير",
-      "example": "We had a two-hour delay."
+      "example": "We had a two-hour delay.",
+      "pron": {
+        "ipa": "/dɪˈleɪ/",
+        "ar": "دِلِيه",
+        "syl": "de·lay",
+        "stress": 2,
+        "tip": "الضغط على المقطع التاني: «دِلِيه»."
+      }
     },
     {
       "id": "d5v3",
       "word": "overtime",
       "pos": "noun",
       "ar": "وقت إضافي",
-      "example": "I'm on overtime tonight."
+      "example": "I'm on overtime tonight.",
+      "pron": {
+        "ipa": "/ˈoʊvərtaɪm/",
+        "ar": "أوڤرتايم",
+        "syl": "o·ver·time",
+        "stress": 1,
+        "tip": "الـ v بتنطق ڤ: «أوڤرتايم»."
+      }
     }
   ],
   "review": [

@@ -15,6 +15,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d3/d3x1-n.mp3",
         "slow": "audio/2026-12-w1-d3/d3x1-s.mp3"
+      },
+      "pron": {
+        "ipa": "/saʊndz ɡʊd/",
+        "ar": "ساوندز جود",
+        "syl": "Sounds·good",
+        "stress": 2,
+        "tip": "الآخر d + z مع بعض: «ساوندز» مش «ساوندس»."
       }
     },
     {
@@ -26,6 +33,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d3/d3x2-n.mp3",
         "slow": "audio/2026-12-w1-d3/d3x2-s.mp3"
+      },
+      "pron": {
+        "ipa": "/aɪm ˈɑːn ɪt/",
+        "ar": "آيم أون إت",
+        "syl": "I'm·on·it",
+        "stress": 2,
+        "tip": "الـ n بتوصل بالـ it: «أونِت»."
       }
     },
     {
@@ -37,6 +51,13 @@
       "audio": {
         "normal": "audio/2026-12-w1-d3/d3x3-n.mp3",
         "slow": "audio/2026-12-w1-d3/d3x3-s.mp3"
+      },
+      "pron": {
+        "ipa": "/hæŋ ˈɑːn/",
+        "ar": "هانج أون",
+        "syl": "Hang·on",
+        "stress": 1,
+        "tip": "الـ ng /ŋ/ من غير جيم واضحة، والـ on بتوصل: «هانجون»."
       }
     }
   ],
@@ -46,21 +67,42 @@
       "word": "fault",
       "pos": "noun",
       "ar": "عطل",
-      "example": "There's a fault in the sensor."
+      "example": "There's a fault in the sensor.",
+      "pron": {
+        "ipa": "/fɔːlt/",
+        "ar": "فولت",
+        "syl": "fault",
+        "stress": 1,
+        "tip": "الـ l هنا بتنطق، لكن الواو مضمومة قصيرة: «فولت» مش «فاولت»."
+      }
     },
     {
       "id": "d3v2",
       "word": "leak",
       "pos": "noun",
       "ar": "تسريب",
-      "example": "We found a small leak on the line."
+      "example": "We found a small leak on the line.",
+      "pron": {
+        "ipa": "/liːk/",
+        "ar": "ليك",
+        "syl": "leak",
+        "stress": 1,
+        "tip": "الـ ea /iː/ طويلة: «لييك»، ومتخلطهاش بـ lick."
+      }
     },
     {
       "id": "d3v3",
       "word": "inspect",
       "pos": "verb",
       "ar": "يفحص",
-      "example": "Inspect the valve before the test."
+      "example": "Inspect the valve before the test.",
+      "pron": {
+        "ipa": "/ɪnˈspekt/",
+        "ar": "إنسبِكت",
+        "syl": "in·spect",
+        "stress": 2,
+        "tip": "الضغط على المقطع التاني، والـ p هنا /p/ واضحة."
+      }
     }
   ],
   "review": [
