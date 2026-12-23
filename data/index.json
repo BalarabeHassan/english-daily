@@ -1,106 +1,191 @@
 {
-  "site": {
-    "name": "English Daily",
-    "owner": "Hassan Abdelghany",
-    "tagline": "Field English, one day at a time."
-  },
-  "years": [
+ "site": {
+  "name": "English Daily",
+  "owner": "Hassan Abdelghany",
+  "tagline": "Field English, one day at a time."
+ },
+ "years": [
+  {
+   "year": 2026,
+   "label": "2026",
+   "months": [
     {
-      "year": 2026,
-      "label": "2026",
-      "months": [
+     "month": 12,
+     "label": "December",
+     "weeks": [
+      {
+       "id": "2026-12-w1",
+       "number": 1,
+       "title": "Getting through the day",
+       "theme": "The English you actually hear on site and in the office.",
+       "days": [
         {
-          "month": 12,
-          "label": "December",
-          "weeks": [
-            {
-              "id": "2026-12-w1",
-              "number": 1,
-              "title": "Getting through the day",
-              "theme": "The English you actually hear on site and in the office.",
-              "days": [
-                {
-                  "id": "2026-12-w1-d1",
-                  "n": 1,
-                  "label": "Day 1",
-                  "title": "First shift",
-                  "file": "data/days/2026-12-w1-d1.json",
-                  "date": "2026-12-19",
-                  "dateLabel": "Sat 19",
-                  "longDate": "Saturday 19 December"
-                },
-                {
-                  "id": "2026-12-w1-d2",
-                  "n": 2,
-                  "label": "Day 2",
-                  "title": "Keep it easy",
-                  "file": "data/days/2026-12-w1-d2.json",
-                  "date": "2026-12-20",
-                  "dateLabel": "Sun 20",
-                  "longDate": "Sunday 20 December"
-                },
-                {
-                  "id": "2026-12-w1-d3",
-                  "n": 3,
-                  "label": "Day 3",
-                  "title": "On it",
-                  "file": "data/days/2026-12-w1-d3.json",
-                  "date": "2026-12-21",
-                  "dateLabel": "Mon 21",
-                  "longDate": "Monday 21 December"
-                },
-                {
-                  "id": "2026-12-w1-d4",
-                  "n": 4,
-                  "label": "Day 4",
-                  "title": "Timing",
-                  "file": "data/days/2026-12-w1-d4.json",
-                  "date": "2026-12-22",
-                  "dateLabel": "Tue 22",
-                  "longDate": "Tuesday 22 December"
-                },
-                {
-                  "id": "2026-12-w1-d5",
-                  "n": 5,
-                  "label": "Day 5",
-                  "title": "No pressure",
-                  "file": "data/days/2026-12-w1-d5.json",
-                  "date": "2026-12-23",
-                  "dateLabel": "Wed 23",
-                  "longDate": "Wednesday 23 December"
-                },
-                {
-                  "id": "2026-12-w1-d6",
-                  "n": 6,
-                  "label": "Day 6",
-                  "title": "Long day",
-                  "file": "data/days/2026-12-w1-d6.json",
-                  "date": "2026-12-24",
-                  "dateLabel": "Thu 24",
-                  "longDate": "Thursday 24 December"
-                },
-                {
-                  "id": "2026-12-w1-d7",
-                  "n": 7,
-                  "label": "Day 7",
-                  "title": "Week wrap",
-                  "file": "data/days/2026-12-w1-d7.json",
-                  "date": "2026-12-25",
-                  "dateLabel": "Fri 25",
-                  "longDate": "Friday 25 December"
-                }
-              ],
-              "assessment": {
-                "questions": 10,
-                "passMark": 70
-              },
-              "start": "2026-12-19",
-              "end": "2026-12-25",
-              "rangeLabel": "Sat 19 – Fri 25 December"
-            }
-          ]
+         "id": "2026-12-w1-d1",
+         "n": 1,
+         "label": "Day 1",
+         "title": "First shift",
+         "file": "data/days/2026-12-w1-d1.json",
+         "date": "2026-12-19",
+         "dateLabel": "Sat 19",
+         "longDate": "Saturday 19 December"
+        },
+        {
+         "id": "2026-12-w1-d2",
+         "n": 2,
+         "label": "Day 2",
+         "title": "Keep it easy",
+         "file": "data/days/2026-12-w1-d2.json",
+         "date": "2026-12-20",
+         "dateLabel": "Sun 20",
+         "longDate": "Sunday 20 December"
+        },
+        {
+         "id": "2026-12-w1-d3",
+         "n": 3,
+         "label": "Day 3",
+         "title": "On it",
+         "file": "data/days/2026-12-w1-d3.json",
+         "date": "2026-12-21",
+         "dateLabel": "Mon 21",
+         "longDate": "Monday 21 December"
+        },
+        {
+         "id": "2026-12-w1-d4",
+         "n": 4,
+         "label": "Day 4",
+         "title": "Timing",
+         "file": "data/days/2026-12-w1-d4.json",
+         "date": "2026-12-22",
+         "dateLabel": "Tue 22",
+         "longDate": "Tuesday 22 December"
+        },
+        {
+         "id": "2026-12-w1-d5",
+         "n": 5,
+         "label": "Day 5",
+         "title": "No pressure",
+         "file": "data/days/2026-12-w1-d5.json",
+         "date": "2026-12-23",
+         "dateLabel": "Wed 23",
+         "longDate": "Wednesday 23 December"
+        },
+        {
+         "id": "2026-12-w1-d6",
+         "n": 6,
+         "label": "Day 6",
+         "title": "Long day",
+         "file": "data/days/2026-12-w1-d6.json",
+         "date": "2026-12-24",
+         "dateLabel": "Thu 24",
+         "longDate": "Thursday 24 December"
+        },
+        {
+         "id": "2026-12-w1-d7",
+         "n": 7,
+         "label": "Day 7",
+         "title": "Week wrap",
+         "file": "data/days/2026-12-w1-d7.json",
+         "date": "2026-12-25",
+         "dateLabel": "Fri 25",
+         "longDate": "Friday 25 December"
         }
-      ]
+       ],
+       "assessment": {
+        "questions": 10,
+        "passMark": 70
+       },
+       "start": "2026-12-19",
+       "end": "2026-12-25",
+       "rangeLabel": "Sat 19 – Fri 25 December"
+      },
+      {
+       "id": "2026-12-w2",
+       "number": 2,
+       "title": "Holding your own",
+       "theme": "Asking again, reporting a problem, pushing back, handing over.",
+       "days": [
+        {
+         "id": "2026-12-w2-d1",
+         "n": 1,
+         "label": "Day 1",
+         "title": "Say that again",
+         "file": "data/days/2026-12-w2-d1.json",
+         "date": "2026-12-26",
+         "dateLabel": "Sat 26",
+         "longDate": "Saturday 26 December"
+        },
+        {
+         "id": "2026-12-w2-d2",
+         "n": 2,
+         "label": "Day 2",
+         "title": "Something's wrong",
+         "file": "data/days/2026-12-w2-d2.json",
+         "date": "2026-12-27",
+         "dateLabel": "Sun 27",
+         "longDate": "Sunday 27 December"
+        },
+        {
+         "id": "2026-12-w2-d3",
+         "n": 3,
+         "label": "Day 3",
+         "title": "I'd push back",
+         "file": "data/days/2026-12-w2-d3.json",
+         "date": "2026-12-28",
+         "dateLabel": "Mon 28",
+         "longDate": "Monday 28 December"
+        },
+        {
+         "id": "2026-12-w2-d4",
+         "n": 4,
+         "label": "Day 4",
+         "title": "Over to you",
+         "file": "data/days/2026-12-w2-d4.json",
+         "date": "2026-12-29",
+         "dateLabel": "Tue 29",
+         "longDate": "Tuesday 29 December"
+        },
+        {
+         "id": "2026-12-w2-d5",
+         "n": 5,
+         "label": "Day 5",
+         "title": "Rough numbers",
+         "file": "data/days/2026-12-w2-d5.json",
+         "date": "2026-12-30",
+         "dateLabel": "Wed 30",
+         "longDate": "Wednesday 30 December"
+        },
+        {
+         "id": "2026-12-w2-d6",
+         "n": 6,
+         "label": "Day 6",
+         "title": "Tomorrow and after",
+         "file": "data/days/2026-12-w2-d6.json",
+         "date": "2026-12-31",
+         "dateLabel": "Thu 31",
+         "longDate": "Thursday 31 December"
+        },
+        {
+         "id": "2026-12-w2-d7",
+         "n": 7,
+         "label": "Day 7",
+         "title": "Same to you",
+         "file": "data/days/2026-12-w2-d7.json",
+         "date": "2027-01-01",
+         "dateLabel": "Fri 1",
+         "longDate": "Friday 1 January"
+        }
+       ],
+       "assessment": {
+        "questions": 10,
+        "passMark": 70
+       },
+       "start": "2026-12-26",
+       "end": "2027-01-01",
+       "rangeLabel": "Sat 26 Dec – Fri 1 Jan"
+      }
+     ]
     }
-  ]
+   ]
+  }
+ ]
 }
