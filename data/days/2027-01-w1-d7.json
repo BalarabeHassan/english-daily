@@ -1,0 +1,111 @@
+{
+ "id": "2027-01-w1-d7",
+ "week": 3,
+ "day": 7,
+ "title": "Let's call it a day",
+ "focus": "Closing the week and leaving things clean",
+ "lineOfTheDay": "النهارده تقفل الأسبوع: تخلّص، تسلّم، وتطلع من الشغل ودماغك مرتاحة.",
+ "expressions": [
+  {
+   "id": "d7x1",
+   "en": "Let's call it a day",
+   "ar": "خلاص نقفل على كده النهارده",
+   "example": "It's past seven and the line is clean — let's call it a day.",
+   "note": "قرار إن الشغل خلص للنهارده، مش إن الشغل بايظ. بتتقال من الريس للفريق.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d7/d7x1-n.mp3",
+    "slow": "audio/2027-01-w1-d7/d7x1-s.mp3"
+   },
+   "pron": {
+    "ipa": "/lets kɔːl ɪt ə deɪ/",
+    "ar": "لتس كول إت أ داي",
+    "syl": "Let's·call·it·a·day",
+    "stress": 2
+   }
+  },
+  {
+   "id": "d7x2",
+   "en": "Wrap it up",
+   "ar": "خلّصه واقفله",
+   "example": "Wrap it up and send me the sheet before you go.",
+   "note": "بتتقال للحاجة اللي فاضلها شوية صغيرة. أقصر وأسرع من \"finish it\".",
+   "audio": {
+    "normal": "audio/2027-01-w1-d7/d7x2-n.mp3",
+    "slow": "audio/2027-01-w1-d7/d7x2-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ræp ɪt ʌp/",
+    "ar": "راب إت أب",
+    "syl": "Wrap·it·up",
+    "stress": 1,
+    "tip": "الـ w في wrap مش بتتنطق: «راب»."
+   }
+  },
+  {
+   "id": "d7x3",
+   "en": "See you Monday",
+   "ar": "أشوفك الاثنين",
+   "example": "Good work this week — see you Monday.",
+   "note": "طريقة طبيعية تقفل بيها يوم الخميس أو الجمعة مع الفريق.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d7/d7x3-n.mp3",
+    "slow": "audio/2027-01-w1-d7/d7x3-s.mp3"
+   },
+   "pron": {
+    "ipa": "/siː ju ˈmʌndeɪ/",
+    "ar": "سي يو ماندي",
+    "syl": "See·you·Mon·day",
+    "stress": 3
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "d7v1",
+   "word": "wrap-up",
+   "pos": "noun",
+   "ar": "تلخيص وإقفال",
+   "example": "Give me a two-line wrap-up of the week.",
+   "pron": {
+    "ipa": "/ˈræp ʌp/",
+    "ar": "راب أب",
+    "syl": "wrap·up",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d7v2",
+   "word": "downtime",
+   "pos": "noun",
+   "ar": "وقت توقف المعدات",
+   "example": "We lost four hours of downtime on the compressor.",
+   "pron": {
+    "ipa": "/ˈdaʊntaɪm/",
+    "ar": "داون تايم",
+    "syl": "down·time",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d7v3",
+   "word": "day off",
+   "pos": "noun",
+   "ar": "يوم راحة",
+   "example": "I'm taking a day off on Saturday.",
+   "pron": {
+    "ipa": "/deɪ ɔːf/",
+    "ar": "داي أوف",
+    "syl": "day·off",
+    "stress": 1
+   }
+  }
+ ],
+ "review": [
+  "d5x2",
+  "d6x1",
+  "d6v3"
+ ],
+ "date": "2027-01-08",
+ "dateLabel": "Friday 8 January",
+ "weekday": "Fri"
+}

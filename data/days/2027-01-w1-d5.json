@@ -1,0 +1,112 @@
+{
+ "id": "2027-01-w1-d5",
+ "week": 3,
+ "day": 5,
+ "title": "Just a heads-up",
+ "focus": "Warning people early and keeping them informed",
+ "lineOfTheDay": "النهارده تنبّه حد بدري وتخلي الناس في الصورة من غير اجتماع ولا إيميل طويل.",
+ "expressions": [
+  {
+   "id": "d5x1",
+   "en": "Just a heads-up",
+   "ar": "تنبيه سريع قبل ما يحصل حاجة",
+   "example": "Just a heads-up: the auditor is coming on Sunday.",
+   "note": "بتفتح بيها كلام مش مريح من غير ما تبقى خبر رسمي. بتيجي كتير في الشات والإيميل.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d5/d5x1-n.mp3",
+    "slow": "audio/2027-01-w1-d5/d5x1-s.mp3"
+   },
+   "pron": {
+    "ipa": "/dʒʌst ə ˈhedz ʌp/",
+    "ar": "جست أ هيدز أب",
+    "syl": "Just·a·heads·up",
+    "stress": 3,
+    "tip": "heads-up كلمة واحدة: «هيدز-أب»."
+   }
+  },
+  {
+   "id": "d5x2",
+   "en": "Keep me in the loop",
+   "ar": "خليني في الصورة",
+   "example": "Keep me in the loop on the spare parts order.",
+   "note": "loop = دايرة الكلام. عكسها keep me out of it. بتتقال للزميل وللمدير عادي.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d5/d5x2-n.mp3",
+    "slow": "audio/2027-01-w1-d5/d5x2-s.mp3"
+   },
+   "pron": {
+    "ipa": "/kiːp mi ɪn ðə luːp/",
+    "ar": "كيب مي إن ذا لوب",
+    "syl": "Keep·me·in·the·loop",
+    "stress": 5
+   }
+  },
+  {
+   "id": "d5x3",
+   "en": "Run it past me first",
+   "ar": "ورّيني الأول قبل ما تعمله",
+   "example": "Run it past me first before you send it to the client.",
+   "note": "مش أمر، ده اتفاق إن أي حاجة بتطلع بره تعدي عليك الأول.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d5/d5x3-n.mp3",
+    "slow": "audio/2027-01-w1-d5/d5x3-s.mp3"
+   },
+   "pron": {
+    "ipa": "/rʌn ɪt pæst mi fɜːrst/",
+    "ar": "رَن إت باست مي فيرست",
+    "syl": "Run·it·past·me·first",
+    "stress": 5
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "d5v1",
+   "word": "feedback",
+   "pos": "noun",
+   "ar": "ملاحظات ورأي",
+   "example": "Send me your feedback on the plan by tonight.",
+   "pron": {
+    "ipa": "/ˈfiːdbæk/",
+    "ar": "فيد باك",
+    "syl": "feed·back",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d5v2",
+   "word": "roster",
+   "pos": "noun",
+   "ar": "جدول المناوبات",
+   "example": "The new roster is out for next week.",
+   "pron": {
+    "ipa": "/ˈrɑːstər/",
+    "ar": "راستر",
+    "syl": "ros·ter",
+    "stress": 1,
+    "tip": "الـ o هنا /ɑː/ «را» مش «رو»."
+   }
+  },
+  {
+   "id": "d5v3",
+   "word": "standby",
+   "pos": "noun",
+   "ar": "على الاستعداد / احتياطي",
+   "example": "Keep the second pump on standby.",
+   "pron": {
+    "ipa": "/ˈstændbaɪ/",
+    "ar": "ستاند باي",
+    "syl": "stand·by",
+    "stress": 1
+   }
+  }
+ ],
+ "review": [
+  "d3x3",
+  "d4x1",
+  "d4v3"
+ ],
+ "date": "2027-01-06",
+ "dateLabel": "Wednesday 6 January",
+ "weekday": "Wed"
+}

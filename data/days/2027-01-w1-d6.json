@@ -1,0 +1,112 @@
+{
+ "id": "2027-01-w1-d6",
+ "week": 3,
+ "day": 6,
+ "title": "It's your call",
+ "focus": "Deciding, choosing and getting round a problem",
+ "lineOfTheDay": "النهارده القرارات: مين يقرر، وإزاي نعدّي مشكلة مش هتتحل بالكلام.",
+ "expressions": [
+  {
+   "id": "d6x1",
+   "en": "It's your call",
+   "ar": "القرار قرارك",
+   "example": "I've given you the numbers — it's your call.",
+   "note": "بتسيب القرار للي قدامك من غير ما تسيب المسؤولية. محترمة جداً مع الريس.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d6/d6x1-n.mp3",
+    "slow": "audio/2027-01-w1-d6/d6x1-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ɪts jɔːr kɔːl/",
+    "ar": "إتس يور كول",
+    "syl": "It's·your·call",
+    "stress": 3,
+    "tip": "call هنا مش «مكالمة»، معناها القرار."
+   }
+  },
+  {
+   "id": "d6x2",
+   "en": "Let's work around it",
+   "ar": "خلينا نلاقي طريقة نعدّي بيها",
+   "example": "The valve is the wrong size, so let's work around it.",
+   "note": "work around = تلاقي حل بديل من غير ما تحل المشكلة نفسها.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d6/d6x2-n.mp3",
+    "slow": "audio/2027-01-w1-d6/d6x2-s.mp3"
+   },
+   "pron": {
+    "ipa": "/lets wɜːrk əˈraʊnd ɪt/",
+    "ar": "لتس ويرك أراوند إت",
+    "syl": "Let's·work·a·round·it",
+    "stress": 3
+   }
+  },
+  {
+   "id": "d6x3",
+   "en": "Either way works",
+   "ar": "الاتنين ينفعوا",
+   "example": "Morning or evening — either way works for me.",
+   "note": "بتقفل الجدل لما الاتنين مقبولين. أخف من \"I don't mind\".",
+   "audio": {
+    "normal": "audio/2027-01-w1-d6/d6x3-n.mp3",
+    "slow": "audio/2027-01-w1-d6/d6x3-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ˈiːðər weɪ wɜːrks/",
+    "ar": "إيذر وي ويركس",
+    "syl": "Ei·ther·way·works",
+    "stress": 1,
+    "tip": "either تنطق «إيذر» (أمريكي) أو «آيذر» (بريطاني) — الاتنين مقبولين."
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "d6v1",
+   "word": "workaround",
+   "pos": "noun",
+   "ar": "حل بديل مؤقت",
+   "example": "We'll use a workaround until the part arrives.",
+   "pron": {
+    "ipa": "/ˈwɜːrkəraʊnd/",
+    "ar": "ويرك أراوند",
+    "syl": "work·a·round",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d6v2",
+   "word": "trade-off",
+   "pos": "noun",
+   "ar": "مقايضة: تكسب حاجة وتخسر حاجة",
+   "example": "Faster drilling is a trade-off with bit life.",
+   "pron": {
+    "ipa": "/ˈtreɪd ɔːf/",
+    "ar": "تريد أوف",
+    "syl": "trade·off",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d6v3",
+   "word": "setback",
+   "pos": "noun",
+   "ar": "انتكاسة / تأخير مفاجئ",
+   "example": "The pump failure was a setback, but we recovered.",
+   "pron": {
+    "ipa": "/ˈsetbæk/",
+    "ar": "سِت باك",
+    "syl": "set·back",
+    "stress": 1
+   }
+  }
+ ],
+ "review": [
+  "d4x2",
+  "d5x1",
+  "d5v1"
+ ],
+ "date": "2027-01-07",
+ "dateLabel": "Thursday 7 January",
+ "weekday": "Thu"
+}

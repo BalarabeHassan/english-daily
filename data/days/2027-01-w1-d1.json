@@ -1,0 +1,112 @@
+{
+ "id": "2027-01-w1-d1",
+ "week": 3,
+ "day": 1,
+ "title": "First things first",
+ "focus": "Starting the shift and getting the plan straight",
+ "lineOfTheDay": "النهارده تبدأ الشغل بترتيب: أهم حاجة الأول، وبعدين نمشي على الخطة.",
+ "expressions": [
+  {
+   "id": "d1x1",
+   "en": "First things first",
+   "ar": "قبل أي حاجة، نبدأ بالأهم",
+   "example": "First things first — we check the permit before anyone goes up.",
+   "note": "بتتقال لما فيه كذا حاجة والقرار إن نبدأ بالأهم. في الشغل بتحسم بداية الاجتماع من غير لف ودوران.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d1/d1x1-n.mp3",
+    "slow": "audio/2027-01-w1-d1/d1x1-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ˌfɜːrst θɪŋz ˈfɜːrst/",
+    "ar": "فيرست ثينجز فيرست",
+    "syl": "First·things·first",
+    "stress": 3,
+    "tip": "الـ th في things بـ /θ/ (ث) مش /ð/ (ذ)."
+   }
+  },
+  {
+   "id": "d1x2",
+   "en": "Let's go over it",
+   "ar": "خلينا نراجعها سوا",
+   "example": "Let's go over it once before the crew comes in.",
+   "note": "مراجعة سريعة بالكلام، مش قراية تقرير. go over = نعدّي على الحاجة ونراجعها.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d1/d1x2-n.mp3",
+    "slow": "audio/2027-01-w1-d1/d1x2-s.mp3"
+   },
+   "pron": {
+    "ipa": "/lets ɡoʊ ˈoʊvər ɪt/",
+    "ar": "لتس جو أوفر إت",
+    "syl": "Let's·go·o·ver·it",
+    "stress": 3,
+    "tip": "go over بتتقال كأنها كلمة واحدة: «جو-أوفر»."
+   }
+  },
+  {
+   "id": "d1x3",
+   "en": "Ready when you are",
+   "ar": "جاهز لما تحب",
+   "example": "The pump is lined up — ready when you are.",
+   "note": "مؤدبة وبتسيب المبادرة للي قدامك. أحسن من \"let's go\" لو هو اللي بيقرر.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d1/d1x3-n.mp3",
+    "slow": "audio/2027-01-w1-d1/d1x3-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ˈredi wen ju ɑːr/",
+    "ar": "ريدي وين يو آر",
+    "syl": "Rea·dy·when·you·are",
+    "stress": 1,
+    "tip": "are في الكلام السريع بتبقى خفيفة: «يو-آه»."
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "d1v1",
+   "word": "permit",
+   "pos": "noun",
+   "ar": "تصريح شغل",
+   "example": "The hot work permit is only valid till noon.",
+   "pron": {
+    "ipa": "/ˈpɜːrmɪt/",
+    "ar": "بيرمِت",
+    "syl": "per·mit",
+    "stress": 1,
+    "tip": "الاسم «بيرمِت» والنبرة على الأول، والفعل «بِرميت» النبرة على الآخر."
+   }
+  },
+  {
+   "id": "d1v2",
+   "word": "checklist",
+   "pos": "noun",
+   "ar": "قائمة تحقق",
+   "example": "Run the checklist before you start the generator.",
+   "pron": {
+    "ipa": "/ˈtʃek lɪst/",
+    "ar": "تشيك ليست",
+    "syl": "check·list",
+    "stress": 1,
+    "tip": "الـ ch هنا /tʃ/ زي «تش»."
+   }
+  },
+  {
+   "id": "d1v3",
+   "word": "walk-through",
+   "pos": "noun",
+   "ar": "مرور سريع خطوة بخطوة",
+   "example": "Give the new guy a walk-through of the panel.",
+   "pron": {
+    "ipa": "/ˈwɔːk θruː/",
+    "ar": "ووك ثرو",
+    "syl": "walk·through",
+    "stress": 1,
+    "tip": "الـ gh في through مش بتتنطق، والـ th بـ /θ/ (ث)."
+   }
+  }
+ ],
+ "review": [],
+ "date": "2027-01-02",
+ "dateLabel": "Saturday 2 January",
+ "weekday": "Sat"
+}

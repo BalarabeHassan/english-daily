@@ -1,0 +1,113 @@
+{
+ "id": "2027-01-w1-d4",
+ "week": 3,
+ "day": 4,
+ "title": "Ahead of schedule",
+ "focus": "Progress, delays and the time you have left",
+ "lineOfTheDay": "النهارده تتكلم عن الميعاد: إحنا قبل ولا ورا، وفاضل وقت قد إيه.",
+ "expressions": [
+  {
+   "id": "d4x1",
+   "en": "We're ahead of schedule",
+   "ar": "إحنا قبل الميعاد",
+   "example": "Two days ahead of schedule if the weather holds.",
+   "note": "عكسها we're behind schedule. بتتقال في التقرير وفي الاجتماع، وبتفرح الريس.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d4/d4x1-n.mp3",
+    "slow": "audio/2027-01-w1-d4/d4x1-s.mp3"
+   },
+   "pron": {
+    "ipa": "/wɪr əˈhed əv ˈskedʒuːl/",
+    "ar": "وير أهد أوف سكيجول",
+    "syl": "We're·a·head·of·schedule",
+    "stress": 4,
+    "tip": "schedule أمريكي: «سكيجول» مش «شيديول»."
+   }
+  },
+  {
+   "id": "d4x2",
+   "en": "We're running behind",
+   "ar": "إحنا متأخرين عن الجدول",
+   "example": "We're running behind — the crane only came at ten.",
+   "note": "running behind = متأخر عن الخطة، مش بالضرورة متأخر عن ميعاد محدد.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d4/d4x2-n.mp3",
+    "slow": "audio/2027-01-w1-d4/d4x2-s.mp3"
+   },
+   "pron": {
+    "ipa": "/wɪr ˈrʌnɪŋ bɪˈhaɪnd/",
+    "ar": "وير رانينج بيهايند",
+    "syl": "We're·run·ning·be·hind",
+    "stress": 5
+   }
+  },
+  {
+   "id": "d4x3",
+   "en": "Cut it fine",
+   "ar": "خلصناها بالعافية في آخر وقت",
+   "example": "We cut it fine — the truck left ten minutes before the gate closed.",
+   "note": "معناها الوقت كان قريب جداً من إنه يخلص. فيها شوية انتقاد لطيف للتخطيط.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d4/d4x3-n.mp3",
+    "slow": "audio/2027-01-w1-d4/d4x3-s.mp3"
+   },
+   "pron": {
+    "ipa": "/kʌt ɪt faɪn/",
+    "ar": "كَت إت فاين",
+    "syl": "Cut·it·fine",
+    "stress": 3,
+    "tip": "الـ u في cut قصيرة: «كَت» مش «كوت»."
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "d4v1",
+   "word": "turnaround",
+   "pos": "noun",
+   "ar": "مدة الإصلاح لحد ما يرجع يشتغل",
+   "example": "The turnaround is planned for March.",
+   "pron": {
+    "ipa": "/ˈtɜːrnəraʊnd/",
+    "ar": "تورن أراوند",
+    "syl": "turn·a·round",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d4v2",
+   "word": "backlog",
+   "pos": "noun",
+   "ar": "شغل متراكم",
+   "example": "We've got a backlog of three reports.",
+   "pron": {
+    "ipa": "/ˈbæklɔːɡ/",
+    "ar": "باك لوج",
+    "syl": "back·log",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d4v3",
+   "word": "window",
+   "pos": "noun",
+   "ar": "فترة مناسبة للشغل",
+   "example": "The weather window closes on Thursday.",
+   "pron": {
+    "ipa": "/ˈwɪndoʊ/",
+    "ar": "ويندو",
+    "syl": "win·dow",
+    "stress": 1,
+    "tip": "الـ ow في الآخر /oʊ/: «دو» مش «داو»."
+   }
+  }
+ ],
+ "review": [
+  "d2x3",
+  "d3x1",
+  "d3v2"
+ ],
+ "date": "2027-01-05",
+ "dateLabel": "Tuesday 5 January",
+ "weekday": "Tue"
+}

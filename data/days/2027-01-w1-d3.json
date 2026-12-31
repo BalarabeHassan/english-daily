@@ -1,0 +1,115 @@
+{
+ "id": "2027-01-w1-d3",
+ "week": 3,
+ "day": 3,
+ "title": "Get the hang of it",
+ "focus": "Working with your hands and getting a job to go right",
+ "lineOfTheDay": "النهارده كلام الطقم: حاجة مش عايزة تتحرك، وحاجة لما تظبط تقول خلاص كده.",
+ "expressions": [
+  {
+   "id": "d3x1",
+   "en": "It won't budge",
+   "ar": "مش عايز يتحرك خالص",
+   "example": "I put the whole bar on it and it won't budge.",
+   "note": "budge = يتحرك شوية، وبتتقال دايماً في النفي. من أحسن التعبيرات لما حاجة محشورة.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d3/d3x1-n.mp3",
+    "slow": "audio/2027-01-w1-d3/d3x1-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ɪt woʊnt bʌdʒ/",
+    "ar": "إت وونت بَدج",
+    "syl": "It·won't·budge",
+    "stress": 3,
+    "tip": "الـ dʒ في budge زي «ج» المصرية."
+   }
+  },
+  {
+   "id": "d3x2",
+   "en": "That should do it",
+   "ar": "كده المفروض يظبط",
+   "example": "Two more turns on that nut — that should do it.",
+   "note": "بتقولها وانت لسه مجربتش، لما تكون متأكد إن الحل كفاية. فيها ثقة هادية.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d3/d3x2-n.mp3",
+    "slow": "audio/2027-01-w1-d3/d3x2-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ðæt ʃʊd duː ɪt/",
+    "ar": "ذات شُد دو إت",
+    "syl": "That·should·do·it",
+    "stress": 3,
+    "tip": "should خفيفة: «شُد» مش «شود»."
+   }
+  },
+  {
+   "id": "d3x3",
+   "en": "Get the hang of it",
+   "ar": "بقيت فاهم طريقة شغلها",
+   "example": "Give him a week and he'll get the hang of it.",
+   "note": "اتقالت على حاجة اتعلمتها بالممارسة مش بالكتاب. بتتقال للجديد في الفريق.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d3/d3x3-n.mp3",
+    "slow": "audio/2027-01-w1-d3/d3x3-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ɡet ðə ˈhæŋ əv ɪt/",
+    "ar": "جت ذا هانج أوف إت",
+    "syl": "Get·the·hang·of·it",
+    "stress": 3
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "d3v1",
+   "word": "torque",
+   "pos": "noun",
+   "ar": "عزم الربط",
+   "example": "Torque the bolts to the value on the sheet.",
+   "pron": {
+    "ipa": "/tɔːrk/",
+    "ar": "تورك",
+    "syl": "torque",
+    "stress": 1,
+    "tip": "الـ que في الآخر تنطق /k/ بس: «تورك»."
+   }
+  },
+  {
+   "id": "d3v2",
+   "word": "flange",
+   "pos": "noun",
+   "ar": "فلانشة",
+   "example": "The flange is leaking on the outlet side.",
+   "pron": {
+    "ipa": "/flændʒ/",
+    "ar": "فلانج",
+    "syl": "flange",
+    "stress": 1,
+    "tip": "الـ ge في الآخر /dʒ/ زي «ج»."
+   }
+  },
+  {
+   "id": "d3v3",
+   "word": "hose",
+   "pos": "noun",
+   "ar": "خرطوم",
+   "example": "Swap that hose before it bursts.",
+   "pron": {
+    "ipa": "/hoʊz/",
+    "ar": "هوز",
+    "syl": "hose",
+    "stress": 1,
+    "tip": "الـ s هنا /z/ مش /s/: «هوز»."
+   }
+  }
+ ],
+ "review": [
+  "d1x2",
+  "d2x1",
+  "d2v1"
+ ],
+ "date": "2027-01-04",
+ "dateLabel": "Monday 4 January",
+ "weekday": "Mon"
+}

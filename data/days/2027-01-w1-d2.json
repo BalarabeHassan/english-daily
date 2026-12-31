@@ -1,0 +1,115 @@
+{
+ "id": "2027-01-w1-d2",
+ "week": 3,
+ "day": 2,
+ "title": "Better safe than sorry",
+ "focus": "Safety, hazards and stopping the job",
+ "lineOfTheDay": "النهارده الأمان قبل أي حاجة، ولو حسّيت بخطر تقول وتوقّف الشغل.",
+ "expressions": [
+  {
+   "id": "d2x1",
+   "en": "Better safe than sorry",
+   "ar": "أحسن ناخد بالنا من إننا نندم",
+   "example": "Let's pressure-test the line first — better safe than sorry.",
+   "note": "بتتقال لما تختار الحل الأبطأ والأأمن. في الشغل بتبقى مقبولة جداً، ومحدش بيعترض عليها.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d2/d2x1-n.mp3",
+    "slow": "audio/2027-01-w1-d2/d2x1-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ˈbetər seɪf ðən ˈsɑːri/",
+    "ar": "بيتر سيف ذان سوري",
+    "syl": "Bet·ter·safe·than·sor·ry",
+    "stress": 6,
+    "tip": "than خفيفة جداً: «ذن» مش «ذان»."
+   }
+  },
+  {
+   "id": "d2x2",
+   "en": "Keep an eye on it",
+   "ar": "خلّي عينك عليه",
+   "example": "The pressure is creeping up — keep an eye on it.",
+   "note": "مش معناها راقب من بعيد وبس، معناها خليك متابع الحاجة وهي شغالة.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d2/d2x2-n.mp3",
+    "slow": "audio/2027-01-w1-d2/d2x2-s.mp3"
+   },
+   "pron": {
+    "ipa": "/kiːp ən ˈaɪ ɑːn ɪt/",
+    "ar": "كيب أن آي أون إت",
+    "syl": "Keep·an·eye·on·it",
+    "stress": 3,
+    "tip": "an eye بتتقال كأنها كلمة واحدة: «أن-آي»."
+   }
+  },
+  {
+   "id": "d2x3",
+   "en": "On the safe side",
+   "ar": "من باب الاحتياط",
+   "example": "Let's take two spares, just on the safe side.",
+   "note": "بتبرر إنك عملت حاجة زيادة احتياطي. بتيجي كتير مع just.",
+   "audio": {
+    "normal": "audio/2027-01-w1-d2/d2x3-n.mp3",
+    "slow": "audio/2027-01-w1-d2/d2x3-s.mp3"
+   },
+   "pron": {
+    "ipa": "/ɑːn ðə seɪf saɪd/",
+    "ar": "أون ذا سيف سايد",
+    "syl": "On·the·safe·side",
+    "stress": 3,
+    "tip": "the هنا خفيفة: «ذا» مش «ذي»."
+   }
+  }
+ ],
+ "vocab": [
+  {
+   "id": "d2v1",
+   "word": "hazard",
+   "pos": "noun",
+   "ar": "خطر / مصدر خطر",
+   "example": "Standing water is a hazard on the stairs.",
+   "pron": {
+    "ipa": "/ˈhæzərd/",
+    "ar": "هازَرد",
+    "syl": "haz·ard",
+    "stress": 1
+   }
+  },
+  {
+   "id": "d2v2",
+   "word": "spill",
+   "pos": "noun",
+   "ar": "تسريب / انسكاب",
+   "example": "There's a small spill under the pump skid.",
+   "pron": {
+    "ipa": "/spɪl/",
+    "ar": "سبيل",
+    "syl": "spill",
+    "stress": 1,
+    "tip": "الـ p بعد الـ s مش بتتنطق لوحدها: «سبيل» مش «إسبيل»."
+   }
+  },
+  {
+   "id": "d2v3",
+   "word": "alarm",
+   "pos": "noun",
+   "ar": "إنذار",
+   "example": "The gas alarm went off twice last night.",
+   "pron": {
+    "ipa": "/əˈlɑːrm/",
+    "ar": "ألارم",
+    "syl": "a·larm",
+    "stress": 2,
+    "tip": "النبرة على المقطع التاني: «ألارم»."
+   }
+  }
+ ],
+ "review": [
+  "d1x1",
+  "d1x3",
+  "d1v2"
+ ],
+ "date": "2027-01-03",
+ "dateLabel": "Sunday 3 January",
+ "weekday": "Sun"
+}
