@@ -1,0 +1,440 @@
+{
+ "schema": "english-daily/clip@1",
+ "schemaNote": "One listening clip. 'transcript' is the official transcript, one sentence or paragraph per line with a stable line number 'i' that every expression's 'where' points at. 'delivery' says whether the audio may be shipped inside the app ('bundle') or must be shown in the publisher's player ('embed').",
+ "id": "c3",
+ "order": 3,
+ "title": "How to Summon Others",
+ "series": "Ask a Teacher",
+ "source": "VOA Learning English (Voice of America)",
+ "sourceUrl": "https://learningenglish.voanews.com/a/how-to-summon-others-/7920108.html",
+ "published": "2025-01-03",
+ "licence": "Public domain",
+ "licenceType": "public-domain",
+ "licenceNote": "VOA Learning English says its texts, MP3s and videos are in the public domain and may be reprinted for educational or commercial use with credit to learningenglish.voanews.com (https://learningenglish.voanews.com/p/6861.html). This text and audio are VOA's own work; no AP/Reuters/AFP material is included.",
+ "credit": "Text and audio: VOA Learning English, learningenglish.voanews.com",
+ "delivery": "bundle",
+ "deliveryNote": "Bundle-safe. The MP3 may be downloaded and shipped inside the app, so it plays offline on the rig.",
+ "audioUrl": "https://voa-audio.voanews.eu/vle/2024/12/31/47ca2413-ab18-4197-a5eb-ec9dafc0b942.mp3",
+ "audioLocal": "audio/clips/c3-summon-others.mp3",
+ "durationSec": 230,
+ "duration": "3:50",
+ "level": "B1",
+ "accent": "American English, read at about two-thirds of normal speed",
+ "hasTimecodes": false,
+ "timecodeNote": "VOA publishes no timecodes for this audio. Each expression gives 'where' — its line number in the transcript below — so the app can highlight it in the text instead of seeking.",
+ "whyWorthIt": "أكتر حلقة عملية في الستة: إزاي تنادي حد أو تطلب مقابلة بأدب، وإزاي تنقل رسالة زي 'المدير عايز يشوفك'. نفس الجمل دي بتتقال كل يوم في الشغل.",
+ "transcript": [
+  {
+   "i": 1,
+   "spk": null,
+   "text": "Hello!"
+  },
+  {
+   "i": 2,
+   "spk": null,
+   "text": "This week on Ask a Teacher, we consider part of a message from Henry."
+  },
+  {
+   "i": 3,
+   "spk": null,
+   "text": "Here is one of Henry’s questions:"
+  },
+  {
+   "i": 4,
+   "spk": null,
+   "text": "Greetings VOA Learning English team."
+  },
+  {
+   "i": 5,
+   "spk": null,
+   "text": "I am a regular listener of your learning English program...."
+  },
+  {
+   "i": 6,
+   "spk": null,
+   "text": "I would like to ask this question about the correct or proper way to summon someone (i.e., asking someone to come and see you .... at home, school or work) in English:"
+  },
+  {
+   "i": 7,
+   "spk": null,
+   "text": "What expressions are used in summoning someone?"
+  },
+  {
+   "i": 8,
+   "spk": null,
+   "text": "Thank you for your question, Henry."
+  },
+  {
+   "i": 9,
+   "spk": null,
+   "text": "It is an important and useful one."
+  },
+  {
+   "i": 10,
+   "spk": null,
+   "text": "To summon means to call for a person or persons to be present, often for an important meeting."
+  },
+  {
+   "i": 11,
+   "spk": null,
+   "text": "Please note that there are many ways to summon others."
+  },
+  {
+   "i": 12,
+   "spk": null,
+   "text": "In this lesson, we will present a few general ways."
+  },
+  {
+   "i": 13,
+   "spk": null,
+   "text": "Summoning others directly"
+  },
+  {
+   "i": 14,
+   "spk": null,
+   "text": "When we speak to others directly, we can summon them with the following:"
+  },
+  {
+   "i": 15,
+   "spk": null,
+   "text": "Could you come here, please?"
+  },
+  {
+   "i": 16,
+   "spk": null,
+   "text": "We might also be more exact about the meeting place."
+  },
+  {
+   "i": 17,
+   "spk": null,
+   "text": "For example, a supervisor or principal might say:"
+  },
+  {
+   "i": 18,
+   "spk": null,
+   "text": "Could you come to my office, please?"
+  },
+  {
+   "i": 19,
+   "spk": null,
+   "text": "You might also be more exact with what you would like to do."
+  },
+  {
+   "i": 20,
+   "spk": null,
+   "text": "For example, you might ask:"
+  },
+  {
+   "i": 21,
+   "spk": null,
+   "text": "Could I talk to you for a moment?"
+  },
+  {
+   "i": 22,
+   "spk": null,
+   "text": "These questions are very general, polite, and useful in a lot of situations."
+  },
+  {
+   "i": 23,
+   "spk": null,
+   "text": "But the way in which we summon others can differ depending on the situation, how familiar people are with each other, and the rank or status the speakers have."
+  },
+  {
+   "i": 24,
+   "spk": null,
+   "text": "For example, consider a situation at home or school."
+  },
+  {
+   "i": 25,
+   "spk": null,
+   "text": "A parent or teacher might summon a child or student with language like this:"
+  },
+  {
+   "i": 26,
+   "spk": null,
+   "text": "Come over here!"
+  },
+  {
+   "i": 27,
+   "spk": null,
+   "text": "Generally, this kind of a summons is followed by scolding, or criticism."
+  },
+  {
+   "i": 28,
+   "spk": null,
+   "text": "Summoning others indirectly"
+  },
+  {
+   "i": 29,
+   "spk": null,
+   "text": "So far, we have considered how English speakers might directly summon another person."
+  },
+  {
+   "i": 30,
+   "spk": null,
+   "text": "But what do we say if we ask another person to communicate the information for us?"
+  },
+  {
+   "i": 31,
+   "spk": null,
+   "text": "When an intermediary communicates the information, they might use the very general formula:"
+  },
+  {
+   "i": 32,
+   "spk": null,
+   "text": "_____ would like to see you."
+  },
+  {
+   "i": 33,
+   "spk": null,
+   "text": "or"
+  },
+  {
+   "i": 34,
+   "spk": null,
+   "text": "____ wants to see you."
+  },
+  {
+   "i": 35,
+   "spk": null,
+   "text": "We can use an example to clarify this point."
+  },
+  {
+   "i": 36,
+   "spk": "Boss",
+   "text": "Tanya, could you ask Joe to come see me?"
+  },
+  {
+   "i": 37,
+   "spk": "Tanya",
+   "text": "Sure."
+  },
+  {
+   "i": 38,
+   "spk": "Tanya",
+   "text": "Joe, the boss would like to see you."
+  },
+  {
+   "i": 39,
+   "spk": "Joe",
+   "text": "Ok."
+  },
+  {
+   "i": 40,
+   "spk": "Joe",
+   "text": "I’ll be there right away."
+  },
+  {
+   "i": 41,
+   "spk": null,
+   "text": "Our examples can be used in a number of situations."
+  },
+  {
+   "i": 42,
+   "spk": null,
+   "text": "At school, a teacher might say, “The principal would like to see you” or “The principal wants to see you.”"
+  },
+  {
+   "i": 43,
+   "spk": null,
+   "text": "At home, a brother or sister might say, “Mom would like to see you” or “Mom wants to see you.”"
+  },
+  {
+   "i": 44,
+   "spk": null,
+   "text": "English speakers usually consider the structure “would like” to be a little more polite and formal."
+  },
+  {
+   "i": 45,
+   "spk": null,
+   "text": "For our readers and listeners, what are your questions about American English?"
+  },
+  {
+   "i": 46,
+   "spk": null,
+   "text": "We want to hear from you!"
+  },
+  {
+   "i": 47,
+   "spk": null,
+   "text": "Send us an email at learningenglish@voanews.com."
+  },
+  {
+   "i": 48,
+   "spk": null,
+   "text": "Please let us know where you are from, too."
+  },
+  {
+   "i": 49,
+   "spk": null,
+   "text": "And that’s Ask a Teacher!"
+  },
+  {
+   "i": 50,
+   "spk": null,
+   "text": "I’m John Russell."
+  },
+  {
+   "i": 51,
+   "spk": null,
+   "text": "John Russell wrote this lesson for VOA Learning English."
+  }
+ ],
+ "questions": [
+  {
+   "id": "c3q1",
+   "q": "What does 'to summon' mean in this lesson?",
+   "options": [
+    "To call for a person to be present, often for an important meeting",
+    "To send someone away from a meeting",
+    "To write an official report about someone",
+    "To introduce two people to each other"
+   ],
+   "answer": "To call for a person to be present, often for an important meeting",
+   "where": "Line 10: 'To summon means to call for a person or persons to be present, often for an important meeting.'",
+   "why": "التعريف صريح في أول الدرس، وهو أساس باقي الحلقة."
+  },
+  {
+   "id": "c3q2",
+   "q": "Which three direct and polite ways of summoning someone does the lesson give?",
+   "options": [
+    "Could you come here, please? / Could you come to my office, please? / Could I talk to you for a moment?",
+    "Come over here! / Get in here now! / I need you",
+    "You must come / You should come / You will come",
+    "Hey you / Excuse me / Over here"
+   ],
+   "answer": "Could you come here, please? / Could you come to my office, please? / Could I talk to you for a moment?",
+   "where": "Lines 15, 18 and 21: the lesson gives each of the three as an example, then calls them 'very general, polite, and useful'.",
+   "why": "التلاتة كلهم بيبدأوا بـ Could you أو Could I، وده اللي بيخلّيهم مؤدبين."
+  },
+  {
+   "id": "c3q3",
+   "q": "When a parent or teacher says 'Come over here!', what usually follows?",
+   "options": [
+    "Scolding or criticism",
+    "A present or a reward",
+    "A long conversation about the weather",
+    "Nothing at all"
+   ],
+   "answer": "Scolding or criticism",
+   "where": "Line 27: 'Generally, this kind of a summons is followed by scolding, or criticism.'",
+   "why": "الحلقة بتحذّر إن الصيغة المباشرة دي بتيجي عادةً قبل العتاب."
+  },
+  {
+   "id": "c3q4",
+   "q": "How does someone pass the message when they are not the person asking?",
+   "options": [
+    "_____ would like to see you / ____ wants to see you",
+    "You are summoned immediately",
+    "Come here right now",
+    "Could I talk to you for a moment?"
+   ],
+   "answer": "_____ would like to see you / ____ wants to see you",
+   "where": "Lines 32 and 34: the lesson gives these two as the general formula for an intermediary.",
+   "why": "دي صيغة الوسيط: مش انت اللي عايز، انت بتنقل طلب حد تاني."
+  },
+  {
+   "id": "c3q5",
+   "q": "Which form does the lesson say is a little more polite and formal?",
+   "options": [
+    "The boss would like to see you",
+    "The boss wants to see you",
+    "The boss is looking for you",
+    "The boss said come"
+   ],
+   "answer": "The boss would like to see you",
+   "where": "Line 44: 'English speakers usually consider the structure “would like” to be a little more polite and formal.'",
+   "why": "would like أنعم من wants، والحلقة بتقولها في الآخر صريحة."
+  }
+ ],
+ "expressions": [
+  {
+   "id": "c3x1",
+   "phrase": "summon someone",
+   "asSpoken": "the correct or proper way to summon someone",
+   "ar": "تنادي حد / تطلب من حد يجي",
+   "meaningEn": "to call someone to come to you, often officially",
+   "example": "The toolpusher summoned the whole crew to the doghouse after the incident.",
+   "when": "كلمة رسمية شوية. في الكلام العادي الناس بتقول call someone أو ask someone to come. استخدمها في التقارير أو لما الموضوع رسمي.",
+   "where": "Lines 6 and 10",
+   "timecode": null
+  },
+  {
+   "id": "c3x2",
+   "phrase": "Could you come here, please?",
+   "asSpoken": "Could you come here, please?",
+   "ar": "ممكن تيجي هنا لو سمحت؟",
+   "meaningEn": "a polite way to ask someone to come to you",
+   "example": "Could you come here, please? I want you to look at this pressure gauge.",
+   "when": "الصيغة الآمنة في أي شغل: could + please. أنعم من Come here، ومش أمر.",
+   "where": "Line 15",
+   "timecode": null
+  },
+  {
+   "id": "c3x3",
+   "phrase": "Could you come to my office, please?",
+   "asSpoken": "Could you come to my office, please?",
+   "ar": "ممكن تيجي مكتبي لو سمحت؟",
+   "meaningEn": "a polite, more specific way to summon someone to a place",
+   "example": "Could you come to my office, please? We need to go through the tour sheet before the call.",
+   "when": "لما المكان مهم. في الشغل: come to the site office / come to the unit / come to the meeting room.",
+   "where": "Line 18",
+   "timecode": null
+  },
+  {
+   "id": "c3x4",
+   "phrase": "Could I talk to you for a moment?",
+   "asSpoken": "Could I talk to you for a moment?",
+   "ar": "ممكن أتكلم معاك لحظة؟",
+   "meaningEn": "a polite way to ask for a short private conversation",
+   "example": "Could I talk to you for a moment? It's about the night shift handover.",
+   "when": "أشهر طريقة تفتح كلام خاص في الشغل من غير ما تقول المشكلة قدام الناس. for a moment = لحظة قصيرة.",
+   "where": "Line 21",
+   "timecode": null
+  },
+  {
+   "id": "c3x5",
+   "phrase": "Come over here!",
+   "asSpoken": "Come over here!",
+   "ar": "تعالى هنا!",
+   "meaningEn": "a direct, informal order to come closer",
+   "example": "Come over here! Look at this leak before it gets worse.",
+   "when": "مباشرة وجامدة، وبتتقال عادةً قبل عتاب أو تصحيح. مع مدير أو حد أكبر منك استخدم could you come here, please.",
+   "where": "Line 26",
+   "timecode": null
+  },
+  {
+   "id": "c3x6",
+   "phrase": "would like to see you",
+   "asSpoken": "Joe, the boss would like to see you.",
+   "ar": "عايز يشوفك (بأدب)",
+   "meaningEn": "a polite way to say that someone wants to meet you",
+   "example": "The drilling supervisor would like to see you before you go off tour.",
+   "when": "الصيغة المؤدبة لنقل الطلب. لاحظ: would like مش wants، وده اللي بيخفف الجملة.",
+   "where": "Lines 32, 38 and 42",
+   "timecode": null
+  },
+  {
+   "id": "c3x7",
+   "phrase": "wants to see you",
+   "asSpoken": "____ wants to see you.",
+   "ar": "عايز يشوفك (أقل رسمية)",
+   "meaningEn": "a direct way to say that someone wants to meet you",
+   "example": "The client rep wants to see you about the mud weight.",
+   "when": "نفس المعنى بس أقل رسمية. بين زمايل متساويين عادي جداً، ومع مدير كبير الأفضل would like.",
+   "where": "Line 34",
+   "timecode": null
+  },
+  {
+   "id": "c3x8",
+   "phrase": "I'll be there right away",
+   "asSpoken": "Ok. I’ll be there right away.",
+   "ar": "أنا جاي حالاً",
+   "meaningEn": "I will come immediately",
+   "example": "Tell him I'll be there right away, I'm just signing the permit.",
+   "when": "ردّك على أي نداء في الشغل. بدائل: I'm on my way / I'll be right there / Give me two minutes.",
+   "where": "Line 40",
+   "timecode": null
+  }
+ ]
+}

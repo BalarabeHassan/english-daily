@@ -1,0 +1,366 @@
+{
+ "schema": "english-daily/clip@1",
+ "schemaNote": "One listening clip. 'transcript' is the official transcript, one sentence or paragraph per line with a stable line number 'i' that every expression's 'where' points at. 'delivery' says whether the audio may be shipped inside the app ('bundle') or must be shown in the publisher's player ('embed').",
+ "id": "c2",
+ "order": 2,
+ "title": "The Importance of Being 'Dialed In'",
+ "series": "Words and Their Stories",
+ "source": "VOA Learning English (Voice of America)",
+ "sourceUrl": "https://learningenglish.voanews.com/a/the-importance-of-being-dialed-in-/7979814.html",
+ "published": "2025-02-22",
+ "licence": "Public domain",
+ "licenceType": "public-domain",
+ "licenceNote": "VOA Learning English says its texts, MP3s and videos are in the public domain and may be reprinted for educational or commercial use with credit to learningenglish.voanews.com (https://learningenglish.voanews.com/p/6861.html). This text and audio are VOA's own work; no AP/Reuters/AFP material is included.",
+ "credit": "Text and audio: VOA Learning English, learningenglish.voanews.com",
+ "delivery": "bundle",
+ "deliveryNote": "Bundle-safe. The MP3 may be downloaded and shipped inside the app, so it plays offline on the rig.",
+ "audioUrl": "https://voa-audio.voanews.eu/vle/2025/02/20/57f1d743-7f93-4e15-fd51-08dd4a817620.mp3",
+ "audioLocal": "audio/clips/c2-dialed-in.mp3",
+ "durationSec": 241,
+ "duration": "4:01",
+ "level": "B2",
+ "accent": "American English, read at about two-thirds of normal speed",
+ "hasTimecodes": false,
+ "timecodeNote": "VOA publishes no timecodes for this audio. Each expression gives 'where' — its line number in the transcript below — so the app can highlight it in the text instead of seeking.",
+ "whyWorthIt": "الحلقة كلها عن تعبيرات جاية من أجهزة قديمة (dial و switch) وبنستخدمها كل يوم في الشغل: حد 'dialed in' على الموضوع، أو حاجة 'flipped a switch'. وهي أقرب حاجة لتعبيرات الحقل والعدادات اللي بتشوفها.",
+ "transcript": [
+  {
+   "i": 1,
+   "spk": null,
+   "text": "And now, Words and Their Stories, from VOA Learning English."
+  },
+  {
+   "i": 2,
+   "spk": null,
+   "text": "Technology is always progressing."
+  },
+  {
+   "i": 3,
+   "spk": null,
+   "text": "Today, many modern devices can be controlled by touch or voice."
+  },
+  {
+   "i": 4,
+   "spk": null,
+   "text": "This has led to some traditional electronic controls – such as dials and switches – being replaced with new technologies."
+  },
+  {
+   "i": 5,
+   "spk": null,
+   "text": "Digital displays have also become increasingly common."
+  },
+  {
+   "i": 6,
+   "spk": null,
+   "text": "For example, digital number readouts have long replaced the hands on many clocks."
+  },
+  {
+   "i": 7,
+   "spk": null,
+   "text": "Many other devices also now operate purely with digital tools instead of mechanical systems."
+  },
+  {
+   "i": 8,
+   "spk": null,
+   "text": "But some expressions and idioms used by English speakers still describe older technologies."
+  },
+  {
+   "i": 9,
+   "spk": null,
+   "text": "First, let’s talk about dials."
+  },
+  {
+   "i": 10,
+   "spk": null,
+   "text": "These controls are used for changing settings on a piece of equipment, like a radio or old television."
+  },
+  {
+   "i": 11,
+   "spk": null,
+   "text": "We use the dial to tune in to a specific channel."
+  },
+  {
+   "i": 12,
+   "spk": null,
+   "text": "That’s where the expressions dialed in and tuned in come from."
+  },
+  {
+   "i": 13,
+   "spk": null,
+   "text": "If we are dialed in or tuned in to a radio or television program, we can hear it clearly."
+  },
+  {
+   "i": 14,
+   "spk": null,
+   "text": "There is no noise or static."
+  },
+  {
+   "i": 15,
+   "spk": null,
+   "text": "The same can be said when using these terms in personal conversations."
+  },
+  {
+   "i": 16,
+   "spk": null,
+   "text": "For example, if you are dialed in to a project or problem, you know exactly what needs to be done."
+  },
+  {
+   "i": 17,
+   "spk": null,
+   "text": "You are thinking clearly about it and remain very focused."
+  },
+  {
+   "i": 18,
+   "spk": null,
+   "text": "And when you are tuned in, you understand clearly what is going on around you."
+  },
+  {
+   "i": 19,
+   "spk": null,
+   "text": "“Don’t touch that dial” and “stay tuned” are two ways to tell someone to keep watching or listening to a program."
+  },
+  {
+   "i": 20,
+   "spk": null,
+   "text": "Now, let’s talk about switches."
+  },
+  {
+   "i": 21,
+   "spk": null,
+   "text": "These are built to either be off or on."
+  },
+  {
+   "i": 22,
+   "spk": null,
+   "text": "There are no in-between settings like with a dial."
+  },
+  {
+   "i": 23,
+   "spk": null,
+   "text": "So, when we flip the switch, we make something happen quickly and easily."
+  },
+  {
+   "i": 24,
+   "spk": null,
+   "text": "It can also mean that we suddenly change something."
+  },
+  {
+   "i": 25,
+   "spk": null,
+   "text": "Let’s listen to an example."
+  },
+  {
+   "i": 26,
+   "spk": null,
+   "text": "The restaurant’s change to all organic food happened slowly over time."
+  },
+  {
+   "i": 27,
+   "spk": null,
+   "text": "It wasn’t a matter of flipping a switch."
+  },
+  {
+   "i": 28,
+   "spk": null,
+   "text": "Now, for our last expression -- to move the needle."
+  },
+  {
+   "i": 29,
+   "spk": null,
+   "text": "Needles on measuring devices like a scale move to show a desired level has been reached."
+  },
+  {
+   "i": 30,
+   "spk": null,
+   "text": "So, when something moves the needle, it causes a noticeable change in something, usually for the good."
+  },
+  {
+   "i": 31,
+   "spk": null,
+   "text": "And that’s all the time we have for this Words and Their Stories."
+  },
+  {
+   "i": 32,
+   "spk": null,
+   "text": "Don't forget to tune in again for another story about American English expressions."
+  },
+  {
+   "i": 33,
+   "spk": null,
+   "text": "Until next time, I’m Anna Matteo."
+  },
+  {
+   "i": 34,
+   "spk": null,
+   "text": "Anna Matteo wrote this story for VOA Learning English."
+  }
+ ],
+ "questions": [
+  {
+   "id": "c2q1",
+   "q": "Where do the expressions 'dialed in' and 'tuned in' come from?",
+   "options": [
+    "From old radios and televisions that you set with a dial to find a clear channel",
+    "From telephone switchboards in offices",
+    "From measuring instruments used in factories",
+    "From the way people write emails"
+   ],
+   "answer": "From old radios and televisions that you set with a dial to find a clear channel",
+   "where": "Lines 9 to 14: the dial is used to tune in to a channel, and when you are dialed in you hear it clearly with no static.",
+   "why": "الحلقة بتشرح الأصل: dial على راديو أو تلفزيون قديم، ولما تلاقي القناة بسمع بوضوح من غير static."
+  },
+  {
+   "id": "c2q2",
+   "q": "In personal conversations, what does it mean to be 'dialed in' to a project or a problem?",
+   "options": [
+    "You know exactly what needs to be done and you stay very focused",
+    "You have finished the project and moved on",
+    "You are waiting for someone else to decide",
+    "You are worried about the result"
+   ],
+   "answer": "You know exactly what needs to be done and you stay very focused",
+   "where": "Lines 16 and 17: 'you know exactly what needs to be done. You are thinking clearly about it and remain very focused.'",
+   "why": "التفسير مذكور حرفياً في السطرين اللي بعد المثال."
+  },
+  {
+   "id": "c2q3",
+   "q": "Besides making something happen quickly and easily, what else can 'flip the switch' mean?",
+   "options": [
+    "To suddenly change something",
+    "To turn something off for the night",
+    "To repair a broken machine",
+    "To ask someone for permission"
+   ],
+   "answer": "To suddenly change something",
+   "where": "Lines 23 and 24: 'we make something happen quickly and easily. It can also mean that we suddenly change something.'",
+   "why": "المعنى التاني ده هو اللي بيخلّي التعبير مفيد في الشغل."
+  },
+  {
+   "id": "c2q4",
+   "q": "Why does the speaker say the restaurant's change to organic food 'wasn't a matter of flipping a switch'?",
+   "options": [
+    "Because the change happened slowly over time",
+    "Because the restaurant closed before the change",
+    "Because the manager did not agree with the change",
+    "Because the food was too expensive"
+   ],
+   "answer": "Because the change happened slowly over time",
+   "where": "Lines 26 and 27: the change 'happened slowly over time. It wasn't a matter of flipping a switch.'",
+   "why": "الجملة الأولى هي السبب، والتانية نفي: ما كانش قرار سريع."
+  },
+  {
+   "id": "c2q5",
+   "q": "What does it mean when something 'moves the needle'?",
+   "options": [
+    "It causes a noticeable change, usually for the good",
+    "It makes a machine stop working",
+    "It makes a small change that nobody notices",
+    "It measures how heavy something is"
+   ],
+   "answer": "It causes a noticeable change, usually for the good",
+   "where": "Line 30: 'when something moves the needle, it causes a noticeable change in something, usually for the good.'",
+   "why": "آخر تعبير في الحلقة، وجاي من إبرة الميزان أو العدّاد اللي بتتحرك لما توصل للمستوى المطلوب."
+  }
+ ],
+ "expressions": [
+  {
+   "id": "c2x1",
+   "phrase": "dialed in",
+   "asSpoken": "if you are dialed in to a project or problem",
+   "ar": "ماسك الموضوع من كل جوانبه / مركّز عليه تماماً",
+   "meaningEn": "knowing exactly what needs to be done and staying very focused on it",
+   "example": "Before the call with the client, get dialed in on the numbers. They will ask about the cost per metre.",
+   "when": "شغل. بتقولها عن حد فاهم الموضوع ومتحكم فيه. عكسها: out of the loop، أو he's not dialed in at all.",
+   "where": "Lines 12, 13 and 16",
+   "timecode": null
+  },
+  {
+   "id": "c2x2",
+   "phrase": "tuned in",
+   "asSpoken": "when you are tuned in, you understand clearly what is going on",
+   "ar": "متّبع / واخد بالك من اللي بيحصل حواليك",
+   "meaningEn": "paying attention and understanding what is happening around you",
+   "example": "Stay tuned in to the gas readings while we trip out.",
+   "when": "مش للراديو بس: بتوصف حد واعي ومتابع. عكسها: tuned out = سرحان ومش معاك.",
+   "where": "Lines 13 and 18",
+   "timecode": null
+  },
+  {
+   "id": "c2x3",
+   "phrase": "tune in",
+   "asSpoken": "We use the dial to tune in to a specific channel.",
+   "ar": "تفتح على قناة / تتابع برنامج",
+   "meaningEn": "to watch or listen to a programme or channel",
+   "example": "Tune in at eight. They are doing the whole ceremony live.",
+   "when": "فعل للراديو والتلفزيون والبودكاست. ومجازاً: tune in to the meeting = ادخل الاجتماع وركّز.",
+   "where": "Lines 11 and 32",
+   "timecode": null
+  },
+  {
+   "id": "c2x4",
+   "phrase": "stay tuned",
+   "asSpoken": "Don't forget to tune in again for another story",
+   "ar": "خلّيك متابع / استنى الباقي",
+   "meaningEn": "keep watching or listening, because more is coming",
+   "example": "Stay tuned. The lab results should be out this afternoon.",
+   "when": "بتتقال في آخر برنامج أو رسالة. وفي الشغل بمعنى: لسه في جديد، استنى.",
+   "where": "Line 19",
+   "timecode": null
+  },
+  {
+   "id": "c2x5",
+   "phrase": "Don't touch that dial",
+   "asSpoken": "“Don’t touch that dial” and “stay tuned” are two ways to tell someone to keep watching",
+   "ar": "متغيّرش القناة / خلّيك معانا",
+   "meaningEn": "keep watching or listening to this programme, do not switch",
+   "example": "Don't touch that dial. The safety officer is about to announce the new procedure.",
+   "when": "تعبير إعلانات قديم، بيتقال هزار أو للتشويق. معناه: استمر في المتابعة.",
+   "where": "Line 19",
+   "timecode": null
+  },
+  {
+   "id": "c2x6",
+   "phrase": "flip the switch",
+   "asSpoken": "when we flip the switch, we make something happen quickly and easily",
+   "ar": "تدوس الزرار — تعملها في لحظة",
+   "meaningEn": "to make something happen immediately and easily, or to change something suddenly",
+   "example": "You can't flip the switch on safety culture. It takes a year of toolbox talks.",
+   "when": "لما حاجة بتتعمل فجأة وبسهولة. وفي الشغل كتير في النفي: it's not something you can just flip a switch on.",
+   "where": "Lines 23 and 24",
+   "timecode": null
+  },
+  {
+   "id": "c2x7",
+   "phrase": "it wasn't a matter of ...",
+   "asSpoken": "It wasn’t a matter of flipping a switch.",
+   "ar": "ما كانش مجرد حاجة تدوس عليها وخلاص",
+   "meaningEn": "used to say that something was not as simple as it sounds",
+   "example": "Getting the well back to full rate wasn't a matter of changing one nozzle. We had to redo the whole programme.",
+   "when": "قالب مفيد جداً: it's not a matter of X, it's a matter of Y. بتشرح إن المشكلة مش في النقطة البسيطة دي.",
+   "where": "Line 27",
+   "timecode": null
+  },
+  {
+   "id": "c2x8",
+   "phrase": "move the needle",
+   "asSpoken": "when something moves the needle",
+   "ar": "يعمل فرق ملموس / يغيّر الرقم فعلاً",
+   "meaningEn": "to cause a noticeable change, usually an improvement",
+   "example": "Saving ten minutes on each connection is what really moves the needle on total drilling time.",
+   "when": "شغل وأرقام. بتقولها عن حاجة ليها أثر واضح في النتيجة، مش تغيير على الورق.",
+   "where": "Lines 28 and 30",
+   "timecode": null
+  },
+  {
+   "id": "c2x9",
+   "phrase": "static",
+   "asSpoken": "There is no noise or static.",
+   "ar": "وشّ / تشويش في الصوت",
+   "meaningEn": "noise on a radio or signal; also, interference in communication",
+   "example": "There's a lot of static between the office and the rig on this one. Let's put it in writing.",
+   "when": "حرفياً: تشويش في الإرسال. مجازاً: سوء تفاهم أو كلام مش واضح بين ناس أو أقسام.",
+   "where": "Line 14",
+   "timecode": null
+  }
+ ]
+}

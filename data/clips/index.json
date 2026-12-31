@@ -1,0 +1,91 @@
+{
+ "schema": "english-daily/clips-index@1",
+ "note": "Manifest for the Listening section. Each entry points at one clip file under data/clips/. The UI reads this list for the menu; nothing else is hard-coded.",
+ "library": "data/library.json",
+ "clips": [
+  {
+   "id": "c1",
+   "order": 1,
+   "title": "Sometimes We 'Spread Ourself Too Thin'",
+   "file": "data/clips/c1-spread-thin.json",
+   "level": "B1",
+   "duration": "3:29",
+   "delivery": "bundle",
+   "licence": "Public domain",
+   "source": "VOA Learning English (Voice of America)",
+   "expressions": 9,
+   "questions": 5,
+   "audio": "audio/clips/c1-spread-thin.mp3"
+  },
+  {
+   "id": "c2",
+   "order": 2,
+   "title": "The Importance of Being 'Dialed In'",
+   "file": "data/clips/c2-dialed-in.json",
+   "level": "B2",
+   "duration": "4:01",
+   "delivery": "bundle",
+   "licence": "Public domain",
+   "source": "VOA Learning English (Voice of America)",
+   "expressions": 9,
+   "questions": 5,
+   "audio": "audio/clips/c2-dialed-in.mp3"
+  },
+  {
+   "id": "c3",
+   "order": 3,
+   "title": "How to Summon Others",
+   "file": "data/clips/c3-summon-others.json",
+   "level": "B1",
+   "duration": "3:50",
+   "delivery": "bundle",
+   "licence": "Public domain",
+   "source": "VOA Learning English (Voice of America)",
+   "expressions": 8,
+   "questions": 5,
+   "audio": "audio/clips/c3-summon-others.mp3"
+  },
+  {
+   "id": "c4",
+   "order": 4,
+   "title": "'Watching the Grass Grow' Is Not Fun",
+   "file": "data/clips/c4-grass-grow.json",
+   "level": "B1",
+   "duration": "3:19",
+   "delivery": "bundle",
+   "licence": "Public domain",
+   "source": "VOA Learning English (Voice of America)",
+   "expressions": 8,
+   "questions": 5,
+   "audio": "audio/clips/c4-grass-grow.mp3"
+  },
+  {
+   "id": "c5",
+   "order": 5,
+   "title": "How to 'Dish Up' Something Good",
+   "file": "data/clips/c5-dish-up.json",
+   "level": "B2",
+   "duration": "3:41",
+   "delivery": "bundle",
+   "licence": "Public domain",
+   "source": "VOA Learning English (Voice of America)",
+   "expressions": 9,
+   "questions": 5,
+   "audio": "audio/clips/c5-dish-up.mp3"
+  },
+  {
+   "id": "c6",
+   "order": 6,
+   "title": "Try something new for 30 days",
+   "file": "data/clips/c6-try-new-things.json",
+   "level": "B2",
+   "duration": "3:10",
+   "delivery": "embed",
+   "licence": "CC BY-NC-ND 4.0",
+   "source": "TED",
+   "expressions": 10,
+   "questions": 5,
+   "audio": "https://embed.ted.com/talks/matt_cutts_try_something_new_for_30_days"
+  }
+ ]
+}

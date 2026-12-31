@@ -1,0 +1,286 @@
+{
+ "schema": "english-daily/clip@1",
+ "schemaNote": "One listening clip. 'transcript' is the official transcript, one sentence or paragraph per line with a stable line number 'i' that every expression's 'where' points at. 'delivery' says whether the audio may be shipped inside the app ('bundle') or must be shown in the publisher's player ('embed').",
+ "id": "c6",
+ "order": 6,
+ "title": "Try something new for 30 days",
+ "series": "TED talk",
+ "speaker": "Matt Cutts",
+ "source": "TED",
+ "sourceUrl": "https://www.ted.com/talks/matt_cutts_try_something_new_for_30_days",
+ "embedUrl": "https://embed.ted.com/talks/matt_cutts_try_something_new_for_30_days",
+ "published": "2011-03-11",
+ "licence": "CC BY-NC-ND 4.0",
+ "licenceType": "cc-by-nc-nd",
+ "licenceNote": "TED Talks are published under Creative Commons BY-NC-ND 4.0 for personal, non-commercial use, and TED allows them to be embedded with its own player and an attribution to TED (https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy). ND means the audio and video may not be altered, so this clip must NOT be downloaded or bundled. The transcript is TED's own and is reproduced word for word, unedited, to be read alongside the embedded talk, which is the use TED's policy allows.",
+ "credit": "Talk and transcript: TED, speaker Matt Cutts",
+ "delivery": "embed",
+ "deliveryNote": "Embed only. Nothing is bundled: the app must show the TED player (embedUrl) or the YouTube embed, so this clip needs a connection. Offline it should show the transcript and the expressions, and say the audio needs a connection.",
+ "durationSec": 190,
+ "duration": "3:10",
+ "level": "B2",
+ "accent": "American English, natural fast speech with laughter and audience noise",
+ "hasTimecodes": true,
+ "timecodeNote": "Timecodes are the start of the transcript paragraph that contains the expression, taken from TED's published English transcript.",
+ "whyWorthIt": "أول واحدة في الستة بكلام طبيعي مش مقروء: أمريكي عادي، سرعة طبيعية، وهزار من الجمهور. كلها تعبيرات بتتقال في الكلام اليومي — rut، from scratch، give it a shot — وفيها دافع كمان لو ناوي تبدأ حاجة جديدة.",
+ "transcriptSource": "TED official English transcript",
+ "transcript": [
+  {
+   "i": 1,
+   "spk": null,
+   "text": "A few years ago, I felt like I was stuck in a rut, so I decided to follow in the footsteps of the great American philosopher, Morgan Spurlock, and try something new for 30 days. The idea is actually pretty simple. Think about something you've always wanted to add to your life and try it for the next 30 days. It turns out 30 days is just about the right amount of time to add a new habit or subtract a habit -- like watching the news -- from your life.",
+   "tc": "0:00"
+  },
+  {
+   "i": 2,
+   "spk": null,
+   "text": "There's a few things I learned while doing these 30-day challenges. The first was, instead of the months flying by, forgotten, the time was much more memorable. This was part of a challenge I did to take a picture every day for a month. And I remember exactly where I was and what I was doing that day. I also noticed that as I started to do more and harder 30-day challenges, my self-confidence grew. I went from desk-dwelling computer nerd to the kind of guy who bikes to work. For fun!",
+   "tc": "0:31"
+  },
+  {
+   "i": 3,
+   "spk": null,
+   "text": "(Laughter)",
+   "tc": "1:03"
+  },
+  {
+   "i": 4,
+   "spk": null,
+   "text": "Even last year, I ended up hiking up Mt. Kilimanjaro, the highest mountain in Africa. I would never have been that adventurous before I started my 30-day challenges.",
+   "tc": "1:05"
+  },
+  {
+   "i": 5,
+   "spk": null,
+   "text": "I also figured out that if you really want something badly enough, you can do anything for 30 days. Have you ever wanted to write a novel? Every November, tens of thousands of people try to write their own 50,000-word novel, from scratch, in 30 days. It turns out, all you have to do is write 1,667 words a day for a month. So I did. By the way, the secret is not to go to sleep until you've written your words for the day. You might be sleep-deprived, but you'll finish your novel. Now is my book the next great American novel? No. I wrote it in a month. It's awful.",
+   "tc": "1:16"
+  },
+  {
+   "i": 6,
+   "spk": null,
+   "text": "(Laughter)",
+   "tc": "2:00"
+  },
+  {
+   "i": 7,
+   "spk": null,
+   "text": "But for the rest of my life, if I meet John Hodgman at a TED party, I don't have to say, \"I'm a computer scientist.\" No, no, if I want to, I can say, \"I'm a novelist.\"",
+   "tc": "2:02"
+  },
+  {
+   "i": 8,
+   "spk": null,
+   "text": "(Laughter)",
+   "tc": "2:14"
+  },
+  {
+   "i": 9,
+   "spk": null,
+   "text": "So here's one last thing I'd like to mention. I learned that when I made small, sustainable changes, things I could keep doing, they were more likely to stick. There's nothing wrong with big, crazy challenges. In fact, they're a ton of fun. But they're less likely to stick. When I gave up sugar for 30 days, day 31 looked like this.",
+   "tc": "2:17"
+  },
+  {
+   "i": 10,
+   "spk": null,
+   "text": "(Laughter)",
+   "tc": "2:39"
+  },
+  {
+   "i": 11,
+   "spk": null,
+   "text": "So here's my question to you: What are you waiting for? I guarantee you the next 30 days are going to pass whether you like it or not, so why not think about something you have always wanted to try and give it a shot! For the next 30 days.",
+   "tc": "2:42"
+  },
+  {
+   "i": 12,
+   "spk": null,
+   "text": "Thanks.",
+   "tc": "3:00"
+  },
+  {
+   "i": 13,
+   "spk": null,
+   "text": "(Applause)",
+   "tc": "3:02"
+  }
+ ],
+ "questions": [
+  {
+   "id": "c6q1",
+   "q": "What did the speaker decide to do when he felt stuck in a rut?",
+   "options": [
+    "Try something new for 30 days, following the idea of Morgan Spurlock",
+    "Take a month off work and travel",
+    "Write a book about his life",
+    "Start running every morning"
+   ],
+   "answer": "Try something new for 30 days, following the idea of Morgan Spurlock",
+   "where": "Paragraph 1, 0:00: 'I felt like I was stuck in a rut, so I decided to follow in the footsteps of ... Morgan Spurlock, and try something new for 30 days.'",
+   "why": "أول جملتين في التحدث بيقولوا السبب والقرار."
+  },
+  {
+   "id": "c6q2",
+   "q": "What did he notice about time during the challenges?",
+   "options": [
+    "Instead of the months flying by and being forgotten, the time was much more memorable",
+    "The days felt much longer and slower",
+    "He lost track of the date completely",
+    "He had no time for anything else"
+   ],
+   "answer": "Instead of the months flying by and being forgotten, the time was much more memorable",
+   "where": "Paragraph 2, 0:31: 'instead of the months flying by, forgotten, the time was much more memorable.'",
+   "why": "قارن بين حاجة معتادة (الشهور بتعدي وتتنسي) وحاجة حصلت (الوقت بقى متذكّر)."
+  },
+  {
+   "id": "c6q3",
+   "q": "What was his rule for finishing the novel?",
+   "options": [
+    "Write 1,667 words a day and not go to sleep until he had written them",
+    "Write for two hours every morning",
+    "Write only at the weekend",
+    "Write the whole book in the last week"
+   ],
+   "answer": "Write 1,667 words a day and not go to sleep until he had written them",
+   "where": "Paragraph 5, from 1:35: 1,667 words a day, and 'the secret is not to go to sleep until you've written your words for the day.'",
+   "why": "الرقم 1,667 بيتقال مرتين، والقاعدة اللي بعده هي اللي بتخلي الحاجة تخلص."
+  },
+  {
+   "id": "c6q4",
+   "q": "Why does he say small changes work better than big ones?",
+   "options": [
+    "Because small changes you can keep doing are more likely to stick",
+    "Because big challenges are too expensive",
+    "Because small changes take less than 30 days",
+    "Because big challenges are not fun at all"
+   ],
+   "answer": "Because small changes you can keep doing are more likely to stick",
+   "where": "Paragraph 9, 2:17: small, sustainable changes 'were more likely to stick'; big challenges are 'a ton of fun' but 'less likely to stick'.",
+   "why": "لاحظ إنه مش بيقول الكبيرة وحشة: قال a ton of fun، بس أقل في الاستمرار."
+  },
+  {
+   "id": "c6q5",
+   "q": "What is his final challenge to the audience?",
+   "options": [
+    "Think of something you have always wanted to try and give it a shot for 30 days",
+    "Write down your goals for the next year",
+    "Give up sugar for a month",
+    "Climb a mountain before you turn 30"
+   ],
+   "answer": "Think of something you have always wanted to try and give it a shot for 30 days",
+   "where": "Paragraph 11, 2:42: 'why not think about something you have always wanted to try and give it a shot! For the next 30 days.'",
+   "why": "آخر جملة قبل الشكر، وبيقولها على شكل سؤال: What are you waiting for?"
+  }
+ ],
+ "expressions": [
+  {
+   "id": "c6x1",
+   "phrase": "stuck in a rut",
+   "asSpoken": "I felt like I was stuck in a rut",
+   "ar": "واقف في نفس المكان / الحياة بقت روتين ومفيش جديد",
+   "meaningEn": "bored and unable to change because you are doing the same thing again and again",
+   "example": "Same rig, same shift, same report every day. I was stuck in a rut and I knew it.",
+   "when": "بتقولها عن شغل أو حياة بقت مكررة ومفيش فيها حركة. الفعل: get stuck in a rut / get out of a rut.",
+   "where": "Line 1",
+   "timecode": "0:00"
+  },
+  {
+   "id": "c6x2",
+   "phrase": "follow in the footsteps of",
+   "asSpoken": "follow in the footsteps of the great American philosopher, Morgan Spurlock",
+   "ar": "يمشي على خطى حد / يعمل زي اللي عمله",
+   "meaningEn": "to do the same thing as someone you admire, especially in your career or life",
+   "example": "He followed in his father's footsteps and went into drilling.",
+   "when": "بتتقال كتير عن الأب أو القدوة في الشغل. لاحظ حرف الجر: of، أو follow in someone's footsteps.",
+   "where": "Line 1",
+   "timecode": "0:00"
+  },
+  {
+   "id": "c6x3",
+   "phrase": "the months flying by",
+   "asSpoken": "instead of the months flying by, forgotten",
+   "ar": "الشهور بتعدي بسرعة ومن غير ما تحس",
+   "meaningEn": "time passing very quickly",
+   "example": "Two years on this field and the months just fly by.",
+   "when": "time flies / the weeks fly by. بتتقال لما تحس إن الوقت بيجري من غير ما تعمل حاجة.",
+   "where": "Line 2",
+   "timecode": "0:31"
+  },
+  {
+   "id": "c6x4",
+   "phrase": "end up doing something",
+   "asSpoken": "Even last year, I ended up hiking up Mt. Kilimanjaro",
+   "ar": "في الآخر لقيت نفسي بعمل حاجة / انتهى بي الأمر إني أعملها",
+   "meaningEn": "to finally be in a situation or do something, often without planning it",
+   "example": "I went to help with the cement job and ended up running the whole operation.",
+   "when": "لما نتيجة حصلت من غير خطة. بعدها فعل + ing دايمًا: ended up hiking / end up working.",
+   "where": "Line 4",
+   "timecode": "1:05"
+  },
+  {
+   "id": "c6x5",
+   "phrase": "from scratch",
+   "asSpoken": "write their own 50,000-word novel, from scratch",
+   "ar": "من الأول خالص / من الصفر",
+   "meaningEn": "from the very beginning, with nothing prepared in advance",
+   "example": "The client changed the whole programme, so we built the report from scratch.",
+   "when": "شغل: start from scratch / build it from scratch. معناها مفيش حاجة جاهزة استخدمتها.",
+   "where": "Line 5",
+   "timecode": "1:29"
+  },
+  {
+   "id": "c6x6",
+   "phrase": "sleep-deprived",
+   "asSpoken": "You might be sleep-deprived, but you'll finish your novel.",
+   "ar": "ناقص نوم / مش واخد كفايته",
+   "meaningEn": "not having had enough sleep",
+   "example": "After four night tours I was sleep-deprived and useless in the morning meeting.",
+   "when": "صفة رسمية شوية بس بتتقال كتير في الشغل بنوبات. في الكلام العادي: I'm knackered / I'm running on no sleep.",
+   "where": "Line 5",
+   "timecode": "1:49"
+  },
+  {
+   "id": "c6x7",
+   "phrase": "stick",
+   "asSpoken": "they were more likely to stick",
+   "ar": "تكمّل / تثبت معاك",
+   "meaningEn": "to continue and become permanent",
+   "example": "New procedures only stick when the supervisors follow them too.",
+   "when": "مهم جداً في الشغل: a habit sticks، a change sticks. عكسها: it didn't stick = ماكملش.",
+   "where": "Line 9",
+   "timecode": "2:25"
+  },
+  {
+   "id": "c6x8",
+   "phrase": "a ton of fun",
+   "asSpoken": "In fact, they're a ton of fun.",
+   "ar": "متعة كبيرة / حلو جداً",
+   "meaningEn": "a lot of fun, very enjoyable",
+   "example": "The simulator session was a ton of fun, and we learned more than in the classroom.",
+   "when": "كلام غير رسمي. a ton of = كتير جداً: a ton of work / a ton of problems.",
+   "where": "Line 9",
+   "timecode": "2:30"
+  },
+  {
+   "id": "c6x9",
+   "phrase": "What are you waiting for?",
+   "asSpoken": "So here's my question to you: What are you waiting for?",
+   "ar": "بتستنى إيه؟ / يلا ابدأ",
+   "meaningEn": "a pushy way of telling someone to start now",
+   "example": "The course is open and you have the laptop. What are you waiting for?",
+   "when": "بتتقال للتشجيع، وبين أصحاب. مش مؤدبة أوي في الشغل الرسمي.",
+   "where": "Line 11",
+   "timecode": "2:44"
+  },
+  {
+   "id": "c6x10",
+   "phrase": "give it a shot",
+   "asSpoken": "and give it a shot!",
+   "ar": "جرّبها / ادّيها محاولة",
+   "meaningEn": "to try something, even if you are not sure it will work",
+   "example": "The new bit design looks expensive, but give it a shot on the next run.",
+   "when": "تشجيع على المحاولة. نفس المعنى: give it a go / give it a try. أنعم من try it.",
+   "where": "Line 11",
+   "timecode": "2:56"
+  }
+ ]
+}

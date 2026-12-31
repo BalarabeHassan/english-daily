@@ -1,0 +1,371 @@
+{
+ "schema": "english-daily/clip@1",
+ "schemaNote": "One listening clip. 'transcript' is the official transcript, one sentence or paragraph per line with a stable line number 'i' that every expression's 'where' points at. 'delivery' says whether the audio may be shipped inside the app ('bundle') or must be shown in the publisher's player ('embed').",
+ "id": "c5",
+ "order": 5,
+ "title": "How to 'Dish Up' Something Good",
+ "series": "Words and Their Stories",
+ "source": "VOA Learning English (Voice of America)",
+ "sourceUrl": "https://learningenglish.voanews.com/a/how-to-dish-up-something-good/7980848.html",
+ "published": "2025-03-01",
+ "licence": "Public domain",
+ "licenceType": "public-domain",
+ "licenceNote": "VOA Learning English says its texts, MP3s and videos are in the public domain and may be reprinted for educational or commercial use with credit to learningenglish.voanews.com (https://learningenglish.voanews.com/p/6861.html). This text and audio are VOA's own work; no AP/Reuters/AFP material is included.",
+ "credit": "Text and audio: VOA Learning English, learningenglish.voanews.com",
+ "delivery": "bundle",
+ "deliveryNote": "Bundle-safe. The MP3 may be downloaded and shipped inside the app, so it plays offline on the rig.",
+ "audioUrl": "https://voa-audio.voanews.eu/vle/2025/02/27/88d03fae-92b2-4f86-902b-08dd4a843460.mp3",
+ "audioLocal": "audio/clips/c5-dish-up.mp3",
+ "durationSec": 221,
+ "duration": "3:41",
+ "level": "B2",
+ "accent": "American English, read at about two-thirds of normal speed",
+ "hasTimecodes": false,
+ "timecodeNote": "VOA publishes no timecodes for this audio. Each expression gives 'where' — its line number in the transcript below — so the app can highlight it in the text instead of seeking.",
+ "whyWorthIt": "كلمة واحدة (dish) بتطلع منها ست تعبيرات مختلفة، وده بالظبط اللي بيلخبط: الكلمة اللي تعرفها معناها بيتغير مع up و out. والحلقة بتشرح الفرق بينهم بالتفصيل.",
+ "transcript": [
+  {
+   "i": 1,
+   "spk": null,
+   "text": "And now, Words and Their Stories, from VOA Learning English."
+  },
+  {
+   "i": 2,
+   "spk": null,
+   "text": "Food is a popular subject with many people around the world."
+  },
+  {
+   "i": 3,
+   "spk": null,
+   "text": "It is fun to talk about our favorite dishes."
+  },
+  {
+   "i": 4,
+   "spk": null,
+   "text": "It is even more fun to share a favorite dish with others."
+  },
+  {
+   "i": 5,
+   "spk": null,
+   "text": "Today we talk about the word “dish.” A dish can be the object on which you serve food."
+  },
+  {
+   "i": 6,
+   "spk": null,
+   "text": "But, a dish can also mean a specially prepared food."
+  },
+  {
+   "i": 7,
+   "spk": null,
+   "text": "Do you have a signature dish?"
+  },
+  {
+   "i": 8,
+   "spk": null,
+   "text": "Our signature is how we sign our names."
+  },
+  {
+   "i": 9,
+   "spk": null,
+   "text": "So, a signature dish is a dish we are known for making well."
+  },
+  {
+   "i": 10,
+   "spk": null,
+   "text": "In a way, it identifies us."
+  },
+  {
+   "i": 11,
+   "spk": null,
+   "text": "My signature dish is sweet potato rosemary dinner rolls."
+  },
+  {
+   "i": 12,
+   "spk": null,
+   "text": "I am often asked to make them, especially for holiday parties."
+  },
+  {
+   "i": 13,
+   "spk": null,
+   "text": "In my circle of friends, I am known for this dish."
+  },
+  {
+   "i": 14,
+   "spk": null,
+   "text": "When the rolls are on the table, people know that I made them."
+  },
+  {
+   "i": 15,
+   "spk": null,
+   "text": "A tasty dish is something that makes a table look good and inviting."
+  },
+  {
+   "i": 16,
+   "spk": null,
+   "text": "Sometimes the same can be said about a person."
+  },
+  {
+   "i": 17,
+   "spk": null,
+   "text": "Someone who is good-looking can be called a dish."
+  },
+  {
+   "i": 18,
+   "spk": null,
+   "text": "While this usage might be a bit dated, it is still used."
+  },
+  {
+   "i": 19,
+   "spk": null,
+   "text": "Now, let’s talk about the verb “dish.”"
+  },
+  {
+   "i": 20,
+   "spk": null,
+   "text": "“To dish” can mean to talk about private or personal information."
+  },
+  {
+   "i": 21,
+   "spk": null,
+   "text": "It might be gossip."
+  },
+  {
+   "i": 22,
+   "spk": null,
+   "text": "But I can also dish about myself."
+  },
+  {
+   "i": 23,
+   "spk": null,
+   "text": "For example, a friend may ask me to dish about my new job."
+  },
+  {
+   "i": 24,
+   "spk": null,
+   "text": "I could also use a phrasal verb form and say my friend want me to dish out all the interesting details."
+  },
+  {
+   "i": 25,
+   "spk": null,
+   "text": "Now, to dish up something means to put food on a dish for someone to eat."
+  },
+  {
+   "i": 26,
+   "spk": null,
+   "text": "However, it can also mean sharing personal details, our own and others."
+  },
+  {
+   "i": 27,
+   "spk": null,
+   "text": "We can also dish out things, like jokes or even insults."
+  },
+  {
+   "i": 28,
+   "spk": null,
+   "text": "Some people like to tease or insult."
+  },
+  {
+   "i": 29,
+   "spk": null,
+   "text": "They can dish out jokes and insults all day long."
+  },
+  {
+   "i": 30,
+   "spk": null,
+   "text": "But sometimes these same people do not like it if you do the same to them."
+  },
+  {
+   "i": 31,
+   "spk": null,
+   "text": "We have a saying for just such people."
+  },
+  {
+   "i": 32,
+   "spk": null,
+   "text": "We say, “They can dish it out, but they can’t take it.” They are able and willing to share harsh thoughts, criticisms, or insults about others, but they do not think they, themselves, deserve such treatment."
+  },
+  {
+   "i": 33,
+   "spk": null,
+   "text": "And that’s Words and Their Stories."
+  },
+  {
+   "i": 34,
+   "spk": null,
+   "text": "Until next time, I’m Anna Matteo."
+  },
+  {
+   "i": 35,
+   "spk": null,
+   "text": "Anna Matteo wrote this story for VOA Learning English."
+  }
+ ],
+ "questions": [
+  {
+   "id": "c5q1",
+   "q": "What is a 'signature dish'?",
+   "options": [
+    "A dish you are known for making well",
+    "The most expensive dish on a restaurant menu",
+    "A dish that is written on the menu by hand",
+    "A dish you order only on holidays"
+   ],
+   "answer": "A dish you are known for making well",
+   "where": "Lines 9 and 10: 'a signature dish is a dish we are known for making well. In a way, it identifies us.'",
+   "why": "الفكرة من signature = التوقيع: الحاجة اللي بتتعرف بيك."
+  },
+  {
+   "id": "c5q2",
+   "q": "What does the verb 'to dish' mean?",
+   "options": [
+    "To talk about private or personal information, often gossip",
+    "To serve food to guests",
+    "To wash the dishes after a meal",
+    "To cook something slowly"
+   ],
+   "answer": "To talk about private or personal information, often gossip",
+   "where": "Lines 20 and 21: '“To dish” can mean to talk about private or personal information. It might be gossip.'",
+   "why": "ده الفعل لوحده. مع up و out المعنى بيتغير، والحلقة بتفرّق بينهم."
+  },
+  {
+   "id": "c5q3",
+   "q": "What does 'to dish up' something mean, literally?",
+   "options": [
+    "To put food on a dish for someone to eat",
+    "To throw food away",
+    "To buy food from a shop",
+    "To eat very quickly"
+   ],
+   "answer": "To put food on a dish for someone to eat",
+   "where": "Line 25: 'to dish up something means to put food on a dish for someone to eat.'",
+   "why": "المعنى الحرفي أولاً، وبعده في السطر اللي بعده المعنى المجازي."
+  },
+  {
+   "id": "c5q4",
+   "q": "Besides food and personal details, what else can people 'dish out'?",
+   "options": [
+    "Jokes and insults",
+    "Money and gifts",
+    "Reports and emails",
+    "Plates and cups"
+   ],
+   "answer": "Jokes and insults",
+   "where": "Lines 27 and 29: 'We can also dish out things, like jokes or even insults.'",
+   "why": "dish out = توزّع على الناس، وغالباً حاجة كلامية."
+  },
+  {
+   "id": "c5q5",
+   "q": "What kind of people does the saying 'They can dish it out, but they can't take it' describe?",
+   "options": [
+    "People who criticize others but cannot accept criticism themselves",
+    "People who cook well but do not like to eat",
+    "People who talk a lot but say nothing useful",
+    "People who share their food with everyone"
+   ],
+   "answer": "People who criticize others but cannot accept criticism themselves",
+   "where": "Line 32: they are willing to share harsh thoughts or insults about others but do not think they deserve the same treatment.",
+   "why": "أشهر صيغة في الحلقة، وبتتقال في الشغل كتير عن حد بينتقد ومش بيستحمل."
+  }
+ ],
+ "expressions": [
+  {
+   "id": "c5x1",
+   "phrase": "signature dish",
+   "asSpoken": "Do you have a signature dish?",
+   "ar": "الطبق اللي بتتعرف بيه / بتعمله أحسن من غيرك",
+   "meaningEn": "the dish you are known for making well",
+   "example": "My signature dish is lentil soup with cumin. The whole crew asks for it on night shift.",
+   "when": "في الأكل. ومجازاً في الشغل: a signature move / a signature style = الحاجة اللي بتتعرف بيها.",
+   "where": "Lines 7, 9 and 11",
+   "timecode": null
+  },
+  {
+   "id": "c5x2",
+   "phrase": "be known for something",
+   "asSpoken": "In my circle of friends, I am known for this dish.",
+   "ar": "معروف بحاجة / الناس بتعرفك بيها",
+   "meaningEn": "to be famous among a group for a particular thing",
+   "example": "Our rig is known for finishing the section early, and that comes from the night crew.",
+   "when": "بتوصف سمعة حد أو مكان. بعدها اسم أو فعل + ing: known for being late / known for good reports.",
+   "where": "Line 13",
+   "timecode": null
+  },
+  {
+   "id": "c5x3",
+   "phrase": "in my circle of friends",
+   "asSpoken": "In my circle of friends",
+   "ar": "في دايرة أصحابي",
+   "meaningEn": "among the group of people I am close to",
+   "example": "In my circle of friends, nobody talks about work after eight.",
+   "when": "بتحدد مجموعة قريبة من غير ما تسميهم. شائعة كمان: circle of trust / inner circle.",
+   "where": "Line 13",
+   "timecode": null
+  },
+  {
+   "id": "c5x4",
+   "phrase": "dish",
+   "asSpoken": "“To dish” can mean to talk about private or personal information.",
+   "ar": "يفضح / يحكي أسرار الناس",
+   "meaningEn": "to talk about private or personal information, often gossip",
+   "example": "Don't dish about the new engineer before he's even arrived.",
+   "when": "فعل غير رسمي بين أصحاب. لاحظ: dish about someone = يحكي عنه.",
+   "where": "Lines 8 and 20",
+   "timecode": null
+  },
+  {
+   "id": "c5x5",
+   "phrase": "dish out",
+   "asSpoken": "my friend want me to dish out all the interesting details",
+   "ar": "يحكي كل التفاصيل / يوزّع كلام",
+   "meaningEn": "to give out a lot of something, such as details, jokes or criticism",
+   "example": "The supervisor dished out the new rules for ten minutes, then left.",
+   "when": "dish out + details / jokes / insults / criticism. النبرة غالباً سلبية أو هزار.",
+   "where": "Lines 24, 27 and 29",
+   "timecode": null
+  },
+  {
+   "id": "c5x6",
+   "phrase": "dish up",
+   "asSpoken": "to dish up something means to put food on a dish for someone to eat",
+   "ar": "يقدّم الأكل / يحط الأكل في الطبق",
+   "meaningEn": "to serve food; also to share personal details",
+   "example": "She dished up a hot dinner for the whole crew at two in the morning.",
+   "when": "أكتر في البيت والأكل. مجازاً: dish up the same old excuses = يقول نفس الأعذار.",
+   "where": "Lines 25 and 26",
+   "timecode": null
+  },
+  {
+   "id": "c5x7",
+   "phrase": "They can dish it out, but they can't take it",
+   "asSpoken": "We say, “They can dish it out, but they can’t take it.”",
+   "ar": "بيوزّع كلام على الناس، ولو حد قاله حاجة يزعل",
+   "meaningEn": "they criticize and insult others but cannot accept the same treatment",
+   "example": "He teases everyone about their reports, but one word about his and he's angry. He can dish it out but he can't take it.",
+   "when": "مثل شائع جداً في الشغل. بتقوله عن حد أسلوبه كده، وبتحذير لما حد بيبدأ يهزّر زيادة.",
+   "where": "Line 32",
+   "timecode": null
+  },
+  {
+   "id": "c5x8",
+   "phrase": "a bit dated",
+   "asSpoken": "While this usage might be a bit dated, it is still used.",
+   "ar": "قديم شوية / مش مستعمل زي زمان",
+   "meaningEn": "old-fashioned but still understood",
+   "example": "That expression is a bit dated, but the older supervisors still use it.",
+   "when": "بتقولها عن كلمة أو طريقة كلام قديمة. أنعم من old-fashioned.",
+   "where": "Line 18",
+   "timecode": null
+  },
+  {
+   "id": "c5x9",
+   "phrase": "tease",
+   "asSpoken": "Some people like to tease or insult.",
+   "ar": "يهزّر على حد / يتنطّر عليه",
+   "meaningEn": "to make fun of someone in a playful or unkind way",
+   "example": "The crew teases the new guy about his clean coveralls, but they mean well.",
+   "when": "بين أصحاب = هزار. لو النبرة وحشة = تنمّر. النبرة هي اللي بتحدد.",
+   "where": "Line 28",
+   "timecode": null
+  }
+ ]
+}

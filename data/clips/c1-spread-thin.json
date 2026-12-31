@@ -1,0 +1,382 @@
+{
+ "schema": "english-daily/clip@1",
+ "schemaNote": "One listening clip. 'transcript' is the official transcript, one sentence or paragraph per line with a stable line number 'i' that every expression's 'where' points at. 'delivery' says whether the audio may be shipped inside the app ('bundle') or must be shown in the publisher's player ('embed').",
+ "id": "c1",
+ "order": 1,
+ "title": "Sometimes We 'Spread Ourself Too Thin'",
+ "series": "Words and Their Stories",
+ "source": "VOA Learning English (Voice of America)",
+ "sourceUrl": "https://learningenglish.voanews.com/a/sometimes-we-spread-ourself-too-thin-/7940837.html",
+ "published": "2025-01-25",
+ "licence": "Public domain",
+ "licenceType": "public-domain",
+ "licenceNote": "VOA Learning English says its texts, MP3s and videos are in the public domain and may be reprinted for educational or commercial use with credit to learningenglish.voanews.com (https://learningenglish.voanews.com/p/6861.html). This text and audio are VOA's own work; no AP/Reuters/AFP material is included.",
+ "credit": "Text and audio: VOA Learning English, learningenglish.voanews.com",
+ "delivery": "bundle",
+ "deliveryNote": "Bundle-safe. The MP3 may be downloaded and shipped inside the app, so it plays offline on the rig.",
+ "audioUrl": "https://voa-audio.voanews.eu/vle/2025/01/18/cbc6a939-3e64-4b54-8384-adfb6254fe17.mp3",
+ "audioLocal": "audio/clips/c1-spread-thin.mp3",
+ "durationSec": 209,
+ "duration": "3:29",
+ "level": "B1",
+ "accent": "American English, read at about two-thirds of normal speed",
+ "hasTimecodes": false,
+ "timecodeNote": "VOA publishes no timecodes for this audio. Each expression gives 'where' — its line number in the transcript below — so the app can highlight it in the text instead of seeking.",
+ "whyWorthIt": "التعبير اللي في عنوانها هو اللي بيوصف حالك لما تشيل شغل أكتر من طاقتك، والحوار اللي في آخرها بيتكلم بلسان ناس بتشتغل مع بعض — نفس اللي بتسمعه في الشغل.",
+ "transcriptNote": "Line 18 reproduces a typo in VOA's published text ('these some of these').",
+ "transcript": [
+  {
+   "i": 1,
+   "spk": null,
+   "text": "And now, Words and Their Stories, from VOA Learning English."
+  },
+  {
+   "i": 2,
+   "spk": null,
+   "text": "Today we talk about our busy lives."
+  },
+  {
+   "i": 3,
+   "spk": null,
+   "text": "Many people have family and work responsibilities."
+  },
+  {
+   "i": 4,
+   "spk": null,
+   "text": "We might have religious or community activities."
+  },
+  {
+   "i": 5,
+   "spk": null,
+   "text": "Taking care of our health is also important."
+  },
+  {
+   "i": 6,
+   "spk": null,
+   "text": "And let’s not forget about our personal projects, our interests, and our friendships."
+  },
+  {
+   "i": 7,
+   "spk": null,
+   "text": "With everything on our plate, it is easy to feel overwhelmed, overextended, and overcommitted."
+  },
+  {
+   "i": 8,
+   "spk": null,
+   "text": "However, if we try to do too much, we may spread ourselves too thin."
+  },
+  {
+   "i": 9,
+   "spk": null,
+   "text": "This expression means we have taken on too much."
+  },
+  {
+   "i": 10,
+   "spk": null,
+   "text": "We are pushed to the limit."
+  },
+  {
+   "i": 11,
+   "spk": null,
+   "text": "People who are spread too thin, take on too many jobs, projects, or goals."
+  },
+  {
+   "i": 12,
+   "spk": null,
+   "text": "The heavy load requires more energy or attention than they possess."
+  },
+  {
+   "i": 13,
+   "spk": null,
+   "text": "If we work on many projects simultaneously, or at the same time, it is possible that none will get done well, if they get done at all."
+  },
+  {
+   "i": 14,
+   "spk": null,
+   "text": "And it is possible such multitasking could stress us out."
+  },
+  {
+   "i": 15,
+   "spk": null,
+   "text": "Being spread too thin can also be described as biting off more than we can chew."
+  },
+  {
+   "i": 16,
+   "spk": null,
+   "text": "When we bite off more than we can chew, we attempt to do more than is possible."
+  },
+  {
+   "i": 17,
+   "spk": null,
+   "text": "Here is a VOA Learning English English in a Minute video explaining the idiom \"to bite off more than you can chew.\""
+  },
+  {
+   "i": 18,
+   "spk": null,
+   "text": "Now, let’s hear these some of these terms and expressions used in a conversation."
+  },
+  {
+   "i": 19,
+   "spk": "A",
+   "text": "So, how are your classes going?"
+  },
+  {
+   "i": 20,
+   "spk": "B",
+   "text": "Not great."
+  },
+  {
+   "i": 21,
+   "spk": "B",
+   "text": "Many of my best students are failing my course."
+  },
+  {
+   "i": 22,
+   "spk": "B",
+   "text": "They all missed an important deadline for a project."
+  },
+  {
+   "i": 23,
+   "spk": "A",
+   "text": "That's strange."
+  },
+  {
+   "i": 24,
+   "spk": "A",
+   "text": "What else do they have going on?"
+  },
+  {
+   "i": 25,
+   "spk": "B",
+   "text": "A lot!"
+  },
+  {
+   "i": 26,
+   "spk": "B",
+   "text": "They are all performing in the same play."
+  },
+  {
+   "i": 27,
+   "spk": "B",
+   "text": "So, they have had rehearsals every night for the past month."
+  },
+  {
+   "i": 28,
+   "spk": "B",
+   "text": "And many have part-time jobs as well."
+  },
+  {
+   "i": 29,
+   "spk": "A",
+   "text": "Sounds like they’ve spread themselves too thin."
+  },
+  {
+   "i": 30,
+   "spk": "A",
+   "text": "They’ve got too much going on."
+  },
+  {
+   "i": 31,
+   "spk": "B",
+   "text": "I think you’re right."
+  },
+  {
+   "i": 32,
+   "spk": "A",
+   "text": "So, what are you going to do?"
+  },
+  {
+   "i": 33,
+   "spk": "B",
+   "text": "Well, first I’ll extend the deadline."
+  },
+  {
+   "i": 34,
+   "spk": "B",
+   "text": "And then I’m going to warn them about biting off more than they can chew."
+  },
+  {
+   "i": 35,
+   "spk": null,
+   "text": "And that’s all the time we have for this Words and Their Stories."
+  },
+  {
+   "i": 36,
+   "spk": null,
+   "text": "Until next time, I’m Anna Matteo."
+  },
+  {
+   "i": 37,
+   "spk": null,
+   "text": "Anna Matteo wrote this story for VOA Learning English."
+  }
+ ],
+ "questions": [
+  {
+   "id": "c1q1",
+   "q": "What does it mean when we 'spread ourselves too thin'?",
+   "options": [
+    "We have taken on more jobs, projects or goals than we have energy or attention for",
+    "We have stopped caring about our family and friends",
+    "We have learned to do several jobs at the same time very well",
+    "We have moved to a new place for work"
+   ],
+   "answer": "We have taken on more jobs, projects or goals than we have energy or attention for",
+   "where": "Lines 8 to 12: the clip says the expression means 'we have taken on too much' and that the load needs more energy than the person has.",
+   "why": "الحلقة بتفسّرها مرتين: taken on too much، وبعدين take on too many jobs, projects, or goals."
+  },
+  {
+   "id": "c1q2",
+   "q": "Why did the teacher's students miss the project deadline?",
+   "options": [
+    "They were all in the same play with nightly rehearsals and many also had part-time jobs",
+    "They did not understand the assignment",
+    "They were travelling with the teacher",
+    "They had no internet at home"
+   ],
+   "answer": "They were all in the same play with nightly rehearsals and many also had part-time jobs",
+   "where": "Lines 25 to 28: the teacher lists the play, rehearsals every night for a month, and part-time jobs.",
+   "why": "السبب مذكور بالتفصيل في كلام المدرّس قبل ما صاحبه يقول spread themselves too thin."
+  },
+  {
+   "id": "c1q3",
+   "q": "What two things does the teacher decide to do?",
+   "options": [
+    "Extend the deadline and warn the students about biting off more than they can chew",
+    "Cancel the project and give the students a new one",
+    "Call the students' parents and the school director",
+    "Give the students a longer play to perform"
+   ],
+   "answer": "Extend the deadline and warn the students about biting off more than they can chew",
+   "where": "Lines 33 and 34: 'first I'll extend the deadline' then 'warn them about biting off more than they can chew'.",
+   "why": "قراره في آخر الحوار، وجاي بعد كلمة first فممكن تسمعه بسهولة."
+  },
+  {
+   "id": "c1q4",
+   "q": "According to the clip, what can happen if we work on many projects at the same time?",
+   "options": [
+    "None of them may get done well, or they may not get done at all",
+    "They all get finished faster",
+    "The work becomes easier after the first week",
+    "Other people will finish them for us"
+   ],
+   "answer": "None of them may get done well, or they may not get done at all",
+   "where": "Line 13: 'it is possible that none will get done well, if they get done at all'.",
+   "why": "الجملة فيها if they get done at all — يعني يمكن ما تتعملش خالص."
+  },
+  {
+   "id": "c1q5",
+   "q": "Which expression in the clip is used as another way of saying 'spread too thin'?",
+   "options": [
+    "Biting off more than we can chew",
+    "Getting back to work",
+    "Having too much going on at home",
+    "Being pushed to the limit"
+   ],
+   "answer": "Biting off more than we can chew",
+   "where": "Line 15: 'Being spread too thin can also be described as biting off more than we can chew.'",
+   "why": "الحلقة بتقولها صريحة: التعبيرين بيعبّروا عن نفس الحالة."
+  }
+ ],
+ "expressions": [
+  {
+   "id": "c1x1",
+   "phrase": "on our plate",
+   "asSpoken": "With everything on our plate",
+   "ar": "الحاجات اللي على دماغنا — كل اللي إحنا مسؤولين عنه دلوقتي",
+   "meaningEn": "the work, duties and problems you have to deal with now",
+   "example": "With the cement job and the tour sheet both on my plate, I didn't leave the rig before nine.",
+   "when": "بتقولها وانت بتعدّد اللي شايله: شغل، مسؤوليات، مشاكل. بتيجي كتير مع everything أو too much.",
+   "where": "Line 7",
+   "timecode": null
+  },
+  {
+   "id": "c1x2",
+   "phrase": "spread ourselves too thin",
+   "asSpoken": "we may spread ourselves too thin",
+   "ar": "نوزّع نفسنا على حاجات أكتر من طاقتنا",
+   "meaningEn": "to take on more jobs, projects or duties than you can give proper attention to",
+   "example": "I took the night tour and the morning meeting in the same week, spread myself too thin, and the report came out with the wrong numbers.",
+   "when": "أهم تعبير في الحلقة. بتقوله عن نفسك أو عن حد تاني لما الشغل أكتر من الطاقة، والنتيجة إن مفيش حاجة بتطلع صح. لاحظ: myself / yourself / themselves.",
+   "where": "Line 8",
+   "timecode": null
+  },
+  {
+   "id": "c1x3",
+   "phrase": "pushed to the limit",
+   "asSpoken": "We are pushed to the limit.",
+   "ar": "وصلنا لآخر طاقتنا — على الآخر",
+   "meaningEn": "made to work or cope as hard as you possibly can",
+   "example": "Two jobs on one shift pushed the crew to the limit, but nobody got hurt.",
+   "when": "لما الحمل يوصل لأقصى حاجة تقدر عليها. في نفس المعنى: we're stretched to the limit.",
+   "where": "Line 10",
+   "timecode": null
+  },
+  {
+   "id": "c1x4",
+   "phrase": "take on",
+   "asSpoken": "we have taken on too much",
+   "ar": "نشيل على نفسنا / نستلم شغل",
+   "meaningEn": "to accept or begin to deal with work, a job or a responsibility",
+   "example": "Don't take on another well until this one is logged and signed off.",
+   "when": "فعل أساسي في الشغل: take on a job / a project / extra responsibility. عكسها turn down أو pass on.",
+   "where": "Lines 9 and 11",
+   "timecode": null
+  },
+  {
+   "id": "c1x5",
+   "phrase": "bite off more than you can chew",
+   "asSpoken": "biting off more than we can chew",
+   "ar": "تاخد في بقك أكتر من اللي تقدر تمضغه",
+   "meaningEn": "to try to do more than you are able to finish or handle",
+   "example": "We promised the client three wells by June. I think we bit off more than we could chew.",
+   "when": "لما حد يوعد بحاجة أكبر من قدرته. بتتقال كتحذير قبل، أو كتعليق بعد ما الحاجة تتعقّد. الماضي: bit.",
+   "where": "Lines 15, 16 and 34",
+   "timecode": null
+  },
+  {
+   "id": "c1x6",
+   "phrase": "stress someone out",
+   "asSpoken": "could stress us out",
+   "ar": "يتعب أعصابنا / يعملنا توتر",
+   "meaningEn": "to make someone feel worried and under pressure",
+   "example": "Waiting for the lab results stresses me out more than the night shift does.",
+   "when": "كلام يومي عن الضغط. منفصلة: I'm stressed out = أنا متوتر جداً.",
+   "where": "Line 14",
+   "timecode": null
+  },
+  {
+   "id": "c1x7",
+   "phrase": "have something going on",
+   "asSpoken": "What else do they have going on?",
+   "ar": "إيه تاني مشغولين بيه؟ / إيه تاني عندهم؟",
+   "meaningEn": "what other commitments or activities are taking someone's time",
+   "example": "He's been late three days running. What else does he have going on at home?",
+   "when": "سؤال بيتسأل لما تحاول تفهم ليه حد مش قادر يخلص. have ... going on = عنده حاجات شغّالة في حياته.",
+   "where": "Line 24",
+   "timecode": null
+  },
+  {
+   "id": "c1x8",
+   "phrase": "Sounds like ...",
+   "asSpoken": "Sounds like they've spread themselves too thin.",
+   "ar": "شكلها كده إن ... / يبان إن ...",
+   "meaningEn": "used to say what you think is happening, based on what you have just heard",
+   "example": "Sounds like the pump is cavitating. Listen to that noise.",
+   "when": "أسهل طريقة تقول استنتاجك من غير ما تجزم. أنعم من I think وبتدخل في الكلام على طول.",
+   "where": "Line 29",
+   "timecode": null
+  },
+  {
+   "id": "c1x9",
+   "phrase": "miss a deadline",
+   "asSpoken": "They all missed an important deadline for a project.",
+   "ar": "يفوّت الميعاد / يعدّي الميعاد عليه",
+   "meaningEn": "to not finish something by the time it was promised",
+   "example": "If we miss the deadline on the daily report again, the office will be on the phone to the rig.",
+   "when": "شغل وأعمال. عكسها: meet a deadline أو make the deadline.",
+   "where": "Line 22",
+   "timecode": null
+  }
+ ]
+}

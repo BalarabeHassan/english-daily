@@ -1,0 +1,350 @@
+{
+ "schema": "english-daily/clip@1",
+ "schemaNote": "One listening clip. 'transcript' is the official transcript, one sentence or paragraph per line with a stable line number 'i' that every expression's 'where' points at. 'delivery' says whether the audio may be shipped inside the app ('bundle') or must be shown in the publisher's player ('embed').",
+ "id": "c4",
+ "order": 4,
+ "title": "'Watching the Grass Grow' Is Not Fun",
+ "series": "Words and Their Stories",
+ "source": "VOA Learning English (Voice of America)",
+ "sourceUrl": "https://learningenglish.voanews.com/a/watching-the-grass-grow-is-not-fun/8003108.html",
+ "published": "2025-03-15",
+ "licence": "Public domain",
+ "licenceType": "public-domain",
+ "licenceNote": "VOA Learning English says its texts, MP3s and videos are in the public domain and may be reprinted for educational or commercial use with credit to learningenglish.voanews.com (https://learningenglish.voanews.com/p/6861.html). This text and audio are VOA's own work; no AP/Reuters/AFP material is included.",
+ "credit": "Text and audio: VOA Learning English, learningenglish.voanews.com",
+ "delivery": "bundle",
+ "deliveryNote": "Bundle-safe. The MP3 may be downloaded and shipped inside the app, so it plays offline on the rig.",
+ "audioUrl": "https://voa-audio.voanews.eu/vle/2025/03/11/08bbcb88-2304-42bd-0531-08dd5c8b1668.mp3",
+ "audioLocal": "audio/clips/c4-grass-grow.mp3",
+ "durationSec": 200,
+ "duration": "3:19",
+ "level": "B1",
+ "accent": "American English, read at about two-thirds of normal speed",
+ "hasTimecodes": false,
+ "timecodeNote": "VOA publishes no timecodes for this audio. Each expression gives 'where' — its line number in the transcript below — so the app can highlight it in the text instead of seeking.",
+ "whyWorthIt": "أسهل واحدة في الستة، ومفيدة في نوبات الانتظار الطويلة: تعبيرين بس، بس بيتقالوا كتير، وكل مثال بيتقال مرتين في سياق مختلف.",
+ "transcript": [
+  {
+   "i": 1,
+   "spk": null,
+   "text": "And now Words and Their Stories from VOA Learning English."
+  },
+  {
+   "i": 2,
+   "spk": null,
+   "text": "Springtime is a time of renewal and growth."
+  },
+  {
+   "i": 3,
+   "spk": null,
+   "text": "Many plants end their long winter sleep and form new buds and shoots."
+  },
+  {
+   "i": 4,
+   "spk": null,
+   "text": "Beautiful flowers will soon be showing their bright colors."
+  },
+  {
+   "i": 5,
+   "spk": null,
+   "text": "And the grass will grow thicker and greener again."
+  },
+  {
+   "i": 6,
+   "spk": null,
+   "text": "Some flowers bloom in a very noticeable way but that is not the case with grass."
+  },
+  {
+   "i": 7,
+   "spk": null,
+   "text": "Imagine you are sitting in a grassy field."
+  },
+  {
+   "i": 8,
+   "spk": null,
+   "text": "And you have only one job – to watch the grass grow."
+  },
+  {
+   "i": 9,
+   "spk": null,
+   "text": "That does not sound very interesting."
+  },
+  {
+   "i": 10,
+   "spk": null,
+   "text": "In fact, it sounds really boring."
+  },
+  {
+   "i": 11,
+   "spk": null,
+   "text": "That idea is what gives us the expression “like watching grass grow.” We use this expression to describe an experience that is uninteresting."
+  },
+  {
+   "i": 12,
+   "spk": null,
+   "text": "Another good word to describe it is tedious."
+  },
+  {
+   "i": 13,
+   "spk": null,
+   "text": "We use this expression in many situations."
+  },
+  {
+   "i": 14,
+   "spk": null,
+   "text": "Let’s hear a few examples:"
+  },
+  {
+   "i": 15,
+   "spk": null,
+   "text": "After the politician won his campaign, he gave a two-hour long acceptance speech."
+  },
+  {
+   "i": 16,
+   "spk": null,
+   "text": "Two hours!"
+  },
+  {
+   "i": 17,
+   "spk": null,
+   "text": "It was as much fun as watching grass grow."
+  },
+  {
+   "i": 18,
+   "spk": null,
+   "text": "I really don’t like watching long sports games."
+  },
+  {
+   "i": 19,
+   "spk": null,
+   "text": "It’s like watching grass grow."
+  },
+  {
+   "i": 20,
+   "spk": null,
+   "text": "Now, grass grows on the ground all the time."
+  },
+  {
+   "i": 21,
+   "spk": null,
+   "text": "And usually, we don’t give it much thought."
+  },
+  {
+   "i": 22,
+   "spk": null,
+   "text": "If you stand in one place for a long time, the grass will continue to grow under your feet."
+  },
+  {
+   "i": 23,
+   "spk": null,
+   "text": "For people who are always active, always moving, always on-the-go, we can say they don't let grass grow under their feet."
+  },
+  {
+   "i": 24,
+   "spk": null,
+   "text": "We can also say beneath their feet."
+  },
+  {
+   "i": 25,
+   "spk": null,
+   "text": "And sometimes we use this expression as a command."
+  },
+  {
+   "i": 26,
+   "spk": null,
+   "text": "Let’s hear some examples:"
+  },
+  {
+   "i": 27,
+   "spk": null,
+   "text": "Don’t let the grass grow beneath your feet."
+  },
+  {
+   "i": 28,
+   "spk": null,
+   "text": "Get back to work."
+  },
+  {
+   "i": 29,
+   "spk": null,
+   "text": "She certainly doesn’t let the grass grow under her feet."
+  },
+  {
+   "i": 30,
+   "spk": null,
+   "text": "She’s been traveling non-stop for over a year."
+  },
+  {
+   "i": 31,
+   "spk": null,
+   "text": "And that’s all the time we have for this Words and Their Stories."
+  },
+  {
+   "i": 32,
+   "spk": null,
+   "text": "Until next time, I’m Anna Matteo."
+  },
+  {
+   "i": 33,
+   "spk": null,
+   "text": "Anna Matteo wrote this story for VOA Learning English."
+  }
+ ],
+ "questions": [
+  {
+   "id": "c4q1",
+   "q": "What does 'like watching grass grow' describe?",
+   "options": [
+    "An experience that is very uninteresting",
+    "Something that takes a lot of skill",
+    "Something that is relaxing and pleasant",
+    "A job that pays well"
+   ],
+   "answer": "An experience that is very uninteresting",
+   "where": "Line 11: 'We use this expression to describe an experience that is uninteresting.'",
+   "why": "التعريف جاي بعد المثال اللي عن الجلوس في حقل ومراقبة العشب."
+  },
+  {
+   "id": "c4q2",
+   "q": "Why does the speaker compare the politician's acceptance speech to watching grass grow?",
+   "options": [
+    "Because it lasted two hours and was not fun at all",
+    "Because it was about farming",
+    "Because it was very short",
+    "Because it was given outdoors"
+   ],
+   "answer": "Because it lasted two hours and was not fun at all",
+   "where": "Lines 15 to 17: a two-hour speech, then 'It was as much fun as watching grass grow.'",
+   "why": "لاحظ التعبير التاني: as much fun as watching grass grow، يعني نفس المتعة بالظبط — ولا حاجة."
+  },
+  {
+   "id": "c4q3",
+   "q": "What does it mean if someone doesn't let the grass grow under their feet?",
+   "options": [
+    "They are always active and moving, never staying idle",
+    "They work only in the garden",
+    "They are very slow at finishing work",
+    "They never travel anywhere"
+   ],
+   "answer": "They are always active and moving, never staying idle",
+   "where": "Lines 23, 29 and 30: it is used for people who are 'always active, always moving, always on-the-go', and the example is someone travelling non-stop.",
+   "why": "المعنى من المثال: الست اللي بتسافر non-stop من غير ما تقف."
+  },
+  {
+   "id": "c4q4",
+   "q": "The expression can also be used as a command. What does 'Don't let the grass grow beneath your feet' tell someone?",
+   "options": [
+    "Get back to work and do not sit idle",
+    "Sit down and rest for a while",
+    "Water the plants before you leave",
+    "Wait here until someone comes"
+   ],
+   "answer": "Get back to work and do not sit idle",
+   "where": "Lines 27 and 28: the command is followed immediately by 'Get back to work.'",
+   "why": "الجملة اللي بعد الأمر بتفسّره على طول."
+  },
+  {
+   "id": "c4q5",
+   "q": "Which word does the clip give as another way to say 'boring'?",
+   "options": [
+    "Tedious",
+    "Noticeable",
+    "Renewal",
+    "Beneath"
+   ],
+   "answer": "Tedious",
+   "where": "Line 12: 'Another good word to describe it is tedious.'",
+   "why": "tedious = ممل لأنه طويل ومكرر، مش مجرد ممل."
+  }
+ ],
+ "expressions": [
+  {
+   "id": "c4x1",
+   "phrase": "like watching grass grow",
+   "asSpoken": "That idea is what gives us the expression “like watching grass grow.”",
+   "ar": "زي اللي قاعد يبص على العشب وهو بيطول — ممل جداً",
+   "meaningEn": "used to say that something is extremely boring",
+   "example": "Standing by on the pumps for six hours is like watching grass grow.",
+   "when": "بتقارن أي حاجة مملة بمراقبة العشب. بتيجي بعد it's like أو it was like.",
+   "where": "Line 11",
+   "timecode": null
+  },
+  {
+   "id": "c4x2",
+   "phrase": "as much fun as watching grass grow",
+   "asSpoken": "It was as much fun as watching grass grow.",
+   "ar": "نفس متعة مراقبة العشب — يعني ولا أي متعة",
+   "meaningEn": "a sarcastic way of saying something was not fun at all",
+   "example": "The induction video was about as much fun as watching grass grow.",
+   "when": "سخرية. القالب as ... as + حاجة مملة بيتقال كتير: as exciting as watching paint dry.",
+   "where": "Line 17",
+   "timecode": null
+  },
+  {
+   "id": "c4x3",
+   "phrase": "not let the grass grow under your feet",
+   "asSpoken": "they don't let grass grow under their feet",
+   "ar": "ما يقعدش ساكت — على طول بيتحرك وبيشتغل",
+   "meaningEn": "to keep active and keep moving, never staying idle",
+   "example": "He doesn't let the grass grow under his feet. He finished the report and was on the next job before lunch.",
+   "when": "مدح لشخص نشيط. وبتتقال كأمر: Don't let the grass grow under your feet = قوم اشتغل. في النسخة الأمريكية كمان: beneath their feet.",
+   "where": "Lines 23, 24 and 27",
+   "timecode": null
+  },
+  {
+   "id": "c4x4",
+   "phrase": "on-the-go",
+   "asSpoken": "always active, always moving, always on-the-go",
+   "ar": "دايماً في حركة / مش بيفضى",
+   "meaningEn": "very busy and always moving from one thing to another",
+   "example": "On a drilling job you're on-the-go from the moment you take over the tour.",
+   "when": "بتوصف حد أو يوم كامل مليان حركة. بتتقال كصفة قبل الاسم: an on-the-go lifestyle.",
+   "where": "Line 23",
+   "timecode": null
+  },
+  {
+   "id": "c4x5",
+   "phrase": "tedious",
+   "asSpoken": "Another good word to describe it is tedious.",
+   "ar": "ممل وطويل ومكرر",
+   "meaningEn": "boring because it is long and repeating",
+   "example": "Copying the same numbers into the report every hour is tedious, but it has to be right.",
+   "when": "أقوى من boring: ممل لأن فيه تكرار وطول. بتستخدمها في الشغل عن المهام الروتينية.",
+   "where": "Line 12",
+   "timecode": null
+  },
+  {
+   "id": "c4x6",
+   "phrase": "not give it much thought",
+   "asSpoken": "usually, we don’t give it much thought",
+   "ar": "مش بنفكر فيه كتير / مش بناخد بالنا منه",
+   "meaningEn": "to not spend time thinking about something",
+   "example": "We don't give the mud weight much thought until the hole starts to cave.",
+   "when": "بتقولها عن حاجة معتادة لدرجة إنك ما بتفكرش فيها. عكسها: give it some thought = فكر فيها.",
+   "where": "Line 21",
+   "timecode": null
+  },
+  {
+   "id": "c4x7",
+   "phrase": "non-stop",
+   "asSpoken": "She’s been traveling non-stop for over a year.",
+   "ar": "من غير ما يقف / على طول",
+   "meaningEn": "without stopping or pausing",
+   "example": "We've been on non-stop since the bit came out of the hole.",
+   "when": "ظرف أو صفة: work non-stop / a non-stop shift. بتيجي كمان للكلام: he talked non-stop.",
+   "where": "Line 30",
+   "timecode": null
+  },
+  {
+   "id": "c4x8",
+   "phrase": "your only job is to ...",
+   "asSpoken": "And you have only one job – to watch the grass grow.",
+   "ar": "شغلك الوحيد إنك ...",
+   "meaningEn": "used to set up a situation where there is just one simple thing to do",
+   "example": "Your only job on the floor tonight is to watch the returns and call me if anything changes.",
+   "when": "قالب بيتقال لتحديد مهمة واحدة واضحة. في الشغل: your only job is to keep the pumps running.",
+   "where": "Line 8",
+   "timecode": null
+  }
+ ]
+}
