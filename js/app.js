@@ -1,4 +1,4 @@
-/* English Daily — app shell, router, day view, shadowing, assessment, certificate, PDF export */
+/* English Daily — app shell, router, day view with pronunciation, assessment, certificate, PDF export */
 'use strict';
 
 /* ------------------------------------------------------------------ utils */
@@ -11,21 +11,27 @@ function mixText(s) {
     p.length > 1 && p.startsWith('"') && p.endsWith('"') ? '<span class="ltr" dir="ltr">' + esc(p) + '</span>' : esc(p)
   ).join('');
 }
-/* How to say it: IPA, Egyptian respelling, syllable split with the stressed one marked, optional tip */
-function pronBlock(p) {
-  if (!p || (!p.ipa && !p.syl)) return '';
-  const parts = String(p.syl || '').split('\u00b7');
-  const st = parseInt(p.stress, 10) || 0;
-  const syl = parts.map((x, i) => (i + 1 === st ? '<b>' + esc(x) + '</b>' : esc(x))).join('<span class="psep">\u00b7</span>');
-  return `<div class="pron">
-      <div class="pron-lbl">How to say it</div>
-      <div class="pron-line"><span class="pron-ipa" dir="ltr">${esc(p.ipa || '')}</span>${p.ar ? `<span class="pron-ar">${esc(p.ar)}</span>` : ''}</div>
-      ${p.syl ? `<div class="pron-syl" dir="ltr">${syl}</div>` : ''}
-      ${p.tip ? `<div class="pron-tip">${mixText(p.tip)}</div>` : ''}
-    </div>`;
+const norm = (s) => String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+/* Pronunciation block: IPA, the Egyptian respelling, the syllable split, and a tip only where it earns its place. */
+function sylHtml(p) {
+  if (!p || !p.syl) return '';
+  const parts = String(p.syl).split('\u00b7');
+  const n = parseInt(p.stress || 1, 10) || 1;
+  const st = Math.max(1, Math.min(parts.length, n)) - 1;
+  return parts.map((s, i) => (i === st ? `<b>${esc(s)}</b>` : esc(s))).join('<span class="pron-dot">\u00b7</span>');
 }
 
-const norm = (s) => String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+function pronBlock(p, compact) {
+  if (!p || !p.ipa) return '';
+  return `<div class="pron${compact ? ' compact' : ''}">
+      <div class="pron-k">How to say it</div>
+      <div class="pron-ipa" dir="ltr">${esc(p.ipa)}</div>
+      ${p.ar ? `<div class="pron-ar" dir="rtl">\u00ab${esc(p.ar)}\u00bb</div>` : ''}
+      ${p.syl ? `<div class="pron-syl" dir="ltr">${sylHtml(p)}</div>` : ''}
+      ${p.tip ? `<div class="pron-tip" dir="rtl">${esc(p.tip)}</div>` : ''}
+    </div>`;
+}
 
 function toast(msg, ms = 2600) {
   const t = $('#toast');
@@ -48,7 +54,7 @@ function shuffled(arr, rnd) { const a = arr.slice(); for (let i = a.length - 1; 
 
 /* ------------------------------------------------------------------ store */
 const SKEY = 'ed.state.v1';
-const DEFAULT_STATE = { name: 'Hassan Abdelghany', days: {}, weeks: {}, shadow: {}, opened: {}, lastOpened: null, lastRoute: null };
+const DEFAULT_STATE = { name: 'Hassan Abdelghany', days: {}, weeks: {}, opened: {}, lastOpened: null, lastRoute: null };
 let state = loadState();
 
 function loadState() {
@@ -68,6 +74,19 @@ async function getIndex() {
   INDEX = await res.json();
   return INDEX;
 }
+let CLIPS = null;
+async function getClips() {
+  if (CLIPS) return CLIPS;
+  const idx = await fetch('./data/clips/index.json', { cache: 'no-cache' }).then((r) => r.json());
+  const list = [];
+  for (const c of (idx.clips || []).slice().sort((a, b) => (a.order || 0) - (b.order || 0))) {
+    const d = await fetch('./' + c.file, { cache: 'no-cache' }).then((r) => r.json());
+    list.push(d);
+  }
+  CLIPS = list;
+  return list;
+}
+
 async function getDay(file) {
   if (dayCache.has(file)) return dayCache.get(file);
   const res = await fetch('./' + file, { cache: 'no-cache' });
@@ -152,10 +171,7 @@ function playSrc(src, btn, fallbackText, rate) {
   player.onerror = () => { btn.classList.remove('playing'); if (currentBtn === btn) currentBtn = null; speakFallback(fallbackText, rate); };
 }
 
-/* ------------------------------------------------------------------ speech recognition + recording */
-const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
-let rec = null, chunks = [], recStream = null, recUrl = null;
-
+/* ------------------------------------------------------------------ word diff */
 function diffWords(target, heard) {
   const tw = norm(target).split(' ').filter(Boolean);
   const hw = norm(heard).split(' ').filter(Boolean);
@@ -287,6 +303,7 @@ async function viewHome() {
         <div class="stat"><b>${best != null ? best + '%' : '—'}</b><span>Best assessment</span></div>
       </div>
     </section>
+    ${window.EDX ? window.EDX.homeBlock() : ''}
     <div class="sec-head"><h2>This month</h2><span class="sub">${esc(m.label)} ${esc(String(y.year))}</span></div>
     <div class="days">${weekCards}</div>
   `;
@@ -322,7 +339,7 @@ async function viewMonth(year, month) {
         </div>
         <div class="week-tools">
           <a class="btn sm ${done === w.days.length ? 'primary' : ''}" href="#/${year}/${month}/${w.id}/assessment">Assessment${sc ? ' · ' + sc.best + '%' : ''}</a>
-          ${sc && sc.best >= (w.assessment?.passMark ?? 70) ? `<a class="btn sm ghost" href="#/${year}/${month}/${w.id}/certificate">Certificate</a>` : ''}
+          ${sc && sc.best >= (w.assessment?.passMark ?? 70) && done >= 5 ? `<a class="btn sm ghost" href="#/${year}/${month}/${w.id}/certificate">Certificate</a>` : ''}
         </div>
       </div>
       <div class="days">${cards}</div>
@@ -357,14 +374,12 @@ async function viewDay(year, month, wid, did, opts = {}) {
         </div>
       </div>
       <div class="expr-ex">${esc(x.example)}</div>
-      <div class="expr-note">${mixText(x.note)}</div>
       ${pronBlock(x.pron)}
+      <div class="expr-note">${mixText(x.note)}</div>
       <div class="expr-actions">
         <button class="btn sm play" data-src="${esc(x.audio?.normal || '')}" data-text="${esc(x.en + '. ' + x.example)}" data-rate="0.95">▶ Normal</button>
         <button class="btn sm play" data-src="${esc(x.audio?.slow || '')}" data-text="${esc(x.en)}" data-rate="0.62">▶ Slow</button>
-        <button class="btn sm ghost shadow-toggle" data-target="${esc(x.id)}">🎙 Shadow</button>
       </div>
-      <div class="shadow" id="sh-${esc(x.id)}" hidden></div>
     </article>`).join('');
 
   const vocabAudio = './audio/' + day.id + '/' + day.id + '-vocab.mp3';
@@ -376,7 +391,7 @@ async function viewDay(year, month, wid, did, opts = {}) {
       <div class="pos">${esc(v.pos || '')}</div>
       <div class="ar">${esc(v.ar)}</div>
       <div class="ex">${esc(v.example)}</div>
-      ${pronBlock(v.pron)}
+      ${pronBlock(v.pron, true)}
     </div>`).join('');
 
   const reviewHtml = reviewItems.map((it) => `
@@ -418,13 +433,17 @@ async function viewDay(year, month, wid, did, opts = {}) {
     ${opts.note ? `<div class="note-bar">${esc(opts.note)}</div>` : ''}
     ${day.lineOfTheDay ? `<div class="line-day">${esc(day.lineOfTheDay)}</div>` : ''}
 
-    <div class="sec-head"><h2>Today's expressions</h2><span class="sub">3 new · play, then shadow</span></div>
-    ${exprCards}
-
-    <div class="sec-head"><h2>New words</h2><span class="sub">${day.vocab.length} words</span></div>
-    <div class="vocab-grid">${vocabCards}</div>
-
-    ${reviewHtml ? `<div class="sec-head"><h2>Review</h2><span class="sub">from earlier this week</span></div>${reviewHtml}` : ''}
+    <div class="day-cols">
+      <div class="day-col-a">
+        <div class="sec-head"><h2>Today's expressions</h2><span class="sub">3 new · listen, then say it</span></div>
+        ${exprCards}
+      </div>
+      <div class="day-col-b">
+        <div class="sec-head"><h2>New words</h2><span class="sub">${day.vocab.length} words</span></div>
+        <div class="vocab-grid">${vocabCards}</div>
+        ${reviewHtml ? `<div class="sec-head"><h2>Review</h2><span class="sub">from earlier this week</span></div>${reviewHtml}` : ''}
+      </div>
+    </div>
 
     <div class="sec-head"><h2>Finish</h2></div>
     <div class="card" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between">
@@ -455,434 +474,15 @@ async function viewDay(year, month, wid, did, opts = {}) {
       b.textContent = hidden ? 'Hide meaning' : 'Show meaning';
     });
   });
-  // shadow panels
-  $$('.shadow-toggle', $('#view')).forEach((b) => {
-    b.addEventListener('click', () => openShadow(b, day, W));
-  });
   const md = $('#mark-done');
   if (md) md.addEventListener('click', () => {
     state.days[day.id] = { at: new Date().toISOString() };
     state.lastRoute = location.hash;
     saveState();
+    if (window.__edBackup) window.__edBackup(true);
     toast('Day saved. ' + (nextD ? 'Next: ' + nextD.label : 'Week complete — try the assessment.'));
     render();
   });
-}
-
-/* ------------------------------------------------------------------ shadowing */
-function isStandalone() {
-  try {
-    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
-  } catch (e) { return false; }
-}
-const SITE_URL = 'https://balarabehassan.github.io/english-daily/';
-
-let audioCtx = null;
-function actx() {
-  const C = window.AudioContext || window.webkitAudioContext;
-  if (!C) return null;
-  if (!audioCtx) audioCtx = new C();
-  if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
-  return audioCtx;
-}
-
-function peaksFromBuffer(buffer, buckets) {
-  const ch = buffer.getChannelData(0);
-  const step = Math.max(1, Math.floor(ch.length / buckets));
-  const out = [];
-  for (let i = 0; i < buckets; i++) {
-    let max = 0;
-    for (let j = 0; j < step; j += 3) {
-      const v = Math.abs(ch[i * step + j] || 0);
-      if (v > max) max = v;
-    }
-    out.push(max);
-  }
-  const top = Math.max.apply(null, out.concat([0.0001]));
-  return out.map((v) => v / top);
-}
-
-function bucketLevels(arr, n) {
-  if (!arr || !arr.length) return null;
-  const step = Math.max(1, arr.length / n);
-  const out = [];
-  for (let i = 0; i < n; i++) {
-    let m = 0;
-    for (let j = 0; j < step; j++) {
-      const v = arr[Math.floor(i * step) + j] || 0;
-      if (v > m) m = v;
-    }
-    out.push(m);
-  }
-  const top = Math.max.apply(null, out.concat([0.0001]));
-  return out.map((v) => v / top);
-}
-
-const waveCache = new Map();
-async function peaksFor(src, buckets) {
-  if (!src) return null;
-  const key = src + '|' + buckets;
-  if (waveCache.has(key)) return waveCache.get(key);
-  try {
-    const ctx = actx();
-    if (!ctx) return null;
-    const buf = await (await fetch(src)).arrayBuffer();
-    const audio = await ctx.decodeAudioData(buf.slice(0));
-    const peaks = peaksFromBuffer(audio, buckets);
-    waveCache.set(key, peaks);
-    return peaks;
-  } catch (e) { return null; }
-}
-
-function drawWave(canvas, peaks, color) {
-  if (!canvas) return;
-  const w = canvas.clientWidth || 150;
-  const h = canvas.clientHeight || 46;
-  if (!w) return;
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  canvas.width = Math.round(w * dpr);
-  canvas.height = Math.round(h * dpr);
-  const g = canvas.getContext('2d');
-  g.setTransform(dpr, 0, 0, dpr, 0, 0);
-  g.clearRect(0, 0, w, h);
-  const n = peaks ? peaks.length : 48;
-  const bw = w / n;
-  if (!peaks) {
-    /* nothing recorded yet: a quiet dotted baseline, not a fake flat waveform */
-    g.fillStyle = 'rgba(143,162,189,.28)';
-    for (let i = 0; i < n; i += 2) g.fillRect(i * bw + bw * 0.3, h / 2 - 1, Math.max(1.5, bw * 0.4), 2);
-    return;
-  }
-  for (let i = 0; i < n; i++) {
-    const v = peaks[i];
-    const bh = Math.max(2, v * (h - 8));
-    g.fillStyle = color;
-    g.fillRect(i * bw + bw * 0.22, (h - bh) / 2, Math.max(1.5, bw * 0.56), bh);
-  }
-}
-
-function slugName(s) {
-  return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 44) || 'sentence';
-}
-
-function openShadow(btn, day, W) {
-  const id = btn.dataset.target;
-  const x = day.expressions.find((e) => e.id === id);
-  const panel = document.getElementById('sh-' + id);
-  if (!panel) return;
-  if (!panel.hidden) { panel.hidden = true; stopShadow(panel); return; }
-  $$('.shadow').forEach((p) => { if (p !== panel && !p.hidden) { p.hidden = true; stopShadow(p); } });
-  panel.hidden = false;
-
-  const standalone = isStandalone();
-  const canRecognise = !!SR && !standalone;
-  panel.innerHTML = `
-    <h4>Shadow it</h4>
-    <div class="shadow-target">${esc(x.en)}</div>
-    <div class="shadow-cols">
-      <div class="wave-box" data-role="orig"><div class="wave-label">Original</div><canvas class="wave"></canvas></div>
-      <div class="wave-box" data-role="mine"><div class="wave-label">Your take</div><canvas class="wave"></canvas></div>
-    </div>
-    <div class="rec-row">
-      <button class="btn sm" data-act="record"><span class="rec-dot"></span> Record</button>
-      <button class="btn sm ghost" data-act="mine" disabled>▶ My take</button>
-      <button class="btn sm ghost" data-act="compare" disabled>▶ Compare</button>
-      <button class="btn sm ghost" data-act="orig">▶ Original</button>
-      <button class="btn sm ghost" data-act="slow">▶ Slow</button>
-    </div>
-    <div class="heard" data-role="heard">${canRecognise
-      ? 'Press record and say it — I will write down what I hear.'
-      : (standalone
-        ? 'The installed app cannot listen to speech here. Record yourself and use the buttons below.'
-        : 'Recording works; reading your words back needs Chrome with a connection.')}</div>
-    ${standalone ? `<div class="notice">التطبيق المثبّت مش بيسمع الكلام عشان يكتبه. سجّل صوتك وابعتلي الملف، أو <a href="${SITE_URL}" target="_blank" rel="noopener">افتح الموقع في كروم</a> لو عايز التعرّف على الكلام يشتغل.</div>` : ''}
-    <div class="shadow-actions">
-      <button class="btn sm" data-act="save" disabled>⤓ Save my recording</button>
-      <button class="btn sm ghost" data-act="copy">⧉ Copy the sentence</button>
-    </div>
-    <div class="shadow-hint">ابعتلي التسجيل على تيليجرام وأنا أصححه كلمة بكلمة.</div>
-  `;
-
-  const q = (sel) => panel.querySelector(sel);
-  const heardEl = q('[data-role="heard"]');
-  const origCanvas = q('[data-role="orig"] canvas');
-  const mineCanvas = q('[data-role="mine"] canvas');
-  const origBox = q('[data-role="orig"]');
-  const mineBox = q('[data-role="mine"]');
-  const recBtn = q('[data-act="record"]');
-  const mineBtn = q('[data-act="mine"]');
-  const compareBtn = q('[data-act="compare"]');
-  const saveBtn = q('[data-act="save"]');
-
-  const S = { blob: null, url: null, peaks: null, recogActive: false, recogFatal: false, recogError: null, finalText: '', interim: '', analyser: null, raf: 0, hist: [], env: [], level: 0 };
-
-  const setHeard = (html) => { heardEl.innerHTML = html; };
-  const markActive = (which) => {
-    origBox.classList.toggle('active', which === 'orig');
-    mineBox.classList.toggle('active', which === 'mine');
-  };
-
-  /* original waveform */
-  peaksFor(x.audio && x.audio.normal, 56).then((p) => drawWave(origCanvas, p, 'rgba(0,229,255,.75)'));
-  drawWave(mineCanvas, null, '#4da3ff');
-
-  function playOriginal() {
-    stopAudio();
-    markActive('orig');
-    if (!x.audio || !x.audio.normal) {
-      speakFallback(x.en + '. ' + x.example, 0.95);
-      return Promise.resolve();
-    }
-    player.src = x.audio.normal;
-    return player.play().catch(() => { speakFallback(x.en + '. ' + x.example, 0.95); });
-  }
-
-  q('[data-act="orig"]').onclick = () => { playOriginal(); setTimeout(() => markActive(null), 6000); };
-  q('[data-act="slow"]').onclick = () => {
-    stopAudio();
-    markActive('orig');
-    if (x.audio && x.audio.slow) { player.src = x.audio.slow; player.play().catch(() => speakFallback(x.en, 0.62)); }
-    else speakFallback(x.en, 0.62);
-  };
-
-  function startRecognition() {
-    if (!SR) return;
-    let r;
-    try {
-      r = new SR();
-      window.__sr = r;
-      r.lang = 'en-US';
-      r.continuous = true;
-      r.interimResults = true;
-      r.maxAlternatives = 1;
-      r.onresult = (ev) => {
-        let interim = '';
-        for (let i = ev.resultIndex; i < ev.results.length; i++) {
-          const res = ev.results[i];
-          if (res.isFinal) S.finalText += res[0].transcript + ' ';
-          else interim += res[0].transcript;
-        }
-        S.interim = interim.trim();
-        renderHeardLive();
-      };
-      r.onerror = (e) => {
-        S.recogError = e.error;
-        if (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture') S.recogFatal = true;
-      };
-      r.onend = () => {
-        if (S.recogActive && !S.recogFatal) { try { r.start(); } catch (e) { S.recogFatal = true; } }
-      };
-      S.recogActive = true;
-      r.start();
-    } catch (e) { S.recogFatal = true; S.recogError = 'start-failed'; }
-  }
-
-  function renderHeardLive() {
-    const said = (S.finalText + ' ' + S.interim).trim();
-    setHeard(said ? '… ' + esc(said) : '<span class="muted">Listening…</span>');
-  }
-
-  function renderDiff(said) {
-    const d = diffWords(x.en, said);
-    const cls = d.score >= 85 ? 'good' : d.score >= 60 ? 'mid' : 'bad';
-    const marked = d.tw.map((w, i) => `<span class="${d.marks[i] === 'ok' ? 'ok' : 'miss'}">${esc(w)}</span>`).join(' ');
-    const extra = d.extra.length ? `<div class="extra" style="margin-top:6px">+ ${esc(d.extra.join(' '))}</div>` : '';
-    setHeard(`<div style="margin-bottom:8px">${marked}</div>${extra}
-      <div class="score-chip ${cls}">${d.score}% match · ${d.matched}/${d.tw.length} words</div>
-      <div class="hint" style="direction:ltr;text-align:left">I heard: “${esc(said || '—')}”</div>`);
-    state.shadow[x.id] = Math.max(state.shadow[x.id] || 0, d.score);
-    saveState();
-  }
-
-  function explainNoWords() {
-    const err = S.recogError;
-    if (err === 'not-allowed' || err === 'service-not-allowed') {
-      setHeard('The browser will not run speech recognition here — this is common in the installed app. Your recording is below; listen to it against the original, then send it to me.');
-    } else if (err === 'audio-capture') {
-      setHeard('The microphone could not be read. Check the mic permission and try again.');
-    } else if (err === 'network') {
-      setHeard('Speech recognition needs a connection and it is not there right now. Your recording still works.');
-    } else if (err) {
-      setHeard('Speech recognition stopped (' + esc(err) + '). Your recording is below.');
-    } else {
-      setHeard('I did not catch any words. Try again closer to the mic, or just keep the recording and send it to me.');
-    }
-  }
-
-  function finishRecording() {
-    S.recogActive = false;
-    try { if (window.__sr) window.__sr.stop(); } catch (e) {}
-    try { if (rec && rec.state === 'recording') rec.stop(); } catch (e) {}
-  }
-
-  recBtn.onclick = async () => {
-    if (rec && rec.state === 'recording') { finishRecording(); return; }
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
-      setHeard('This browser cannot record audio. Use “Copy the sentence” and send me a voice note on Telegram.');
-      return;
-    }
-    setHeard('<span class="muted">Waiting for the microphone…</span>');
-    try {
-      recStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
-    } catch (err) {
-      const name = (err && err.name) || 'unknown';
-      setHeard(name === 'NotAllowedError'
-        ? 'The microphone is blocked. Allow it for this site (browser menu → Site settings → Microphone), then press record again.'
-        : name === 'NotFoundError'
-          ? 'No microphone was found on this device.'
-          : 'The microphone could not be opened (' + esc(name) + ').');
-      return;
-    }
-
-    S.finalText = '';
-    S.interim = '';
-    S.recogError = null;
-    S.recogFatal = false;
-    S.hist = [];
-    S.env = [];
-    chunks = [];
-    try {
-      rec = new MediaRecorder(recStream);
-    } catch (e) {
-      setHeard('This browser cannot start a recording (' + esc(e.message) + ').');
-      return;
-    }
-    rec.ondataavailable = (ev) => { if (ev.data && ev.data.size) chunks.push(ev.data); };
-    rec.onstop = async () => {
-      /* stop the live meter first, otherwise it keeps painting over the take */
-      S.analyser = null;
-      if (S.raf) cancelAnimationFrame(S.raf);
-      S.raf = 0;
-      const blob = new Blob(chunks, { type: (chunks[0] && chunks[0].type) || 'audio/webm' });
-      S.blob = blob;
-      if (S.url) URL.revokeObjectURL(S.url);
-      S.url = URL.createObjectURL(blob);
-      mineBtn.disabled = false;
-      compareBtn.disabled = false;
-      saveBtn.disabled = false;
-      if (recStream) recStream.getTracks().forEach((t) => t.stop());
-      recStream = null;
-      recBtn.innerHTML = '<span class="rec-dot"></span> Record again';
-      markActive(null);
-      let drawn = false;
-      try {
-        const ctx = actx();
-        const buf = await blob.arrayBuffer();
-        const audio = await ctx.decodeAudioData(buf.slice(0));
-        S.peaks = peaksFromBuffer(audio, 56);
-        drawn = S.peaks.some((v) => v > 0.02);
-        if (drawn) drawWave(mineCanvas, S.peaks, '#4da3ff');
-      } catch (e) { /* some builds cannot decode their own recording */ }
-      if (!drawn) {
-        /* fall back to the level envelope captured while he was speaking */
-        const fromEnv = bucketLevels(S.env, 56);
-        if (fromEnv) drawWave(mineCanvas, fromEnv, '#4da3ff');
-      }
-      const said = S.finalText.trim();
-      if (said) renderDiff(said);
-      else if (SR && !standalone) explainNoWords();
-      else if (standalone) setHeard('Saved in this panel. Listen to it next to the original, then send it to me on Telegram and I will correct it word by word.');
-      else setHeard('Recording ready. Listen to it next to the original, or send it to me on Telegram.');
-    };
-
-    rec.start();
-    recBtn.innerHTML = '<span class="rec-dot live"></span> Stop';
-    setHeard('<span class="muted">Recording…</span>');
-
-    /* live level meter */
-    try {
-      const ctx = actx();
-      const srcNode = ctx.createMediaStreamSource(recStream);
-      S.analyser = ctx.createAnalyser();
-      S.analyser.fftSize = 1024;
-      srcNode.connect(S.analyser);
-      const data = new Uint8Array(S.analyser.fftSize);
-      const tick = () => {
-        if (!S.analyser) return;
-        S.analyser.getByteTimeDomainData(data);
-        let sum = 0;
-        for (let i = 0; i < data.length; i++) { const v = (data[i] - 128) / 128; sum += v * v; }
-        S.level = Math.min(1, Math.sqrt(sum / data.length) * 4.5);
-        S.hist = S.hist.concat([S.level]).slice(-48);
-        if (S.env.length < 900) S.env.push(S.level);
-        drawWave(mineCanvas, S.hist, '#4da3ff');
-        S.raf = requestAnimationFrame(tick);
-      };
-      tick();
-    } catch (e) { /* meter is a nicety */ }
-
-    if (canRecognise) startRecognition();
-  };
-
-  mineBtn.onclick = () => {
-    if (!S.url) return;
-    stopAudio();
-    markActive('mine');
-    const a = new Audio(S.url);
-    a.onended = () => markActive(null);
-    a.play().catch(() => markActive(null));
-  };
-
-  compareBtn.onclick = async () => {
-    if (!S.url) return;
-    await playOriginal();
-    await new Promise((res) => {
-      const done = () => { player.removeEventListener('ended', done); player.removeEventListener('error', done); res(); };
-      player.addEventListener('ended', done);
-      player.addEventListener('error', done);
-      setTimeout(res, 16000);
-    });
-    markActive('mine');
-    const a = new Audio(S.url);
-    a.onended = () => markActive(null);
-    a.play().catch(() => markActive(null));
-  };
-
-  saveBtn.onclick = () => {
-    if (!S.blob) return;
-    const ext = (S.blob.type || '').indexOf('mp4') >= 0 ? 'm4a' : 'webm';
-    const name = 'english-daily-day' + day.day + '-' + slugName(x.en) + '.' + ext;
-    const a = document.createElement('a');
-    a.href = S.url;
-    a.download = name;
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(() => a.remove(), 1500);
-    toast('Saved ' + name + ' — send it to me on Telegram.');
-  };
-
-  q('[data-act="copy"]').onclick = async () => {
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(x.en);
-      else {
-        const ta = document.createElement('textarea');
-        ta.value = x.en;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        ta.remove();
-      }
-      toast('Copied: ' + x.en);
-    } catch (e) {
-      toast('Could not copy. The sentence is: ' + x.en);
-    }
-  };
-
-  panel._shadow = S;
-}
-
-function stopShadow(panel) {
-  const S = panel && panel._shadow;
-  if (S) {
-    S.recogActive = false;
-    S.analyser = null;
-    if (S.raf) cancelAnimationFrame(S.raf);
-  }
-  try { if (window.__sr) window.__sr.abort(); } catch (e) {}
-  try { if (rec && rec.state === 'recording') rec.stop(); } catch (e) {}
 }
 
 /* ------------------------------------------------------------------ assessment */
@@ -1057,6 +657,12 @@ async function viewCertificate(year, month, wid) {
     $('#view').innerHTML = `<div class="card">Take the Week ${w.number} assessment first — the certificate unlocks at ${pass}%.</div>`;
     return;
   }
+  const streakDays = W.days.filter((d) => state.days[d.id]).length;
+  if (streakDays < 5) {
+    $('#view').innerHTML = `<div class="card">Week ${w.number} needs 5 of 7 days done before the certificate unlocks \u2014 you are at ${streakDays}/7.` +
+      `<div class="hint" style="margin-top:10px"><a href="#/${year}/${month}">Back to the week</a></div></div>`;
+    return;
+  }
   const date = new Date(sc.at || Date.now()).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
   $('#view').innerHTML = `
     <div class="crumbs"><a href="#/${year}/${month}">${esc(W.month.label)}</a><span class="sep">/</span><a href="#/${year}/${month}/${w.id}">Week ${w.number}</a><span class="sep">/</span><span>Certificate</span></div>
@@ -1091,7 +697,20 @@ async function viewCertificate(year, month, wid) {
       </div>
       <div class="hint" style="text-align:center;max-width:56ch">Print it and stick it on the wall — the layout is set for A4 landscape with no browser headers.</div>
     </div>`;
-  $('#print-cert').onclick = () => window.print();
+  $('#print-cert').onclick = () => {
+    const job = 'English Daily certificate \u2014 Week ' + w.number;
+    const nb = window.EnglishDailyNative;
+    if (nb && nb.printPage) {
+      /* A WebView has no print dialog, so window.print() went nowhere. The app opens the Android
+         print sheet instead; the print stylesheet below decides what lands on the page. */
+      try {
+        nb.printPage(job, true);
+        toast('Opening the print sheet \u2014 choose "Save as PDF" there.');
+        return;
+      } catch (e) { /* fall through to the browser path */ }
+    }
+    window.print();
+  };
 }
 
 function monoSvg(size) {
@@ -1142,6 +761,10 @@ async function viewVocab() {
         <div class="field" id="f-from" hidden><label>From month</label><select id="sel-from">${mOpts}</select></div>
         <div class="field" id="f-to" hidden><label>To month</label><select id="sel-to">${mOpts}</select></div>
       </div>
+      <div class="inc-row">
+        <label class="inc"><input type="checkbox" id="inc-sentences" checked /> <span>Include my translated sentences</span></label>
+        <span class="hint" id="sent-count"></span>
+      </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
         <button class="btn primary" id="build-pdf">Download PDF</button>
         <span class="hint" id="pdf-status"></span>
@@ -1180,17 +803,30 @@ async function viewVocab() {
     });
     return out;
   }
+  function sentencesFor(sel) {
+    try { return (window.__EDGemini && window.__EDGemini.sentencesIn) ? window.__EDGemini.sentencesIn(sel) : []; }
+    catch (e) { return []; }
+  }
   async function preview() {
     const sel = await selectedWeeks();
     const blocks = await collectForWeeks(sel);
+    let clips = [];
+    try { clips = await getClips(); } catch (e) { clips = []; }
+    const clipExpr = clips.reduce((n, c) => n + (c.expressions || []).length, 0);
     const items = [];
     blocks.forEach((b) => {
       b.day.expressions.forEach((x) => items.push({ en: x.en, ar: x.ar, ex: x.example }));
       b.day.vocab.forEach((v) => items.push({ en: v.word, ar: v.ar, ex: v.example }));
     });
-    $('#preview').innerHTML = `<h4>Preview · ${items.length} items · ${blocks.length} days</h4>
-      <div class="plist">${items.slice(0, 200).map((i) => `<div class="pitem"><span class="en">${esc(i.en)}</span><span class="ar">${esc(i.ar)}</span></div>`).join('') || '<div class="hint">Nothing in this period yet.</div>'}</div>`;
-    return { blocks, items, sel };
+    const sentences = sentencesFor(sel);
+    const scEl = $('#sent-count');
+    if (scEl) scEl.textContent = sentences.length
+      ? `${sentences.length} translated sentence${sentences.length === 1 ? '' : 's'} in this period`
+      : 'no translated sentences in this period yet';
+    $('#preview').innerHTML = `<h4>Preview · ${items.length} items · ${blocks.length} days · ${clipExpr} clip expressions${sentences.length ? ` · ${sentences.length} sentences` : ''}</h4>
+      <div class="plist">${items.slice(0, 200).map((i) => `<div class="pitem"><span class="en">${esc(i.en)}</span><span class="ar">${esc(i.ar)}</span></div>`).join('') || '<div class="hint">Nothing in this period yet.</div>'}</div>
+      ${sentences.length ? `<div class="plist" style="margin-top:10px">${sentences.slice(0, 60).map((e) => `<div class="pitem"><span class="en">${esc(e.input)}</span><span class="ar">${esc(e.output)}</span></div>`).join('')}</div>` : ''}`;
+    return { blocks, items, sel, sentences, clips, clipExpr };
   }
   mode.onchange = sync;
   ['#sel-week', '#sel-month', '#sel-from', '#sel-to'].forEach((s) => { $(s).onchange = preview; });
@@ -1201,15 +837,17 @@ async function viewVocab() {
     btn.disabled = true;
     $('#pdf-status').textContent = 'Building…';
     try {
-      const { blocks, items, sel } = await preview();
-      if (!items.length) { toast('Nothing to export in this period.'); return; }
+      const { blocks, items, sel, sentences, clips } = await preview();
+      const incSent = !!(document.getElementById('inc-sentences') && document.getElementById('inc-sentences').checked);
+      const sent = incSent ? sentences : [];
+      if (!items.length && !sent.length) { toast('Nothing to export in this period.'); return; }
       const label = mode.value === 'week'
         ? `Week ${sel[0].w.number} · ${sel[0].m.label} ${sel[0].y.year}`
         : mode.value === 'month'
           ? `${monthOf(...$('#sel-month').value.split('-')).label} ${$('#sel-month').value.split('-')[0]}`
           : 'Range';
-      const out = await buildPdf(blocks, items, label);
-      $('#pdf-status').textContent = 'Saved · ' + out.pages + ' pages.';
+      const out = await buildPdf(blocks, items, label, sent, clips);
+      $('#pdf-status').textContent = 'Saved · ' + out.pages + ' pages' + (out.route === 'native' ? ' · Downloads/EnglishDaily' : '') + '.';
       toast('PDF ready: ' + out.filename);
     } catch (e) {
       console.error(e);
@@ -1220,7 +858,9 @@ async function viewVocab() {
 }
 
 /* ------------------------------------------------------------------ PDF builder */
-async function buildPdf(blocks, items, label) {
+async function buildPdf(blocks, items, label, sentences, clips) {
+  sentences = sentences || [];
+  clips = clips || [];
   if (!window.html2canvas || !window.jspdf) throw new Error('PDF libraries not loaded');
   let stage = document.getElementById('pdf-stage');
   if (!stage) { stage = document.createElement('div'); stage.id = 'pdf-stage'; document.body.appendChild(stage); }
@@ -1228,6 +868,7 @@ async function buildPdf(blocks, items, label) {
 
   const totalExpr = blocks.reduce((n, b) => n + b.day.expressions.length, 0);
   const totalVocab = blocks.reduce((n, b) => n + b.day.vocab.length, 0);
+  const totalClipExpr = clips.reduce((n, c) => n + (c.expressions || []).length, 0);
   const dateStr = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
   const cover = document.createElement('div');
@@ -1245,6 +886,8 @@ async function buildPdf(blocks, items, label) {
         <div><span>Expressions</span><b>${totalExpr}</b></div>
         <div><span>Words</span><b>${totalVocab}</b></div>
         <div><span>Days</span><b>${blocks.length}</b></div>
+        ${totalClipExpr ? `<div><span>Clip expressions</span><b>${totalClipExpr}</b></div>` : ''}
+        ${sentences.length ? `<div><span>Sentences</span><b>${sentences.length}</b></div>` : ''}
       </div>
     </div>
     <div class="pc-foot"><span>${esc(state.name || 'Hassan Abdelghany')}</span><span>${esc(dateStr)}</span></div>`;
@@ -1284,6 +927,77 @@ async function buildPdf(blocks, items, label) {
     }
   }
 
+  if (clips.length) {
+    const clipHead = `<div class="pdf-day"><h3>Listening clips</h3>` +
+      `<div class="pdf-ex">The expressions from the six clips in the Listening section, with the Arabic meaning ` +
+      `and one example each. The clips themselves are in the app.</div></div>`;
+    body.insertAdjacentHTML('beforeend', clipHead);
+    if (page.scrollHeight > 1123) {
+      const last = body.lastElementChild;
+      last.remove();
+      newPage(label + ' \u00b7 listening');
+      body.insertAdjacentHTML('beforeend', clipHead);
+    }
+    for (const c of clips) {
+      const rows = (c.expressions || []).map((x) => {
+        const meta = [];
+        if (x.asSpoken) meta.push('\u201c' + x.asSpoken + '\u201d');
+        if (x.meaningEn) meta.push(x.meaningEn);
+        return `<div class="pdf-row"><div class="l"><div class="en">${esc(x.phrase)}</div>` +
+          `<div class="ex">${meta.length ? esc(meta.join(' \u00b7 ')) + '<br>' : ''}${esc(x.example || '')}</div></div>` +
+          `<div class="ar">${esc(x.ar)}</div></div>`;
+      }).join('');
+      const html = `<div class="pdf-day"><h3>Clip ${c.order} \u00b7 ${esc(c.title)}</h3>` +
+        `<div class="pdf-ex">${esc(c.level || '')}${c.duration ? ' \u00b7 ' + esc(c.duration) : ''}` +
+        `${c.series ? ' \u00b7 ' + esc(c.series) : ''} \u00b7 ${esc(c.source || '')} \u00b7 ${esc(c.licence || '')}</div>` +
+        rows + `</div>`;
+      body.insertAdjacentHTML('beforeend', html);
+      if (page.scrollHeight > 1123) {
+        const last = body.lastElementChild;
+        last.remove();
+        newPage(label + ' \u00b7 listening');
+        body.insertAdjacentHTML('beforeend', html);
+      }
+    }
+  }
+
+  if (sentences.length) {
+    const isAr = (t) => /[\u0600-\u06FF]/.test(String(t || ''));
+    const head = `<div class="pdf-day"><h3>Sentences I translated</h3>` +
+      `<div class="pdf-ex">What I asked for, in the direction I asked, and what came back${sentences.some((e) => e.correction) ? ', with the English I had wrong corrected first' : ''}.</div></div>`;
+    body.insertAdjacentHTML('beforeend', head);
+    if (page.scrollHeight > 1123) {
+      const last = body.lastElementChild;
+      last.remove();
+      newPage(label + ' \u00b7 sentences');
+      body.insertAdjacentHTML('beforeend', head);
+    }
+    for (const e of sentences) {
+      const dir = e.dir === 'en-ar' ? 'EN \u2192 AR' : 'AR \u2192 EN';
+      let when = '';
+      try { when = new Date(e.ts).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); } catch (err) { when = ''; }
+      /* When the app corrected his English, the PDF prints the corrected sentence and its meaning
+         only. His wrong sentence stays in the app, where he wants to see the mistake; on paper it
+         would just be a line of bad English with no correction next to it. */
+      const fixed = e.correction && e.correction.corrected ? String(e.correction.corrected) : '';
+      const html = `<div class="pdf-sent">
+        <div class="pdf-sent-k">${esc(dir)}${when ? ' \u00b7 ' + esc(when) : ''}</div>
+        ${fixed
+          ? `<div class="pdf-sent-fixed" dir="ltr"><span class="pdf-tag">corrected</span>${esc(fixed)}</div>`
+          : `<div class="pdf-sent-in"${isAr(e.input) ? ' dir="rtl"' : ''}>${esc(e.input)}</div>`}
+        <div class="pdf-sent-out"${isAr(e.output) ? ' dir="rtl"' : ''}>${esc(e.output)}</div>
+        ${e.alt ? `<div class="pdf-sent-alt"><span class="pdf-alt-k">also</span><span class="pdf-alt-v"${isAr(e.alt) ? ' dir="rtl"' : ''}>${esc(e.alt)}</span></div>` : ''}
+      </div>`;
+      body.insertAdjacentHTML('beforeend', html);
+      if (page.scrollHeight > 1123) {
+        const last = body.lastElementChild;
+        last.remove();
+        newPage(label + ' \u00b7 sentences');
+        body.insertAdjacentHTML('beforeend', html);
+      }
+    }
+  }
+
   const { jsPDF } = window.jspdf;
   const doc = new jsPDF({ unit: 'pt', format: 'a4', compress: true });
   const pages = Array.from(stage.querySelectorAll('.pdf-page'));
@@ -1295,9 +1009,22 @@ async function buildPdf(blocks, items, label) {
   }
   const safe = label.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase();
   const filename = `english-daily-vocab-${safe || 'export'}.pdf`;
-  doc.save(filename);
+
+  /* In the app the bytes go straight to the native side, which writes them into
+     Downloads/EnglishDaily. In a browser (or if the bridge refuses) the normal download runs. */
+  let route = 'download';
+  try {
+    const dataUri = doc.output('datauristring');
+    const b64 = dataUri.substring(dataUri.indexOf(',') + 1);
+    if (window.EnglishDailyNative && window.EnglishDailyNative.saveFile && b64.length > 0 && b64.length < 8000000) {
+      window.EnglishDailyNative.saveFile(filename, b64, 'application/pdf');
+      route = 'native';
+    }
+  } catch (e) { route = 'download'; }
+  if (route === 'download') doc.save(filename);
+
   stage.innerHTML = '';
-  return { filename, pages: pages.length };
+  return { filename, pages: pages.length, route: route };
 }
 
 /* ------------------------------------------------------------------ router */
@@ -1319,6 +1046,14 @@ async function render() {
     }
     if (parts[0] === 'home') { await viewHome(); return; }
     if (parts[0] === 'vocab') { await viewVocab(); return; }
+    if (parts[0] === 'listening' && window.__EDListen) {
+      if (parts[1]) { await window.__EDListen.viewClip(parts[1]); return; }
+      await window.__EDListen.viewMenu(); return;
+    }
+    if (parts[0] === 'translate' && window.__EDGemini) { await window.__EDGemini.viewTranslate(); return; }
+    if (parts[0] === 'phrases' && window.__EDGemini) { await window.__EDGemini.viewPhrases(); return; }
+    if (parts[0] === 'drill' && window.EDX) { await window.EDX.viewDrill(); return; }
+    if (parts[0] === 'review' && window.EDX) { await window.EDX.viewReview(); return; }
     const [year, month, rest, rest2] = parts;
     if (!rest) { await viewMonth(year, month); return; }
     const wid = rest.replace(/\/$/, '');
@@ -1358,7 +1093,11 @@ window.addEventListener('offline', netState);
   updateBadge();
   document.addEventListener('visibilitychange', () => { if (!document.hidden) updateBadge(); });
   netState();
-  if ('serviceWorker' in navigator) {
+  if ('serviceWorker' in navigator && !window.EnglishDailyNative) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
 })();
+
+/* exposed for the Android app layer */
+window.__ED = { state, saveState, getIndex, getDay, allWeeks, allDayRefs, todayISO, fmtDate,
+  pickTodayDay, diffWords, playSrc, stopAudio, esc, norm, render, toast, monoSvg };
